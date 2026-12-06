@@ -9,6 +9,7 @@ Pour corriger une étape, on corrige son fichier ici, puis on publie. Avant d'é
 | Étape | Titre |
 |---|---|
 | [3](etape-03-les_tpbmc_3_1_3.md) | Les skills dans COGS |
+| [5](etape-05-les_tpbmc_3_1_5.md) | La doctrine : les règles de travail des agents |
 | [14](etape-14-les_tpbmc_3_3_1.md) | Qui laisse entrer qui : l'IDP, le bastion et CF Access |
 | [17](etape-17-les_tpbmc_3_3_4.md) | Les connexions : brancher un outil |
 | [19](etape-19-les_tpbmc_3_3_6.md) | Exercice : une connexion, vue depuis un compte sans droit |
