@@ -28,3 +28,10 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 3 | [15](etape-15-les_tpbmc_6_3_3.md) | Deux sortes de skills : pour Opus, pour Sonnet |
 | 3 | [16](etape-16-les_tpbmc_6_3_4.md) | Un cas passe de la factory au container : la répétition décide |
 | 3 | [17](etape-17-les_tpbmc_6_3_5.md) | Le container Product de TPB tient la roadmap |
+| 4 | [18](etape-18-les_tpbmc_6_4_1.md) | D'où viennent les messages : toutes les boîtes, WhatsApp, les shared mailboxes |
+| 4 | [19](etape-19-les_tpbmc_6_4_2.md) | Le tri : étiqueter, puis remettre au bon conteneur |
+| 4 | [20](etape-20-les_tpbmc_6_4_3.md) | Le conteneur traite, ou passe la main |
+| 4 | [21](etape-21-les_tpbmc_6_4_4.md) | Le SUPERVISOR reprend ce qui lui est passé |
+| 4 | [22](etape-22-les_tpbmc_6_4_5.md) | Le flux de l'usine, à part : le builder et l'assistant |
+| 4 | [23](etape-23-les_tpbmc_6_4_6.md) | La sécurité du flux : qui est l'appelant |
+| 4 | [24](etape-24-les_tpbmc_6_4_7.md) | Exercice : suivre trois messages réels de bout en bout |

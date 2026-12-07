@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "d2066a1f70345403b68abbcbcf121ea5b7ee014305a1b91eaf2c59c3f27a4c7c",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 01:15 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 11 boîtes numérotées du flux, les 10 flèches et leurs 4 libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « 4. Il produit » glissée de 95 px vers le bas dans l'éditeur : la flèche « sait faire » reste accrochée au conteneur et à elle, et devient oblique ; le texte de la boîte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « sait faire » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par acteur, de la palette du skill et des autres schémas du cours : le message en pêche/ambre, le conteneur (nœuds 1 à 5 et 9) en menthe/vert, le SUPERVISOR (6, 8) en lavande/violet, les humains (7, Matthieu) en bleu. Aucune flèche ne revient en arrière (DDAUG) : le nœud 9 est un passage nouveau."}
+  }
+}

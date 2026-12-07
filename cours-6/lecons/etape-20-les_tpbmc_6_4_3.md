@@ -1,0 +1,34 @@
+# Le conteneur traite, ou passe la main
+
+Le message arrive dans le conteneur de son domaine. Une campagne le prend, puis sa séquence (partie 3, leçon 2).
+
+## Il sait faire : il produit
+
+L'intention choisit la procédure. Les étapes déterministes préparent le cas. Un LLM intervient à un seul nœud. Le conteneur produit alors, selon sa phase :
+
+- un **brouillon** dans la boîte de l'organisation (une relance de recouvrement, une réponse au support) ;
+- un **dépôt** (une pièce comptable) ;
+- un **digest** (un résumé envoyé à une personne) ;
+- une **écriture** dans une application.
+
+Sa phase est un plafond. Un conteneur en dry-run ne produit rien de visible. Un conteneur en brouillon ne fait que proposer. Rien ne part au nom d'une personne au-delà de la phase.
+
+## Il ne sait pas : il passe la main
+
+Le conteneur écrit alors une **trace de cas** de type passage de main (handover), avec sa raison. La trace porte l'organisation, l'instance, l'exécution et le cas.
+
+Matthieu, le 5 décembre 2026 : « La clé, c'est vraiment que c'est pas censé tout revenir vers toi, mais d'abord sur Agentic Container, ensuite toi et ensuite l'humain. »
+
+Au début, un conteneur a une faible maturité : il passe presque tout. C'est normal. Chaque passage de main est une leçon pour lui (leçon 4).
+
+## Le trou connu
+
+Aujourd'hui, seul le conteneur Accounting écrit un passage de main de cette forme. Le support passe la main à un humain par un autre chemin, et la raison est encore du texte libre. La partie 6 montre comment la boucle se referme.
+
+## À retenir
+
+- Le conteneur produit selon sa phase : brouillon, dépôt, digest, écriture.
+- Rien ne part au-delà de sa phase.
+- Quand il ne sait pas, il écrit un passage de main, avec sa raison.
+
+Source : [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), partie « Le flux cible d'un ticket » ; la chaîne conteneur, SUPERVISOR, humain, décrite dans l'initiative « Les containers par organisation ».
