@@ -27,22 +27,70 @@ Deux faits ressortent :
 - Un retour enregistré chez le prestataire de retours était lu comme « aucun retour » : le skill des retours lit maintenant les étiquettes de la commande.
 - L'ombre tenait par convention : chaque instance a un plafond de phase, un guardrail et un contrôle à chaque montée.
 
+- Une recherche de produit cherchait le genre du produit (« pantalon ») et trouvait cinq autres modèles : le logiciel cherche maintenant le nom du produit que le client a acheté.
+- Un réglage du ton était sur l'instance, mais le moteur ne le citait pas : un réglage n'existe qu'une fois lu par le moteur, et il traverse six endroits dans l'ordre (contrat, code qui le lit, paquets, schéma des réglages du moteur, banc, instance).
+- Une demande déjà ouverte dans le portail de retours était ignorée : elle est l'état du cas, et l'agent la dit d'abord (v25).
+- Une réponse courte sautait des étapes : la concision raccourcit la formulation, jamais les étapes (v25).
+
 ## Les classes encore ouvertes
 
 - Un écart que les données n'expliquent pas (un paiement en trop, un suivi contradictoire) finit sans passage de main.
-- Une procédure à moitié dite (un délai, des frais de retour).
 - Une donnée déjà donnée par le client, redemandée.
 - Le mauvais skill choisi, dans de rares cas.
 - Des détails de produit sans source.
+- Les deux règles de la v25 (le portail de retours, les étapes d'une réponse courte) ne sont pas encore mesurées sur un échantillon neuf.
 
-## Les itérations
+## Les dix itérations
 
 | Itération | Jugés | Meilleurs | Égaux | Moins bons | Faits inventés (nous / Gorgias) | Coût par cas |
 |---|---|---|---|---|---|---|
 | 01 (6 décembre) | 43 | 33 | 6 | 4 | 1 / 8 | 0,071 $ |
 | 02 (7 décembre) | 43 | 38 | 3 | 2 | 1 / 15 | 0,065 $ |
+| 03 | 43 | 29 | 9 | 5 | 1 / 7 | 0,075 $ |
+| 04 | 44 | 34 | 2 | 8 | 2 / 8 | 0,070 $ |
+| 05 | 37 | 25 | 9 | 3 | 0 / 7 | 0,071 $ |
+| 06 | 38 | 32 | 6 | 0 | 0 / 10 | 0,078 $ |
+| 07 | 42 | 35 | 5 | 2 | 0 / 10 | 0,074 $ |
+| 08 | 46 | 41 | 2 | 3 | 1 / 10 | 0,074 $ |
+| 09 | 44 | 41 | 2 | 1 | 0 / 11 | 0,074 $ |
+| 10 | 33 | 27 | 5 | 1 | 0 / 10 | 0,067 $ |
+| **Total** | **413** | **335** | **49** | **29** | **6 / 96** | |
 
-Ni l'une ni l'autre n'est encore « same or better » : la série n'a pas commencé. Les réponses moins bonnes passent de 4 à 2, et chacune a sa cause.
+Chaque itération tire un échantillon neuf et stratifié, jamais un cas déjà vu. Elle est « same or better » si aucun cas n'est moins bon, d'après les deux jurés, et si nous n'inventons aucun fait. La cible était trois itérations « same or better » d'affilée, en dix itérations au plus.
+
+- **La cible n'est pas atteinte.** Seule l'itération 06 est « same or better ». La boucle s'est arrêtée au maximum de dix.
+- **La tendance est nette.** Depuis l'itération 07, chaque échantillon a 1 à 3 réponses moins bonnes, et les deux derniers en ont une seule. Nous n'inventons plus de fait depuis l'itération 09, quand Gorgias en invente une dizaine par échantillon.
+- **81 % des réponses jugées sont meilleures** (335 sur 413), 12 % égales et 7 % moins bonnes.
+
+## Le rejeu en masse, et ce qu'un backtest sait reproduire
+
+Après les dix itérations, tout le corpus repasse au banc sur la dernière version (v25) : 5 430 cas en 28 lots. Le banc ne rejoue que les tickets qui ont une fiche client, sinon l'agent répondrait sans la commande que Gorgias voyait. Il compare donc 5 146 cas. Le rejeu prend environ 9 heures, puis le jury juge chaque réponse.
+
+Un backtest doit voir le monde tel qu'il était à l'heure du ticket. Nous n'avons pas de sauvegarde datée de la boutique, du CRM ni du help desk. Le banc reconstruit donc le passé état par état :
+
+| État du passé | Se reproduit ? | Comment |
+|---|---|---|
+| La conversation, ses pièces jointes, son heure | Oui, exactement | Les messages sont datés |
+| L'état de la commande, quand Gorgias a lancé une action | Oui | La sortie de son action donne l'état d'alors |
+| L'état de la commande, sinon | En partie | La fiche du jour, sans ce qui est postérieur au message. Un statut changé après le message est masqué, et un statut masqué pousse l'agent à passer la main |
+| Les demandes du portail de retours | En partie | Filtrées par leur date, leur statut montré seulement s'il a eu le temps de tenir |
+| Le suivi du transporteur | Non | Le banc lit le statut du jour |
+| Le stock, les prix, le catalogue | Non | Ils datent de la lecture du catalogue, et la disponibilité est rendue « inconnue » |
+| Les procédures du jour du ticket | Non | Gorgias répondait avec les procédures d'alors, nous avec celles d'aujourd'hui |
+| La suite de la conversation | Non | Dès que notre réponse diverge, le client suivant répond à Gorgias |
+
+**Le backtest est pertinent pour le raisonnement, pas pour le contexte du moment.** Le bilan sépare chaque cas selon la façon dont son passé est reconstruit. Le verdict se lit d'abord sur les cas fidèles : ceux qui ne lisent aucun état, et ceux dont Gorgias a lu l'état à l'heure du message. Une règle ne se tire jamais d'un fait que le banc ne rejoue pas : l'itération 10 a failli en tirer une du stock d'un autre jour. Le contexte du moment se prouve par l'ombre, en direct (leçon 6.7.2).
+
+## Où va ce qu'on apprend : le hub du conteneur agentique
+
+Chaque itération finit par une capitalisation. Chaque cas perdu donne une leçon générale, rangée une seule fois, à son niveau :
+
+- **Ce qui vaut pour tout conteneur agentique** va dans le hub `the-play-button-agentic-container`, dans son dossier `knowledge/` (41 leçons le 7 décembre 2026). C'est le skill qui dit ce qu'est le conteneur agentique : moteurs, versions, instances, campagnes, skills et guardrails. Il route vers les skills qui créent un moteur, installent une instance ou font tourner son dream.
+- **La méthode de distillation** va dans le skill `distill-an-agentic-container`.
+- **Ce qui ne vaut que pour le support de PXP** va dans les skills de PXP.
+- **Ce que le modèle de données doit porter** va dans le rapport, puis dans l'ERD.
+
+On active le hub avant de travailler dans le conteneur ou sur lui, et quand on écrit une leçon apprise dans un conteneur. Le moteur suivant part ainsi de ce que la preuve Gorgias a appris, au lieu de le réapprendre.
 
 ## Le coût et la marge
 
@@ -52,6 +100,8 @@ PXP paie 0,90 $ à Gorgias par interaction automatisée. Le même travail nous c
 
 - Le premier gain vient de la structure (les liens d'intention), pas du modèle.
 - Sur les 34 cas difficiles, Sonnet donne plus de réponses meilleures qu'Opus (19 contre 6), pour la moitié du coût.
-- Chaque perte a une classe, corrigée à sa source ; la série « same or better » n'est pas encore atteinte.
+- En dix itérations, 81 % des réponses sont meilleures que celles de Gorgias et 7 % moins bonnes. La série « same or better » n'est pas atteinte.
+- Un backtest mesure le raisonnement. Le contexte du moment se prouve en ombre.
+- Chaque perte a une classe, corrigée à sa source, et sa leçon va dans le hub du conteneur agentique.
 
 Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; la mémoire du skill de distillation (« pxp-support »), relue le 7 décembre 2026.
