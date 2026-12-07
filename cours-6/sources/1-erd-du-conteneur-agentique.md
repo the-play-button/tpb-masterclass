@@ -125,7 +125,7 @@ Tu l'as vu chez Gorgias : ses skills n'ont pas la même tête que les nôtres.
 
 Un skill passe de l'une à l'autre par découpage, jamais par copie : le cas répété devient des intentions, les données deviennent du contexte préparé avant l'agent, les scripts deviennent des actions du moteur, et le jugement qui reste devient un skill court. Le skill de la factory reste pour les cas inconnus.
 
-Le risque existe déjà : le support est la seule pièce entièrement « container ». Le mainteneur du tri, quatre agents de Lead sales et trois agents d'Accounting tournent sous Opus avec des skills de la factory, dans des containers.
+Le support est la seule pièce entièrement passée sous Sonnet. Le mainteneur du tri, quatre agents de Lead sales et trois agents d'Accounting tournent sous Opus dans leurs conteneurs, et ils marchent. Ce n'est pas un piège : les méta-agents, ceux qui améliorent le conteneur, tournent normalement sous Opus, une fois par jour ou par semaine. Ce que l'on automatise d'abord, c'est le volume : les cas répétitifs, les centaines de messages par jour.
 
 PXP a trois espaces de skills, et non deux. Les skills s'y répartissent selon la date d'installation, pas selon leur sorte.
 
@@ -206,10 +206,10 @@ PXP a trois espaces de skills, et non deux. Les skills s'y répartissent selon l
 **K3. Comment évite-t-on une sorte au mauvais endroit ?**
 - **Je recommande un seul check de tpb-entropy** : un agent Sonnet d'un workflow lié à un skill de la factory est une erreur, et un skill du container qui porte des scripts aussi.
 
-**K4. Que fait-on des agents Opus logés dans un container ?**
+**K4. Que fait-on des agents Opus d'un conteneur ?**
 - Option A : on les interdit.
-- Option B : on les garde, on les nomme comme des voies de la factory, et on les compte à son coût.
-- **Je recommande B.** Chacun suit ensuite son chemin vers des skills du container, cas par cas.
+- Option B : on les garde sous Opus, comme des agents de leur conteneur.
+- **Je recommande B.** Un agent Opus dans un conteneur n'est pas un piège. Les méta-agents (le mainteneur du tri, les agents qui développent et maintiennent le workflow du dream) tournent normalement sous Opus : leur fréquence est faible et maîtrisée, une fois par jour ou par semaine, et ils marchent aujourd'hui. L'ordre de passage sous Sonnet suit le volume : d'abord les nœuds qui traitent des centaines de messages par jour et des cas répétitifs. Un agent Opus passe sous Sonnet seulement quand son volume le demande. Matthieu, le 7 décembre 2026 : « tout ce qui est méta-agent, donc les agents qui améliorent le container, c'est normal que ça tourne sous Opus, c'est pas un piège. »
 
 **K5. Comment un skill passe-t-il d'une sorte à l'autre ?**
 - **Je recommande le découpage** décrit plus haut. Le nouveau skill sert seulement après un rejeu sur des cas réels.

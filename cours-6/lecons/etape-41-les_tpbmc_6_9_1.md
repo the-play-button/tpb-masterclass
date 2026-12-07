@@ -84,7 +84,7 @@ Matthieu a répondu le 6 décembre par une demande de repasse DDD, pas par un ch
 - **Q4. Le workflow.** Je recommande de garder campagne, séquence et exécution. « Workflow » est le mot d'une personne pour une campagne et ses séquences, pas une table.
 - **Q2, Q3, Q5 à Q11.** Je recommande l'ordre de la page selon le modèle de Matthieu, le guardrail rattaché à son skill, les campagnes gardées, le flow comme un workflow sans nœud `agent`, et une séance d'ERD avant de toucher à la page.
 - **H1 à H3. Le passage de main.** Je recommande un seul chemin de retour vers le tri, un code de vérification remis seulement à l'agent qui l'attend, et ce critère : un même expéditeur ne remonte jamais deux fois au SUPERVISOR.
-- **K1 à K6. Les deux sortes de skills.** Je recommande deux noms (skill de l'agentic factory, skill de l'agentic container), la sorte lue dans la forme du skill, un seul check tpb-entropy comme garde, les nœuds Opus nommés et comptés au coût de la factory, et un seul espace de skills par organisation.
+- **K1 à K6. Les deux sortes de skills.** Je recommande deux noms (skill de l'agentic factory, skill de l'agentic container), la sorte lue dans la forme du skill, un seul check tpb-entropy comme garde, les agents Opus gardés dans leur conteneur (un méta-agent sous Opus est normal, et le volume passe d'abord sous Sonnet), et un seul espace de skills par organisation.
 
 ### Le flux (F1 à F9)
 

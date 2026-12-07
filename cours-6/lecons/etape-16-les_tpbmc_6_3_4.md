@@ -6,7 +6,7 @@ Les deux mondes ne sont pas fermés. Un cas va de l'un à l'autre, dans les deux
 
 Matthieu, le 6 décembre 2026 :
 
-> « quand on a un cas qu'on a déjà vu, qui est répété, qui s'automatise bien, ça va dans un gentil container. Sinon, ça escalade vers l'agentic factory. »
+> « quand on a un cas qu'on a déjà vu, qui est répété, qui s'automatise bien, ça va dans un agentic container. Sinon, ça escalade vers l'agentic factory. »
 
 - **Du container vers la factory** : un cas inconnu fait un **passage de main**. Le conteneur agentique n'a pas de procédure pour ce cas ; l'agentic factory reprend.
 - **De la factory vers le container** : un cas qui se répète **descend**. Ce que la factory a appris devient une séquence du moteur de son domaine.
