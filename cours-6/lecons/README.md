@@ -1,0 +1,19 @@
+# Cours 6 : le texte des étapes
+
+Ce dossier est la source du texte des étapes du cours 6, « La cible de TPB : le produit, l'agentic container et l'agentic factory ».
+Le cours en ligne (`course_tpbmc_6`) s'écrit depuis ces fichiers.
+
+Chaque fichier est une étape : `etape-NN-<identifiant de l'étape>.md`. La première ligne est le titre de l'étape, après `# `. Le reste est
+le texte que l'apprenant lit. Un schéma s'écrit en Excalidraw dans `../schemas/`, et son image SVG suit la ligne `<!-- schéma : … -->`.
+
+Pour corriger une étape, on corrige son fichier ici, puis on publie. Avant d'écrire, la publication relit l'étape en ligne. Si quelqu'un
+l'a changée ailleurs, elle s'arrête sans rien écrire.
+
+| Partie | Étape | Titre |
+|---|---|---|
+| 1 | [1](etape-01-les_tpbmc_6_1_1.md) | Ce que TPB vend : une IA qui sait tout faire |
+| 1 | [2](etape-02-les_tpbmc_6_1_2.md) | Le produit, c'est tout : le conteneur, l'agentic factory, le superviseur et les surfaces où l'humain décide |
+| 1 | [3](etape-03-les_tpbmc_6_1_3.md) | Qui décide quoi : le client, son superviseur, Matthieu |
+| 1 | [4](etape-04-les_tpbmc_6_1_4.md) | Le budget d'un ticket et les marges : 85 % sur le conteneur, environ 50 % sur la factory |
+| 1 | [5](etape-05-les_tpbmc_6_1_5.md) | Un domaine non souscrit : l'upsell, jamais un refus muet |
+| 1 | [6](etape-06-les_tpbmc_6_1_6.md) | Le lancement : Julien d'abord, puis Enguerrand |

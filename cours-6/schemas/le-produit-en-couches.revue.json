@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "f068d80e6e8d3894e0200e33989c7792d5a54e0dcc6bfd8e6a00888431bbf908",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 00:15 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 4 zones, 12 boîtes, 6 flèches et leurs libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Le superviseur » glissée de 75 px vers le bas dans l'éditeur : la flèche pointillée « passage de main » et la flèche « l'inconnu » restent accrochées à elle et se réorientent ; son texte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « l'inconnu » suit sa flèche devenue oblique, et « passage de main » reste au milieu de la sienne : chaque libellé est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par zone de la palette du skill : client en pêche/ambre, agentic container en menthe/vert, agentic factory en lavande/violet, l'humain en bleu ; chaque boîte reprend la couleur de sa zone."}
+  }
+}
