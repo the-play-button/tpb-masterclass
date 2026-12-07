@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "97a9fc8b4f49d0670173a760b5c2f0b678fdb355661489e80fb6dd7d8cabd838",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 02:00 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : la zone de l'itération, 7 boîtes, 6 flèches et leurs libellés « oui » et « non » s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « L'itération suivante » glissée de 90 px vers le bas dans l'éditeur : la flèche « non » reste accrochée à la série et à elle, et devient oblique ; son texte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « non » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par nature, de la palette du skill : l'itération déterministe en sarcelle (comme les workflows des autres schémas), la décision de la série en ambre, l'itération suivante en vert (un passage nouveau, pas un retour), le rejeu de masse et le shadow en bleu. Aucune flèche ne revient en arrière (DDAUG)."}
+  }
+}

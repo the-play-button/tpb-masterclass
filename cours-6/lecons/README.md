@@ -44,3 +44,7 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 6 | [31](etape-31-les_tpbmc_6_6_2.md) | Le dream d'un conteneur |
 | 6 | [32](etape-32-les_tpbmc_6_6_3.md) | D'un skill à un workflow : la répétition décide |
 | 6 | [33](etape-33-les_tpbmc_6_6_4.md) | Le context priming : préparer le travail avant l'agent |
+| 7 | [34](etape-34-les_tpbmc_6_7_1.md) | Prouver avant d'agir |
+| 7 | [35](etape-35-les_tpbmc_6_7_2.md) | Le backtest et le shadow |
+| 7 | [36](etape-36-les_tpbmc_6_7_3.md) | La distillation sur de petits échantillons |
+| 7 | [37](etape-37-les_tpbmc_6_7_4.md) | Ce que la preuve Gorgias a appris |
