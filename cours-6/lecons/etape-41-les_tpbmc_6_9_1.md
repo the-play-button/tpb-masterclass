@@ -2,7 +2,7 @@
 
 Ce cours décrit une cible. Une partie de cette cible est décidée ; une autre partie attend encore la réponse de Matthieu. Cette leçon sépare les deux. Elle donne chaque question ouverte avec sa recommandation, pour que tu puisses la challenger.
 
-État relevé le 7 décembre 2026, sur les cartes de décision de tpb-approval.
+État relevé le 7 décembre 2026 à 10:56 UTC, sur les cartes de décision de tpb-approval et sur les mots de Matthieu au SUPERVISOR.
 
 ## Ce que Matthieu a déjà décidé
 
@@ -21,6 +21,37 @@ Matthieu a répondu le 7 décembre à 01:53 UTC. Ses réponses et les décisions
 - **Self-delivery est l'onboarding automatisé, 1:many** : la phase de setup qu'on productise. La mise en route personnalisée, client par client, est du Delivery.
 - **Factory et Product sont deux domaines** : Factory, c'est le CTO ; Product, c'est le CPO.
 - Les autres frontières sont tranchées avec ses mots et le framework, chacune avec sa raison, dans le même document. Lead marketing reste à détailler par Matthieu.
+
+### L'usine et les conteneurs : décidé le 7 décembre au matin
+
+Matthieu l'a dit au SUPERVISOR le 7 décembre, entre 10:26 et 10:47 UTC. Ce sont des décisions, pas des recommandations. Ce sont aussi
+des portes à double sens (« ce sont des portes a double sens », 10:51) : un retour de Matthieu les change, même une fois les choses en place.
+
+- **La factory est le miroir de l'agentic container.** « En fait, faut voir ça comme un miroir. Tu vois, la factory doit être le miroir
+  de l'agentic container. » (10:41)
+- **Un skill de conteneur éclate un skill Opus en petits skills Sonnet.** « des skills de container, c'est pas juste un mapping direct,
+  c'est un éclatement, en fait, de skills à la Opus. Ok, c'est en éclatement, en petits skills, en petits use case » (10:41)
+- **Le skill hub Opus du domaine reste celui qui tourne quand le conteneur passe la main.** « on a déjà un skill hub de accounting qui est
+  fait pour Opus. Normalement, il ne faut pas forcément le toucher, parce que justement, quand on va handover à la factory, ce sera plutôt
+  ce skill hub-là qui va tourner. Mais il faut savoir le dupliquer en version agentic container. » (10:41)
+- **Créer et mettre à jour un skill sont des skills Opus, du type factory.** « pour créer des skills, pour mettre à jour des skills, etc.,
+  tout ça, en fait, ça doit être des skills. Et pour le coup, c'est des skills de Opus. Tu vois, c'est Opus qui est l'ingénieur et qui crée
+  tout ce qui est agentic container. » (10:41)
+- **La reproduction de Gorgias pour PXP est le prérequis de tous les conteneurs : same d'abord, puis better.** « Il faut d'abord réussir
+  à prouver qu'on sait reproduire l'agent Gorgias en same or better, mais d'abord same, ok. » ; « la reproduction de Gorgias, c'est un
+  prérequis pour que tous nos agentic containers ont une structure fonctionnelle » (10:41)
+- **Ce prérequis ne met rien en file : le travail avance en parallèle.** « Je suis pas d'accord, là on est pressé. On peut faire les choses
+  en parallèle. » ; « on peut commencer à créer les skills Sonnet dès maintenant en réalité. Enfin, dès que les intentions sont notées, on
+  peut le faire » (10:43)
+- **Un seul jeu de moteurs sert toutes les organisations.** « Mais ça ne veut pas dire que je veux 4 fois 17 moteurs. Je veux juste 17
+  engines. » (10:26)
+- **Un conteneur sans process passe la main.** « la vraie chose que doit bien faire le conteneur agentique, c'est savoir dire, en gros, ça
+  c'est pas dans mes process, ça part en handover. » (10:26)
+- **Le développement reste dans la factory.** « les tâches de développement, c'est avec la factory seulement qu'on pourra le faire. »
+  (10:47)
+- **Les tâches de fond vont à des agents permanents qui ont un backlog.** « la majorité des choses devrait peut-être être un agent
+  permanent dans lequel on sait pousser des choses. » ; « Une notion de to-do qu'un agent a et qui sait faire avancer tranquillement avec
+  le temps. » (10:47)
 
 ## Ce qui reste ouvert
 
@@ -52,6 +83,23 @@ Matthieu a fermé la carte de la seconde passe le 6 décembre : il n'est pas con
 - **S1 à S5. La sécurité.** Je recommande un runner par organisation, l'audit du bastion visible par le client, une vérification des conditions d'Anthropic avant la première facture, et l'expéditeur vérifié comme appelant, posé au nœud du tri.
 - **C1 à C5. Le coût.** Je recommande le ticket enregistré sur le run, une route de lecture des coûts, un relevé chaque lundi, le coût sur la carte, et le prix public des modèles comme base. Source : [l'étude « Le coût d'un ticket »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md).
 - **L1 à L5. Le dream.** Je recommande un dream déclaré par chaque moteur et allumé sur accord, une passe chaque semaine par défaut, les améliorations communes dans la roadmap de TPB, une mesure par la part des propositions gardées, et des dreams de machine et de conteneur séparés.
+
+## Les études de décision (les ADR du cours), et où y répondre
+
+Chaque décision et chaque recommandation de ce cours vient d'une de ces études. Chaque lien ouvre sa copie publique, à jour.
+
+| Étude | Ce qu'elle décide ou recommande | Sa carte |
+|---|---|---|
+| [L'ERD du conteneur agentique](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md) | Q1 à Q11, H1 à H3, K1 à K6 | `erd-du-conteneur-agentique-onze-decisions` |
+| [Le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md) | F1 à F9, et les domaines où le tri remet un message | `erd-du-conteneur-agentique-onze-decisions` |
+| [La preuve Gorgias](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) | Le rejeu en ombre et la marge face à Gorgias | `erd-du-conteneur-agentique-onze-decisions` |
+| [Comment je lance mon produit](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md) | R, P, Pr, S, L | `lancement-produit-seconde-passe-23-decisions` |
+| [Le coût d'un ticket](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md) | C1 à C5 : l'agentic factory face à l'agentic container | `lancement-produit-seconde-passe-23-decisions` |
+| [Un conteneur par domaine](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md) | Les 20 domaines, et les 17 frontières tranchées le 7 décembre | `conteneurs-par-domaine-dix-sept-frontieres-a-trancher` |
+
+Ces cartes sont fermées. Matthieu répond quand même : il écrit au SUPERVISOR dans COGS, avec le numéro (Q4, F6, C2…) et le nom de la
+carte. Le SUPERVISOR relaie ses mots, mot pour mot, à la voie qui porte l'étude. L'étude change d'abord, puis ce cours, puis les plans
+d'exécution.
 
 ## Comment challenger
 
