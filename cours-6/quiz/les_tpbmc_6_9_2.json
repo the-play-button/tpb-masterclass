@@ -7,38 +7,38 @@
     {
       "question": "Que vend TPB ?",
       "options": [
-        "Un agentic container, comme Gorgias",
+        "Un seul conteneur agentique, comme Gorgias",
         "Tout : l'agentic container, l'agentic factory, le SUPERVISOR et les surfaces où un humain décide",
         "Des skills pour Claude Code"
       ],
       "answer": "Tout : l'agentic container, l'agentic factory, le SUPERVISOR et les surfaces où un humain décide"
     },
     {
-      "question": "Combien de conteneurs une organisation a-t-elle pour un domaine du framework ?",
+      "question": "Combien de conteneurs agentiques une organisation a-t-elle pour un domaine du framework qu'elle prend ?",
       "options": [
-        "Un conteneur par domaine",
+        "Un seul : l'instance du moteur de ce domaine",
         "Un conteneur par skill",
         "Un seul conteneur pour toute l'organisation"
       ],
-      "answer": "Un conteneur par domaine"
+      "answer": "Un seul : l'instance du moteur de ce domaine"
     },
     {
       "question": "Par où passe d'abord un message reçu ?",
       "options": [
         "Par le SUPERVISOR",
         "Par l'agentic factory",
-        "Par le tri, qui le range et le remet au conteneur de son domaine"
+        "Par le tri, qui le range et le remet au conteneur agentique de son domaine"
       ],
-      "answer": "Par le tri, qui le range et le remet au conteneur de son domaine"
+      "answer": "Par le tri, qui le range et le remet au conteneur agentique de son domaine"
     },
     {
-      "question": "Quel modèle fait tourner un skill de l'agentic container ?",
+      "question": "Quel modèle lit un skill d'un conteneur agentique ?",
       "options": [
-        "Sonnet, déclenché par un workflow",
+        "Sonnet : l'agent final, à un nœud d'une séquence",
         "Opus, avec ses scripts",
         "Aucun modèle"
       ],
-      "answer": "Sonnet, déclenché par un workflow"
+      "answer": "Sonnet : l'agent final, à un nœud d'une séquence"
     },
     {
       "question": "Quand un cas passe-t-il de l'agentic factory à l'agentic container ?",
@@ -59,7 +59,7 @@
       "answer": "Le workflow met l'information dans le prompt avant l'agent"
     },
     {
-      "question": "Dans l'ERD du conteneur, quelle entité porte la population, la phase, la fenêtre et le budget ?",
+      "question": "Dans l'ERD de l'agentic container, quelle entité porte la population, la phase, la fenêtre et le budget ?",
       "options": [
         "La campagne",
         "L'agent",
@@ -68,7 +68,7 @@
       "answer": "La campagne"
     },
     {
-      "question": "Que fait le dream d'un conteneur ?",
+      "question": "Que fait le dream d'un conteneur agentique ?",
       "options": [
         "Il rejoue tous les tickets chaque nuit",
         "Il relit les cas fermés et leur feedback, puis propose des améliorations",
@@ -95,7 +95,7 @@
       "answer": "Par petits échantillons, jusqu'à « same or better » plusieurs fois de suite"
     },
     {
-      "question": "Un ticket coûte 0,14 $ dans l'agentic container, et le client paie 0,90 $. Quelle est la marge ?",
+      "question": "Un ticket du conteneur agentique support de PXP coûte 0,14 $ sous Sonnet, et le client paie 0,90 $. Quelle est la marge ?",
       "options": [
         "Environ 14 %",
         "Environ 50 %",
@@ -106,11 +106,11 @@
     {
       "question": "Pourquoi l'agentic factory vise-t-elle une marge plus basse que l'agentic container ?",
       "options": [
-        "Elle traite l'inconnu sous Opus, et elle coûte cher",
+        "Ses agents polymorphiques traitent l'inconnu sous Opus, et chaque cas coûte bien plus qu'un ticket du conteneur",
         "Elle ne sert qu'à TPB",
         "Elle est gratuite pour le client"
       ],
-      "answer": "Elle traite l'inconnu sous Opus, et elle coûte cher"
+      "answer": "Ses agents polymorphiques traitent l'inconnu sous Opus, et chaque cas coûte bien plus qu'un ticket du conteneur"
     },
     {
       "question": "Que devient une décision du SUPERVISOR sur un message ?",
