@@ -16,11 +16,11 @@ Il n'y a pas de formulaire de ticket à remplir. Le client écrit comme il écri
 
 ## Une boîte appartient à une organisation
 
-Chaque boîte branchée appartient à une organisation au bastion (TPB, WGE, PXP, KOMDAN…). Le message garde cette organisation tout au long du flux. Un conteneur de WGE ne voit jamais un message de PXP.
+Chaque boîte branchée appartient à une organisation au bastion (TPB, WGE, PXP, KOMDAN…). Le message garde cette organisation tout au long du flux. Un conteneur agentique de WGE ne voit jamais un message de PXP.
 
 ## Ce qui reste hors du flux
 
-Les messages personnels de Matthieu au SUPERVISOR restent hors des conteneurs : c'est le flux de l'usine (leçon 5). Tout le reste entre par le tri.
+Les messages personnels de Matthieu au SUPERVISOR restent hors des conteneurs agentiques : c'est le flux de l'usine (leçon 5). Tout le reste entre par le tri.
 
 ## À retenir
 

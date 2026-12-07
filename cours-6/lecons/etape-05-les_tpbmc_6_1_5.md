@@ -1,12 +1,12 @@
 # Un domaine non souscrit : l'upsell, jamais un refus muet
 
-Un client paie les domaines qu'il prend. Un client qui n'a pris que la comptabilité a un conteneur Accounting, et pas les autres.
+Un client paie les domaines qu'il prend. Un client qui n'a pris que la comptabilité a un conteneur agentique Accounting (l'instance du moteur accounting), et aucun autre.
 
 ## Le cas
 
 Ce client écrit un jour : « Peux-tu relancer mes prospects qui n'ont pas répondu ? » C'est du **Lead sales**, un domaine qu'il n'a pas.
 
-Le tri reconnaît le domaine. Aucun conteneur de ce client ne le tient.
+Le tri reconnaît le domaine. Ce client n'a pas de conteneur agentique Lead sales.
 
 ## La règle
 
@@ -18,8 +18,8 @@ Un message qui tombe dans un domaine non souscrit est donc une **occasion de ven
 
 ## Pourquoi c'est important pour un FDE
 
-- Un message sans réponse est la pire expérience pour un client. Il croit que l'IA ne marche pas.
-- Le tri voit tous les messages, y compris ceux des domaines non souscrits. Il sait mieux que personne ce que le client aimerait avoir.
+- Un client qui n'a pas de réponse croit que le produit ne marche pas.
+- Le tri voit tous les messages, y compris ceux des domaines non souscrits. Il peut donc compter les demandes de chaque domaine que le client n'a pas.
 - Quand tu installes un client, tu vérifies que ce chemin existe : un domaine absent répond par une proposition, et la demande est comptée.
 
 ## Le lien avec le framework

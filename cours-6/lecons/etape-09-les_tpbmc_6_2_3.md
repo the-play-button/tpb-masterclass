@@ -6,8 +6,8 @@ Cinq domaines ne sont ni un étage du funnel ni une fonction support. Ils fabriq
 
 Matthieu : « c'est les offres, comment on package le produit, comment on quote on price, les plans en tiers, les bundles dd produits, les offres promotionnelles, c'est souvent le coeur de l'entreprise […] 100% ce que Hormozi ecrit dans Offers. »
 
-- Il porte le package, le devis, le prix, les paliers, les bundles et les promotions ; et leurs logiciels : les pages de paiement, les boutiques en ligne, les agents de devis.
-- Nos logiciels : tpb-commerce (son BC Pricing est le moteur de devis), tpb-pim (le catalogue), tpb-payment, tpb-billing.
+- Il porte le package, le devis, le prix, les paliers, les bundles et les promotions ; et leurs logiciels : les pages de paiement, les boutiques en ligne, les outils de devis.
+- Nos logiciels : tpb-commerce (son BC Pricing calcule les devis), tpb-pim (le catalogue), tpb-payment, tpb-billing.
 - Le marché : Shopify, Stripe Checkout, PandaDoc.
 - Le devis vit dans Offer ; Lead sales le lui demande pendant un deal.
 

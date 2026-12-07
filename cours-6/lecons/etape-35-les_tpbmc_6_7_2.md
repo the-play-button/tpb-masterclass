@@ -12,7 +12,7 @@ Il commence par une **projection**, écrite une fois :
 - **ce qu'il ne teste pas** : par exemple, le délai de réponse ou une action réelle chez un transporteur ;
 - **le contexte du passé, source par source** : les commandes du client, son historique, les photos jointes. Une source qu'on ne sait pas reconstruire se dit, au lieu de se taire.
 
-Sans ce contexte, le banc juge un conteneur aveugle. La preuve Gorgias l'a appris : le banc rejouait sans les photos des clients, et 71 des 89 cas avec photo étaient touchés.
+Sans ce contexte, le conteneur répond sans les données qu'avait l'existant, et le banc mesure ce manque au lieu de la qualité de la réponse. La preuve Gorgias l'a appris : le banc rejouait sans les photos des clients, et 71 des 89 cas avec photo étaient touchés.
 
 ## Le jury
 

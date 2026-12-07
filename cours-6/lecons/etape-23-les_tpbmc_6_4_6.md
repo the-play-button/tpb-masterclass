@@ -1,10 +1,10 @@
 # La sécurité du flux : qui est l'appelant
 
-Un conteneur agit dans les outils d'un client : il lit ses boîtes, écrit dans son CRM, prépare ses paiements. Une question décide de tout : **pour qui agit-il ?**
+Un conteneur agentique agit dans les outils d'un client : il lit ses boîtes, écrit dans son CRM, prépare ses paiements. Une question décide de tout : **pour qui agit-il ?**
 
 ## L'appelant
 
-Chaque appel à un BC nomme son **appelant** : une identité au bastion, avec ses droits. Un conteneur a une identité de service. Une exécution peut aussi agir **pour une personne** : le runtime sait déjà le faire, et le ticket d'instance du bastion est en production.
+Chaque appel à un BC nomme son **appelant** : une identité au bastion, avec ses droits. Une instance a une identité de service. Une exécution peut aussi agir **pour une personne** : le runtime sait déjà le faire, et le ticket d'instance du bastion est en production.
 
 ## L'expéditeur devient la personne
 
@@ -22,13 +22,13 @@ Je recommande (décision S2) que le client voie l'audit du bastion sur son organ
 
 ## Les consentements
 
-Un conteneur n'utilise une connexion que si son titulaire y a consenti. Une connexion qui manque n'est pas une erreur : c'est une demande de consentement à la personne qui la possède (partie 3, leçon 5).
+Un conteneur agentique n'utilise une connexion que si son titulaire y a consenti. Une connexion qui manque n'est pas une erreur : c'est une demande de consentement à la personne qui la possède (partie 3, leçon 5).
 
 ## À retenir
 
 - Chaque appel nomme son appelant, et l'appelant a ses droits au bastion.
 - L'identité se décide à un seul nœud : le tri.
 - Chaque organisation tourne isolée, sans accès à l'usine.
-- Les décisions S1, S2 et S5 sont des recommandations, en attente de Matthieu.
+- S1, S2 et S5 sont des recommandations : Matthieu a fermé leur carte le 6 décembre, et elles entrent dans les plans d'exécution (partie 9).
 
 Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La sécurité », décisions S1 à S5.

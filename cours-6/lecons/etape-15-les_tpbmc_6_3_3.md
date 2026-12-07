@@ -1,6 +1,6 @@
 # Deux sortes de skills : pour Opus, pour Sonnet
 
-Un skill est un savoir-faire écrit pour un agent. Les deux mondes n'utilisent pas les mêmes.
+Un skill est un dossier d'instructions (un `SKILL.md`, souvent avec des scripts ou des actions) qu'un agent lit pour faire un travail. Les deux mondes n'utilisent pas les mêmes.
 
 ## La règle de Matthieu
 
@@ -16,7 +16,7 @@ Cette règle est dans la doctrine de TPB depuis le 6 décembre. Une sorte de ski
 
 | | Un skill de l'agentic factory | Un skill de l'agentic container |
 |---|---|---|
-| Qui le lit | Opus, qui décide quoi lire et quoi lancer | Sonnet, dans un workflow, sur un cas déjà lu |
+| Qui le lit | Un agent polymorphique sous Opus, qui décide quoi lire et quoi lancer | L'agent final d'un conteneur, sous Sonnet, dans une séquence, sur un cas déjà lu |
 | Ce qui le déclenche | L'agent lui-même | L'intention reconnue du cas |
 | Sa forme | Long, avec des scripts et des références | Court, en « SI … ALORS … », avec ses intentions |
 | Son coût par ticket | Environ 18 $ en médiane | Environ 0,14 $ |
@@ -33,8 +33,8 @@ Je recommande de la lire dans sa forme (décision K2) : un skill qui porte un fi
 
 ## À retenir
 
-- Les skills de la factory sont pour Opus ; ceux du container, pour Sonnet, déclenchés par un workflow.
+- Les skills de la factory sont pour Opus ; ceux du container, pour Sonnet, déclenchés par une séquence.
 - Une sorte ne remplace pas l'autre.
-- Les décisions K1 à K6 sont des recommandations, en attente de Matthieu.
+- Matthieu a décidé le 7 décembre qu'un skill du container éclate un skill Opus en petits skills Sonnet (partie 9). K1 à K6 restent des recommandations.
 
 Source : la doctrine de TPB, § 22 ; [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Deux sortes de skills ».

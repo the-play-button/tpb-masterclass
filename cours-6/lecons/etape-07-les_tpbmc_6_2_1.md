@@ -1,6 +1,6 @@
 # Un conteneur par domaine : la règle et la carte
 
-La partie 1 a dit ce que TPB vend : une IA qui sait tout faire, découpée en conteneurs. Cette partie dit **où passe chaque découpe**.
+La partie 1 a dit ce que TPB vend : un conteneur agentique par domaine. Cette partie dit **où passe la frontière de chaque domaine**.
 
 ## La règle
 
@@ -8,7 +8,7 @@ Matthieu, le 6 décembre 2026 :
 
 > « En constatant qu'un gorgias prend tout un domaine help desk, c'est pas trop dur de comprendre pourquoi je choisis de faire un contenair par domaine (sauf ptete lead marketing qui pourrait en avoir plus). »
 
-Le raisonnement est simple. Le marché vend déjà un logiciel par domaine : Gorgias pour le help desk, Klaviyo pour le customer marketing, HubSpot pour les ventes. TPB vend un conteneur à la place de chacun. Un domaine du framework égale donc un conteneur, avec une seule exception possible : Lead marketing, qui pourrait en avoir plusieurs (question F1 de la leçon 6).
+Le marché vend déjà un logiciel par domaine : Gorgias pour le help desk, Klaviyo pour le customer marketing, HubSpot pour les ventes. TPB vend un conteneur agentique à la place de chacun. Un domaine du framework a donc un moteur, et chaque organisation qui prend ce domaine en a une instance : son conteneur agentique de ce domaine. Lead marketing est la seule exception possible : il pourrait avoir plusieurs conteneurs, et Matthieu le détaillera.
 
 ## La carte
 
@@ -28,7 +28,7 @@ Les domaines viennent du framework The Perfect Business du cours 1. Tu y as vu l
 | Fonctions support | | | Admin, Legal, Accounting, People, Engineering, IT ops |
 | Transverse | | | Création (aujourd'hui « Studio ») |
 
-La carte a **vingt domaines** le 7 décembre 2026 : les dix-huit du 6 décembre, plus Admin et Legal, que Matthieu a ajoutés le soir même. Le 7 décembre, Matthieu a tranché deux points. Factory et Product restent deux domaines : Factory, c'est le CTO, et Product, c'est le CPO. tpb-messaging porte tout format comme un message, donc Création garde un seul conteneur. Lead marketing pourra encore se découper : Matthieu le détaillera.
+La carte a **vingt domaines**. Elle en avait dix-huit le 6 décembre 2026 au matin ; Matthieu a ajouté Admin et Legal le soir même. La carte est figée depuis le 7 décembre : seul un nouveau mot de Matthieu la change. Le 7 décembre, Matthieu a tranché trois points. Factory et Product restent deux domaines : Factory, c'est le CTO, et Product, c'est le CPO. tpb-messaging porte tout format comme un message, donc Création garde un seul conteneur. Lead marketing pourra encore se découper : Matthieu le détaillera.
 
 ## Comment lire la carte
 
@@ -39,8 +39,8 @@ La carte a **vingt domaines** le 7 décembre 2026 : les dix-huit du 6 décembre,
 
 ## À retenir
 
-- Un conteneur par domaine, parce que le marché vend déjà un logiciel par domaine.
+- Un moteur par domaine, et un conteneur agentique par domaine dans chaque organisation, parce que le marché vend déjà un logiciel par domaine.
 - Le funnel donne la ligne ; le mode (un à plusieurs, un à un) donne la colonne.
-- La carte a vingt domaines aujourd'hui, et trois questions ouvertes peuvent la changer.
+- La carte a vingt domaines et elle est figée depuis le 7 décembre 2026 ; seul Lead marketing reste à détailler par Matthieu.
 
 Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 2 et 3.

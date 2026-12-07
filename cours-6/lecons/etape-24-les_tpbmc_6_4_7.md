@@ -30,11 +30,11 @@ Puis réponds à une quatrième : qu'est-ce qui manque pour que le même genre d
 
 - **Un canal échappe à la règle.** La règle Klaviyo existe pour l'e-mail, pas pour le SMS. Une règle se pense par canal.
 - **Un code de vérification n'est pas toujours du bruit.** Un agent qui se connecte l'attend parfois. Le classer en bruit peut casser une connexion.
-- **Le troisième message aurait dû aller au conteneur Accounting**, pas au SUPERVISOR. Le tri ne le rangeait pas : c'est une intention qui lui manque.
+- **Le troisième message aurait dû aller au conteneur agentique Accounting de l'organisation**, pas au SUPERVISOR. Le tri ne le rangeait pas : c'est une intention qui lui manque.
 
 ## À retenir
 
 - Suis toujours un message nœud par nœud : tri, conteneur, SUPERVISOR, humain.
-- Un message bien traité par le SUPERVISOR n'est pas fini : sa décision doit revenir au conteneur.
+- Un message bien traité par le SUPERVISOR n'est pas fini : sa décision doit revenir au tri ou au conteneur agentique, comme une règle ou une amélioration.
 
 Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Le cas d'école : trois messages du 06/12 à 18:27 UTC ».

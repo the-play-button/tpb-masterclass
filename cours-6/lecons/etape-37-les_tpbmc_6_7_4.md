@@ -1,6 +1,6 @@
 # Ce que la preuve Gorgias a appris
 
-Le support de PXP est le premier conteneur prouvé face à un outil du marché : l'IA de Gorgias. Cette leçon donne ses chiffres et ses leçons, relevés le 7 décembre 2026.
+Le conteneur agentique support de PXP est le premier conteneur mis à l'épreuve face à un outil du marché : le conteneur agentique de Gorgias, que PXP utilise pour son help desk. Cette leçon donne ses chiffres et ses leçons, relevés le 7 décembre 2026.
 
 ## Les premiers échantillons
 
@@ -14,7 +14,7 @@ Le support de PXP est le premier conteneur prouvé face à un outil du marché :
 
 Deux faits ressortent :
 
-- **Les liens d'intention ont tout changé.** Sans eux, l'instance installée ne savait pas choisir ses skills : 12 réponses sur 20 étaient moins bonnes.
+- **Les liens d'intention ont fait passer les réponses moins bonnes de 12 à 4 sur 20.** Sans eux, l'instance installée ne savait pas choisir ses skills.
 - **Sonnet bat Opus sur ce banc.** Sur les mêmes 34 cas difficiles, Sonnet donne 19 meilleures réponses et 4 moins bonnes ; Opus en donne 6 meilleures et 7 moins bonnes, pour un coût double.
 
 ## Les classes de défaut corrigées à leur source
@@ -42,7 +42,7 @@ Deux faits ressortent :
 | 01 (6 décembre) | 43 | 33 | 6 | 4 | 1 / 8 | 0,071 $ |
 | 02 (7 décembre) | 43 | 38 | 3 | 2 | 1 / 15 | 0,065 $ |
 
-Ni l'une ni l'autre n'est encore « same or better » : la série n'a pas commencé. C'est normal : chaque itération trouve moins de pertes, et chacune a sa cause.
+Ni l'une ni l'autre n'est encore « same or better » : la série n'a pas commencé. Les réponses moins bonnes passent de 4 à 2, et chacune a sa cause.
 
 ## Le coût et la marge
 
@@ -51,7 +51,7 @@ PXP paie 0,90 $ à Gorgias par interaction automatisée. Le même travail nous c
 ## À retenir
 
 - Le premier gain vient de la structure (les liens d'intention), pas du modèle.
-- Sonnet, bien outillé, bat Opus sur ce travail répété.
+- Sur les 34 cas difficiles, Sonnet donne plus de réponses meilleures qu'Opus (19 contre 6), pour la moitié du coût.
 - Chaque perte a une classe, corrigée à sa source ; la série « same or better » n'est pas encore atteinte.
 
 Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; la mémoire du skill de distillation (« pxp-support »), relue le 7 décembre 2026.

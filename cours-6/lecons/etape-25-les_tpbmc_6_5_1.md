@@ -16,7 +16,7 @@ Un agrégat est un groupe d'objets qui change d'un seul bloc, autour d'une racin
 
 ## L'instance
 
-**L'instance** est le moteur installé dans une organisation. Elle porte ses réglages, les réglages de ses guardrails, ses rôles (qui supervise, qui reçoit un passage de main), ses consentements, son plafond de phase et la version qu'elle a adoptée.
+**L'instance** est le moteur installé dans une organisation : c'est le conteneur agentique de cette organisation pour ce domaine. Elle porte ses réglages, les réglages de ses guardrails, ses rôles (qui supervise, qui reçoit un passage de main), ses consentements, son plafond de phase et la version qu'elle a adoptée.
 
 Sa vie a trois moments : l'installation, l'adoption d'une version nouvelle, le retrait. Un retrait ne détruit rien : l'instance reste, marquée désinstallée.
 
@@ -28,11 +28,11 @@ Les règles d'une instance vivent dans un **jeu de règles** à part. Il change 
 
 ## L'agent n'est pas une entité
 
-On dit souvent « l'agent du support ». Dans l'ERD, il n'y a pas d'entité « agent » :
+On dit souvent « l'agent du support » pour l'agent final du conteneur support. Dans l'ERD, il n'y a pas d'entité « agent » :
 
-- **la définition d'un agent** est une valeur de la version du moteur. Elle ne change que par une version nouvelle ;
+- **la définition d'un agent final** est une valeur de la version du moteur. Elle ne change que par une version nouvelle ;
 - **l'exécution d'un agent** est un **run** : il commence, puis il finit ou il échoue. Sa trace dit les skills activés, les verdicts des guardrails et les actions appelées ;
-- **l'agent de l'agentic factory** est un canal de COGS, avec ses skills actifs.
+- **un agent polymorphique de l'agentic factory** vit dans un canal de COGS, avec ses skills actifs.
 
 Ce qui est commun aux deux mondes, c'est une forme : une doctrine, des skills actifs, un modèle. Je recommande d'en faire un contrat publié, le **profil d'agent**, que COGS et la version valident tous les deux (V4).
 

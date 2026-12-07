@@ -1,4 +1,4 @@
-# Ce que TPB vend : une IA qui sait tout faire
+# Ce que TPB vend : un conteneur agentique par domaine
 
 Ce chapitre s'adresse à un **FDE** (forward deployed engineer, l'ingénieur déployé chez le client). Un FDE ne fait pas que du code. Il installe le produit chez un client, il le règle, il prouve qu'il marche, et il fait remonter ce qui manque. Les cours 0 à 5 t'ont donné les bases : le framework, le DDD, les outils, le travail avec un agent. Ce chapitre te donne **la cible** : ce que TPB construit, et pourquoi.
 

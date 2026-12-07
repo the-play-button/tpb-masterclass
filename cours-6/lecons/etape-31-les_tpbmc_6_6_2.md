@@ -1,6 +1,6 @@
 # Le dream d'un conteneur
 
-Le **dream** est le moment où un conteneur relit ses cas fermés et leurs feedbacks, hors de tout cas, pour proposer des améliorations.
+Le **dream** est la séquence où un conteneur agentique relit ses cas fermés et leurs feedbacks, hors de tout cas, pour proposer des améliorations.
 
 ## Le squelette commun
 
@@ -9,10 +9,10 @@ Le **dream** est le moment où un conteneur relit ses cas fermés et leurs feedb
 
 1. **Un lot déterministe** lit les cas fermés depuis la dernière passe, avec leurs feedbacks, du plus parlant au moins parlant (transférés, corrigés, notés). Sans cas fermé, le dream ne tourne pas, et il ne coûte rien.
 2. **Un seul appel d'agent, sous Sonnet**, lit ce lot et rend une sortie typée : des propositions d'amélioration.
-3. **Une écriture déterministe** range chaque proposition, à l'état « proposée ». En dry-run, elle est seulement planifiée.
+3. **Une écriture déterministe** range chaque proposition, à l'état « proposée ». En `dry-run`, elle est seulement planifiée.
 4. **La bonne personne décide.**
    - Une amélioration propre à une organisation (une procédure, une règle, une connaissance) va au rôle superviseur de l'instance.
-   - Une amélioration qui vaut pour toutes les organisations va au conteneur Product de TPB, donc à la roadmap. Aucun dream ne change un moteur directement.
+   - Une amélioration qui vaut pour toutes les organisations va à l'agent de roadmap du conteneur agentique Product de TPB, donc à la roadmap. Aucun dream ne change un moteur directement.
 
 Un seul nœud fait appel au modèle. Tout le reste est déterministe : c'est un workflow (partie 3).
 
@@ -28,13 +28,13 @@ Un seul nœud fait appel au modèle. Tout le reste est déterministe : c'est un 
 
 ## Ce qu'il coûte
 
-Une passe coûte à peu près un appel de Sonnet sur un lot de cas résumés : 0,10 à 0,50 $. Pour une organisation de 14 conteneurs comme WGE, le total reste sous 60 $ par mois.
+Une passe coûte à peu près un appel de Sonnet sur un lot de cas résumés : 0,10 à 0,50 $. Pour WGE, qui a 16 instances, le total reste sous 60 $ par mois.
 
-## Les décisions encore ouvertes
+## Les recommandations L1 à L5
 
-Je recommande, en attente de Matthieu :
+Matthieu a fermé la carte du lancement le 6 décembre : ces recommandations entrent dans les plans d'exécution, et elles restent à challenger (partie 9). Je recommande :
 
-- **L1** : chaque moteur déclare son dream, mais son déclencheur reste éteint. Il s'allume pour un conteneur qui a de vrais cas fermés, sur accord de Matthieu. C'est ce qu'il a décidé pour le support : le Rêve du support est désactivé, pas supprimé.
+- **L1** : chaque moteur déclare son dream, mais son déclencheur reste éteint. Il s'allume pour une instance qui a de vrais cas fermés, sur accord de Matthieu. C'est ce qu'il a décidé pour le support : le Rêve du support est désactivé, pas supprimé.
 - **L2** : chaque semaine par défaut ; chaque jour au-dessus de 20 cas fermés par jour.
 - **L4** : un dream se juge à la part de ses propositions gardées.
 - **L5** : le dream d'une machine (la mémoire d'une personne, dans COGS) reste séparé du dream d'un conteneur (ses cas).

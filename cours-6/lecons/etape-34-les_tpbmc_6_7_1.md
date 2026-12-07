@@ -1,6 +1,6 @@
 # Prouver avant d'agir
 
-Un conteneur ne remplace pas ce qu'un client a déjà (un humain, un outil comme Gorgias) parce qu'on le dit. Il le remplace quand on l'a **prouvé**, sur ses vrais cas.
+Un conteneur agentique ne remplace pas ce qu'un client a déjà (un humain, un outil comme Gorgias) parce qu'on le dit. Il le remplace quand on l'a **prouvé**, sur ses vrais cas.
 
 ## Same or better
 
@@ -20,9 +20,9 @@ Pendant toute la preuve, rien ne part vers un client :
 
 La preuve est ce qui permet de monter une phase (partie 5, leçon 3) :
 
-1. **dry-run** ou **ombre** : le conteneur fait tout, rien ne part ;
-2. **brouillon** : une personne valide chaque réponse dans tpb-approval ;
-3. **envoi** : après des semaines de brouillons acceptés sans retouche.
+1. **`dry-run`** : le conteneur fait tout, rien ne part. L'ombre (shadow) plafonne une instance à cette phase ;
+2. **`draft`** : une personne valide chaque réponse dans tpb-approval ;
+3. **`live`** : le conteneur envoie seul, après des semaines de brouillons acceptés sans retouche.
 
 Monter une phase est le geste d'un humain. Aujourd'hui, c'est celui de Matthieu.
 

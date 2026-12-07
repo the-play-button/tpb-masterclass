@@ -1,6 +1,6 @@
 # La campagne, la séquence et l'exécution
 
-Le travail d'un conteneur vit dans un autre BC : l'orchestration, **tpb-scheduler**. Trois entités y suffisent.
+Le travail d'un conteneur agentique vit dans un autre BC que son instance : l'orchestration, **tpb-scheduler**. Trois entités y suffisent.
 
 ## La campagne : pour qui, quand, à quelle phase, avec quel budget
 
@@ -13,7 +13,7 @@ Une campagne n'est pas un simple déclenchement. Elle porte :
 - son **budget** ;
 - sa **fenêtre de conversion** ;
 - sa **clé de groupe** ;
-- le conteneur qui la porte.
+- l'instance qui la porte.
 
 Ces mots viennent de LRM, le BC du lead, où la campagne est née. Matthieu tient à garder cette évolution.
 

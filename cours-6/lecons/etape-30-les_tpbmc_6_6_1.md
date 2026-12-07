@@ -1,6 +1,6 @@
 # Ce qu'est un feedback
 
-Un conteneur s'améliore par ses cas. Cette partie montre comment : il pose des feedbacks pendant le travail, puis son dream les prend en compte.
+Un conteneur agentique s'améliore par ses cas. Cette partie montre comment : il pose des feedbacks pendant le travail, puis son dream les prend en compte.
 
 ## La règle de Matthieu
 
@@ -28,14 +28,14 @@ Le meilleur feedback ne demande aucun effort à personne. Quand une personne cor
 
 ## Les trois principes de la boucle
 
-1. **Les conteneurs sont fixes et opinionated.** Chaque domaine a un seul conteneur, le même pour toute organisation. Une organisation règle son instance ; elle ne dessine pas son conteneur.
-2. **Chaque conteneur a sa boucle, en deux temps** : il pose les feedbacks, puis son dream les relit et propose des améliorations.
-3. **Le dream change d'un conteneur à l'autre.** Le squelette est commun ; ce qu'il lit, ce qu'il écrit et sa cadence suivent le domaine.
+1. **Les moteurs sont fixes et opinionated.** Chaque domaine a un seul moteur, le même pour toute organisation. Une organisation règle son instance ; elle ne dessine pas le moteur.
+2. **Chaque conteneur agentique a sa boucle, en deux temps** : il pose les feedbacks, puis son dream les relit et propose des améliorations.
+3. **Le dream change d'un moteur à l'autre.** Le squelette est commun ; ce qu'il lit, ce qu'il écrit et sa cadence suivent le domaine.
 
 ## À retenir
 
 - Un feedback est un fait posé pendant le travail : le sort d'un brouillon, une note, un passage de main, une correction.
-- Le meilleur feedback ne coûte rien : c'est l'écart entre ce que l'agent propose et ce que la personne fait.
-- Chaque conteneur a sa boucle : poser les feedbacks, puis les prendre en compte.
+- Le meilleur feedback ne coûte rien : c'est l'écart entre ce que l'agent final propose et ce que la personne fait.
+- Chaque conteneur agentique a sa boucle : poser les feedbacks, puis les prendre en compte.
 
 Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La boucle de feedback et le dream de chaque conteneur ».

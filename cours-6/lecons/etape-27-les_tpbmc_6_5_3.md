@@ -10,12 +10,12 @@ Le catalogue n'est pas un agrégat. C'est une **projection** : il se refait à c
 
 ## La phase : trois plafonds
 
-La phase dit jusqu'où un conteneur peut aller : rien de visible (dry-run), un brouillon, ou l'envoi. Elle a trois plafonds, chacun sur un vecteur distinct :
+La phase dit jusqu'où un conteneur agentique peut aller : `dry-run` (rien de visible), `draft` (un brouillon), ou `live` (l'envoi). Elle a trois plafonds, chacun sur un vecteur distinct :
 
 | Plafond | Qui le tient | Ce qu'il dit |
 |---|---|---|
 | La version du moteur | TPB | Jusqu'où on fait confiance à ce moteur |
-| L'instance | Son propriétaire | Ce qu'il permet chez lui (par exemple l'ombre de PXP) |
+| L'instance | Son propriétaire | Ce qu'il permet chez lui (par exemple l'ombre de PXP, qui plafonne ses instances en `dry-run`) |
 | La séquence | Son auteur | Ce que le graphe sait faire sans risque |
 
 La campagne porte en plus sa propre décision. Le planificateur calcule **une seule fois** la phase qui s'applique : la plus basse de toutes.

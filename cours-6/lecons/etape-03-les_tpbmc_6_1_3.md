@@ -6,30 +6,30 @@ Un produit vendu à plusieurs clients a besoin de frontières claires. Qui peut 
 
 | Couche | Qui la possède | Ce que le client peut faire |
 |---|---|---|
-| Le moteur d'un conteneur et ses versions | TPB | Rien : il reçoit les versions |
+| Le moteur d'un domaine et ses versions | TPB | Rien : une version nouvelle atteint son instance par adoption (décision R5) |
 | La roadmap du produit | TPB, et Matthieu seul pour son contenu | Demander une capacité, suivre sa demande |
 | La configuration de son instance | Le client | Tout, dans le contrat de réglages du moteur |
 | Les skills de son organisation | Le client | Écrire, épingler, retirer ses skills |
 | La phase de chaque instance | Matthieu aujourd'hui, le client demain, sur la preuve | Demander la montée |
 | Ses connexions | Le client, par le bastion | Consentir, retirer |
 
-Un **moteur** est le modèle d'un conteneur, publié par TPB en versions. Une **instance** est ce moteur installé pour une organisation, avec ses réglages. Tu verras ces mots en détail dans la partie 5.
+Un **moteur** est ce que TPB construit une fois pour un domaine et publie en versions figées. Une **instance** est ce moteur installé pour une organisation, avec ses réglages : c'est le conteneur agentique de cette organisation pour ce domaine. Tu verras ces mots en détail dans la partie 5.
 
 ## La demande d'un client ne décide pas du produit
 
-Un client demande souvent une capacité que le produit n'a pas. Ce n'est pas au FDE de la coder chez lui. La demande va à la roadmap de TPB, par le conteneur Product de TPB.
+Un client demande souvent une capacité que le produit n'a pas. Ce n'est pas au FDE de la coder chez lui. La demande va à la roadmap de TPB, par l'**agent de roadmap**, un agent final du conteneur Product de TPB.
 
 Cet agent avance la demande sans Matthieu seulement si quatre conditions tiennent ensemble (recommandation R3 de l'étude) :
 1. l'élément est déjà dans la roadmap ;
 2. son design porte la validation de Matthieu ;
 3. son coût estimé tient dans l'enveloppe ;
-4. l'usine n'est pas gelée.
+4. l'agentic factory n'est pas gelée.
 
 Sinon, il écrit une carte produit à Matthieu. Le client entend alors : « J'ai transmis ta demande à l'équipe produit. »
 
 ## La phase
 
-Chaque instance a une **phase** : en ombre (elle travaille et n'envoie rien), en brouillon (un humain valide chaque envoi), puis en envoi. Une instance naît en ombre. Monter une phase est un geste humain, sur une preuve.
+Chaque instance a une **phase** : `dry-run` (elle travaille et n'envoie rien), `draft` (un humain valide chaque envoi), puis `live` (elle envoie seule). Une instance naît en `dry-run`. Monter une phase est un geste humain, sur une preuve. L'**ombre** (shadow) n'est pas une phase : c'est un réglage de l'instance qui la plafonne en `dry-run`, comme chez PXP.
 
 ## À retenir
 

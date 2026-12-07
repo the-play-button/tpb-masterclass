@@ -9,7 +9,7 @@ Le funnel du cours 1 a quatre étages, et chaque étage a ses deux modes. Cela f
 
 ## L : livrer
 
-- **Self-delivery** (un à plusieurs). Matthieu, le 7 décembre : « tout ce qui est on boarding automatisé 1:many » ; « En gros c'est la phase de setup qu'on productise ». On la fait d'abord en agentique, dans un conteneur, pour absorber les erreurs qu'on ne peut pas anticiper. Elle passe ensuite dans le logiciel, et le client se configure seul. L'exemple de TPB est son skill hub d'onboarding : un sous-skill par profil, qui donne les accès sans envoyer aucun e-mail. Pour un produit physique, la case est presque vide.
+- **Self-delivery** (un à plusieurs). Matthieu, le 7 décembre : « tout ce qui est on boarding automatisé 1:many » ; « En gros c'est la phase de setup qu'on productise ». On la fait d'abord en agentique, dans le conteneur agentique Self-delivery, pour absorber les erreurs qu'on ne peut pas anticiper. Elle passe ensuite dans le logiciel, et le client se configure seul. L'exemple de TPB est son skill hub d'onboarding : un sous-skill par profil, qui donne les accès sans envoyer aucun e-mail. Pour un produit physique, Matthieu a écrit le 7 décembre que la case est vide.
 - **Delivery** (un à un). Matthieu : « c'est le lieu de toute le logistique de livraison et suivi de commande ». Il porte aussi la mise en route faite en agentique et personnalisée, comme le ferait un humain : une séquence d'e-mails d'onboarding personnalisée, par exemple. Nos logiciels : tpb-wms, tpb-inventory, tpb-fulfillment, tpb-shipping, tpb-returns, et l'EDI de WGE. Le marché : les transporteurs, les WMS, les plateformes EDI.
 
 ## CARE : les clients
@@ -24,7 +24,7 @@ Le funnel du cours 1 a quatre étages, et chaque étage a ses deux modes. Cela f
 
 ## Trois frontières à connaître
 
-Ces frontières sont décidées depuis le 7 décembre 2026 (leçon 6) :
+Ces frontières sont décidées depuis le 7 décembre 2026 ([le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Les domaines où le tri remet un message ») :
 
 - **Le suivi de commande** vit dans Delivery, même quand il est automatique : pour un produit physique, Matthieu dit que la case Self-delivery est vide.
 - **Self-delivery ou Delivery** : un parcours automatique pour tous les clients est du Self-delivery ; une mise en route personnalisée, client par client, est du Delivery.
@@ -33,7 +33,7 @@ Ces frontières sont décidées depuis le 7 décembre 2026 (leçon 6) :
 ## À retenir
 
 - Quatre étages du funnel, deux modes par étage : huit domaines.
-- Chaque domaine remplace un logiciel du marché que le client connaît déjà.
+- Le conteneur agentique de chaque domaine remplace un logiciel du marché que le client connaît déjà.
 - Le mode départage deux domaines voisins : un à plusieurs, ou un à un.
 
 Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), partie 3.

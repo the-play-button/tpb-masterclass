@@ -7,8 +7,8 @@ Ce cours décrit une cible. Une partie de cette cible est décidée ; une autre 
 ## Ce que Matthieu a déjà décidé
 
 - **Le produit, c'est tout** : l'agentic container, l'agentic factory, le SUPERVISOR et chaque surface où un humain décide (partie 1).
-- **Un conteneur par domaine** du framework The Perfect Business, par organisation (partie 2). Les noms du framework restent en anglais : delivery reste delivery.
-- **Tout message passe d'abord par le tri**, qui le range et le remet au conteneur de son domaine. Le canal du SUPERVISOR est un contournement de ce flux, pas le flux (partie 4).
+- **Un moteur par domaine** du framework The Perfect Business, et un conteneur agentique par domaine dans chaque organisation qui le prend (partie 2). Les noms du framework restent en anglais : delivery reste delivery.
+- **Tout message passe d'abord par le tri**, qui le range et le remet au conteneur agentique de son domaine. Le canal du SUPERVISOR est un contournement de ce flux, pas le flux (partie 4).
 - **Les marges visées** : environ 85 % sur l'agentic container, environ 50 % sur l'agentic factory (partie 8).
 - **La preuve Gorgias avance par petits échantillons**, jusqu'à « same or better » plusieurs fois de suite. Le rejeu complet vient après (partie 7).
 
@@ -77,7 +77,7 @@ Ce ne sont plus des questions : depuis le 7 décembre, ce sont mes recommandatio
 
 Matthieu a fermé la carte de la seconde passe le 6 décembre : il n'est pas contre ce qu'il a lu, et ces recommandations entrent dans les plans d'exécution. Elles ne reviennent pas en carte ; elles restent à challenger. Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md).
 
-- **R1 à R5. La roadmap.** Je recommande la roadmap dans le BC tasks, un routage des passages de main par classe, un agent de roadmap qui avance seul sous quatre conditions, et une adoption automatique des versions après un rejeu en ombre.
+- **R1 à R5. La roadmap.** Je recommande la roadmap dans le BC tasks, un routage des passages de main par classe, un agent de roadmap qui avance seul sous quatre conditions, et une adoption automatique des versions après un rejeu de l'historique.
 - **P1 à P5. Le produit.** Je recommande Julien (WGE) en premier, le canal que le dirigeant utilise déjà, Matthieu qui monte la phase tant que TPB a moins de trois clients, et une instance du help desk pour TPB avant le premier client.
 - **Pr1 à Pr3. Le prix.** Je recommande un prix par interaction résolue, ancré sur Gorgias (0,90 $), la refacturation existante pour WGE, et le pool de comptes partagés.
 - **S1 à S5. La sécurité.** Je recommande un runner par organisation, l'audit du bastion visible par le client, une vérification des conditions d'Anthropic avant la première facture, et l'expéditeur vérifié comme appelant, posé au nœud du tri.
@@ -92,7 +92,7 @@ Chaque décision et chaque recommandation de ce cours vient d'une de ces études
 |---|---|---|
 | [L'ERD du conteneur agentique](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md) | Q1 à Q11, H1 à H3, K1 à K6 | `erd-du-conteneur-agentique-onze-decisions` |
 | [Le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md) | F1 à F9, et les domaines où le tri remet un message | `erd-du-conteneur-agentique-onze-decisions` |
-| [La preuve Gorgias](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) | Le rejeu en ombre et la marge face à Gorgias | `erd-du-conteneur-agentique-onze-decisions` |
+| [La preuve Gorgias](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) | Le rejeu de l'historique de PXP et la marge face à Gorgias | `erd-du-conteneur-agentique-onze-decisions` |
 | [Comment je lance mon produit](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md) | R, P, Pr, S, L | `lancement-produit-seconde-passe-23-decisions` |
 | [Le coût d'un ticket](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md) | C1 à C5 : l'agentic factory face à l'agentic container | `lancement-produit-seconde-passe-23-decisions` |
 | [Un conteneur par domaine](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md) | Les 20 domaines, et les 17 frontières tranchées le 7 décembre | `conteneurs-par-domaine-dix-sept-frontieres-a-trancher` |

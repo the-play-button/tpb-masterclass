@@ -1,6 +1,6 @@
 # Le SUPERVISOR reprend ce qui lui est passé
 
-Un passage de main arrive au **SUPERVISOR**, l'agent de l'agentic factory qui reprend ce que les conteneurs ne savent pas faire.
+Un passage de main arrive au **SUPERVISOR**, l'agent polymorphique de l'agentic factory qui reprend les cas pour lesquels un conteneur agentique n'a pas de procédure.
 
 ## Ce qu'il fait
 
@@ -21,13 +21,13 @@ Le SUPERVISOR ne reçoit pas un message brut d'une boîte d'entreprise. Il ne re
 
 ## L'amélioration revient au conteneur
 
-Le SUPERVISOR ne fait pas que traiter le cas. Il propose une **amélioration** au conteneur qui a passé la main : un changement de son moteur ou de sa configuration. Le critère : un même genre de message ne remonte pas deux fois au SUPERVISOR.
+Le SUPERVISOR ne fait pas que traiter le cas. Il propose une **amélioration** au conteneur qui a passé la main : un changement de la configuration de son instance, ou une capacité à ajouter au moteur par la roadmap. Le critère : un même genre de message ne remonte pas deux fois au SUPERVISOR.
 
 Le cas suivant du même genre est alors traité par le conteneur, sans passage de main. Ce n'est pas un retour en arrière dans le flux : c'est un passage nouveau, qui repart du début (doctrine § 21).
 
 ## Pourquoi le SUPERVISOR coûte cher
 
-Le SUPERVISOR tourne sous Opus. Une décision lui coûte environ 2 $, puis le travail environ 18 $ en médiane. Chez un client, le superviseur est donné au client, et il coûte environ 20 fois un conteneur (partie 1, leçon 2). Chaque passage de main évité est donc de la marge.
+Le SUPERVISOR tourne sous Opus. Une décision lui coûte environ 2 $, puis le travail environ 18 $ en médiane. Chez un client, le superviseur est donné au client, et un de ses tickets coûte environ cent fois celui d'un conteneur agentique (partie 1, leçon 2). Chaque passage de main évité est donc de la marge.
 
 ## À retenir
 

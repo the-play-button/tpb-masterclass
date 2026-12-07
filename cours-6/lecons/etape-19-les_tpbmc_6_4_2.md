@@ -1,6 +1,6 @@
-# Le tri : étiqueter, puis remettre au bon conteneur
+# Le tri : étiqueter, puis remettre au conteneur agentique du domaine
 
-Tout message passe d'abord par **le tri** (le moteur mailbox-message-routing), installé dans l'organisation de la boîte.
+Tout message passe d'abord par **le tri** : l'instance du moteur mailbox-message-routing dans l'organisation de la boîte.
 
 ## Le flux, nœud par nœud
 
@@ -13,24 +13,24 @@ Le tri lit le message et pose trois étiquettes : **l'organisation**, **le domai
 
 ## Remettre
 
-Le tri remet ensuite le message au conteneur de son domaine, dans la même organisation. Le conteneur reçoit le message et sa conversation (50 messages au plus).
+Le tri remet ensuite le message au conteneur agentique de son domaine, dans la même organisation. Le conteneur reçoit le message et sa conversation (50 messages au plus).
 
-Deux façons de remettre existent aujourd'hui. Le choix est la décision F9 de l'étude du flux, encore ouverte :
+Deux façons de remettre ont existé. Le choix était la décision F9 de l'étude du flux ; elle est faite depuis le 7 décembre 2026 (partie 9) :
 
-- **A. L'adresse « + ».** Le tri renvoie le message à une adresse « + » que lit le conteneur. C'est ce qui se fait pour les boîtes de Matthieu.
+- **A. L'adresse « + ».** Le tri renvoie le message à une adresse « + » que lit le conteneur. Les boîtes de Matthieu l'ont utilisée.
 - **B. L'événement « message reconnu ».** Le tri publie un événement, et le conteneur démarre sur le même message, dans la même conversation. Le support de PXP et de KOMDAB le fait depuis le 2 décembre 2026.
 
-Je recommande B. WhatsApp n'a pas d'adresse « + ». Un renvoi crée une copie du message et coupe la conversation : la réponse du conteneur ne part plus dans le fil d'origine.
+B est retenue : le tri démarre un cas dans le conteneur de son domaine, sur le même message. WhatsApp n'a pas d'adresse « + ». Un renvoi crée une copie du message et coupe la conversation : la réponse du conteneur ne part plus dans le fil d'origine.
 
 ## Ce qui manque aujourd'hui
 
-Tous les conteneurs ne sont pas installés dans toutes les organisations. Le tri ne sait donc pas encore tout remettre. Quand le domaine d'un message n'a pas de conteneur souscrit, la réponse est une proposition, jamais un silence (partie 1, leçon 5).
+Une organisation n'a pas le conteneur agentique de chaque domaine. Quand l'organisation n'a pas le conteneur du domaine d'un message, la réponse est une proposition, jamais un silence (partie 1, leçon 5).
 
 ## À retenir
 
 - Le tri étiquette (organisation, domaine, intention) et filtre le bruit.
-- Il remet le message au conteneur de son domaine, avec sa conversation.
+- Il remet le message au conteneur agentique de son domaine, avec sa conversation.
 - Il ne répond jamais lui-même à un client.
-- La façon de remettre est la décision F9 ; je recommande l'événement « message reconnu ».
+- La remise passe par l'événement « message reconnu » (décision F9, faite).
 
 Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket » et décision F9.

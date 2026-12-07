@@ -1,6 +1,6 @@
 # Le context priming : préparer le travail avant l'agent
 
-Un agent qui cherche lui-même ses données coûte cher et se trompe. Le **context priming** met l'information dans son prompt avant qu'il démarre.
+Un agent qui cherche lui-même ses données paie un appel de modèle à chaque recherche. Le **context priming** met l'information dans son prompt avant qu'il démarre.
 
 ## La vision de Matthieu
 
@@ -24,7 +24,7 @@ Le context priming naît de la répétition. Quand la trace montre que les même
 - les tickets d'une même famille donnent les exemples d'intention d'un skill ;
 - les mêmes recherches deviennent du **contexte préparé** ;
 - la même réponse, envoyée plusieurs fois, devient un flow sans LLM ;
-- les mêmes skills activés ensemble deviennent un agent fixe.
+- les mêmes skills activés ensemble deviennent un agent final.
 
 ## Ce n'est pas une table
 
@@ -37,7 +37,7 @@ Après un cas, une question améliore le skill : « qu'est-ce qui t'aurait aidé
 ## À retenir
 
 - Le context priming prépare les données avant l'agent, de façon déterministe.
-- L'agent reçoit un travail déjà fait en grande partie : il coûte moins et se trompe moins.
+- L'agent reçoit un travail déjà fait en grande partie : il fait moins d'appels de modèle.
 - C'est un usage de la séquence, pas une table.
 
 Source : la doctrine de TPB, § 22 ; [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Pourquoi la trace compte ».

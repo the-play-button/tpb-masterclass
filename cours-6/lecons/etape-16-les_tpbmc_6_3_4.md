@@ -8,13 +8,13 @@ Matthieu, le 6 décembre 2026 :
 
 > « quand on a un cas qu'on a déjà vu, qui est répété, qui s'automatise bien, ça va dans un gentil container. Sinon, ça escalade vers l'agentic factory. »
 
-- **Du container vers la factory** : un cas inconnu fait un **passage de main**. Le conteneur ne sait pas faire ; l'agentic factory reprend.
-- **De la factory vers le container** : un cas qui se répète **descend**. Ce que la factory a appris devient un workflow.
+- **Du container vers la factory** : un cas inconnu fait un **passage de main**. Le conteneur agentique n'a pas de procédure pour ce cas ; l'agentic factory reprend.
+- **De la factory vers le container** : un cas qui se répète **descend**. Ce que la factory a appris devient une séquence du moteur de son domaine.
 
 ## Deux journées de Julien (WGE)
 
-- Julien écrit : « Prépare la Shipment Request de la commande Guyard de demain. » Le conteneur Delivery la calcule par son script et la pousse en brouillon dans tpb-approval. Aucune voie de la factory ne tourne.
-- Julien écrit : « Je veux un suivi des retards de mes fournisseurs chaque lundi. » Aucun moteur ne sait le faire. La demande remonte : elle devient un élément de la roadmap (leçon 5), puis un travail de la factory.
+- Julien écrit : « Prépare la Shipment Request de la commande Guyard de demain. » Le conteneur agentique Delivery de WGE la calcule par une action de son moteur et la pousse en brouillon dans tpb-approval. Aucune voie de la factory ne tourne.
+- Julien écrit : « Je veux un suivi des retards de mes fournisseurs chaque lundi. » Aucun moteur n'a de séquence pour ce travail. La demande remonte : elle devient un élément de la roadmap (leçon 5), puis un travail de la factory.
 
 ## Comment un cas descend : le découpage
 

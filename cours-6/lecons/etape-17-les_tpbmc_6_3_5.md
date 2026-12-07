@@ -1,4 +1,4 @@
-# Le container Product de TPB tient la roadmap
+# Le conteneur agentique Product de TPB tient la roadmap
 
 Un client ne décide pas du produit. Il peut demander une capacité, et cette demande a un chemin précis.
 
@@ -6,14 +6,14 @@ Un client ne décide pas du produit. Il peut demander une capacité, et cette de
 
 | Couche | Qui la possède | Ce que le client peut faire |
 |---|---|---|
-| Le moteur et ses versions | TPB | Rien : il reçoit les versions |
+| Le moteur et ses versions | TPB | Rien : une version nouvelle atteint son instance par adoption (décision R5) |
 | La roadmap | TPB, et Matthieu seul pour son contenu | Demander une capacité, voir l'état de sa demande |
 | La configuration de son instance | Le client | Tout, dans le contrat de réglages du moteur |
 | L'espace de skills de son organisation | Le client | Écrire, épingler, retirer ses skills |
 
 ## L'agent de roadmap
 
-Le conteneur **Product** de TPB a un agent dédié. Il reçoit chaque demande de capacité d'un client. Ce conteneur existe déjà, en dry-run.
+Le conteneur agentique **Product** de TPB (l'instance du moteur product dans l'organisation TPB) porte un agent final dédié : l'**agent de roadmap**. Cet agent reçoit chaque demande de capacité d'un client. L'instance existe déjà, en `dry-run`.
 
 Je recommande (décision R3) qu'il avance un élément sans Matthieu seulement quand quatre conditions tiennent ensemble :
 
@@ -52,7 +52,7 @@ Matthieu, le 7 décembre 2026 : « Factory = CTO Product = CPO ca n'a absolument
 ## À retenir
 
 - Le client règle ses instances et ses skills. TPB seul décide des moteurs et de la roadmap.
-- L'agent de roadmap du conteneur Product reçoit chaque demande de capacité.
+- L'agent de roadmap, un agent final du conteneur agentique Product de TPB, reçoit chaque demande de capacité.
 - Un passage de main va où sa cause le dit.
 
 Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), parties « Ce que nous vendons » et « La roadmap et son agent » ; [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), les décisions du 7 décembre.
