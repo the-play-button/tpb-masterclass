@@ -23,3 +23,8 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 2 | [10](etape-10-les_tpbmc_6_2_4.md) | Les fonctions support : Admin, Legal, Accounting, People, Engineering, IT ops |
 | 2 | [11](etape-11-les_tpbmc_6_2_5.md) | Ce qui n'est pas un domaine : le tri, la plateforme, et la Création encore ouverte |
 | 2 | [12](etape-12-les_tpbmc_6_2_6.md) | Exercice : ranger dix messages dans leur domaine |
+| 3 | [13](etape-13-les_tpbmc_6_3_1.md) | L'agentic factory : des agents polymorphes pour l'inconnu |
+| 3 | [14](etape-14-les_tpbmc_6_3_2.md) | L'agentic container : des workflows pour ce qui se répète |
+| 3 | [15](etape-15-les_tpbmc_6_3_3.md) | Deux sortes de skills : pour Opus, pour Sonnet |
+| 3 | [16](etape-16-les_tpbmc_6_3_4.md) | Un cas passe de la factory au container : la répétition décide |
+| 3 | [17](etape-17-les_tpbmc_6_3_5.md) | Le container Product de TPB tient la roadmap |

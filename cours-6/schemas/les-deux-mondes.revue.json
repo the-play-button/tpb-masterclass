@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "f74e19ae2275a7fdb97d4814927049c9cef460c14f0162dfb64586cdd8059f3d",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 01:00 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 2 zones et leurs titres en bas, 11 boîtes, 7 flèches et leurs libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Des skills longs, avec leurs scripts » glissée de 95 px vers le bas dans l'éditeur : la flèche « le cas répété » reste accrochée à elle et à « Un agent Sonnet », et devient oblique ; le texte de la boîte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « le cas répété » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Deux couleurs, une par monde, de la palette du skill : l'agentic container en menthe/vert, l'agentic factory en lavande/violet (les mêmes que dans « le produit en couches ») ; le message du client en pêche/ambre."}
+  }
+}
