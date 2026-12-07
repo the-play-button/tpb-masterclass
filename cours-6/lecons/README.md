@@ -48,3 +48,6 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 7 | [35](etape-35-les_tpbmc_6_7_2.md) | Le backtest et le shadow |
 | 7 | [36](etape-36-les_tpbmc_6_7_3.md) | La distillation sur de petits échantillons |
 | 7 | [37](etape-37-les_tpbmc_6_7_4.md) | Ce que la preuve Gorgias a appris |
+| 8 | [38](etape-38-les_tpbmc_6_8_1.md) | Ce que coûte un ticket, de chaque côté |
+| 8 | [39](etape-39-les_tpbmc_6_8_2.md) | Suivre le coût de chaque ticket |
+| 8 | [40](etape-40-les_tpbmc_6_8_3.md) | Exercice : lire le coût d'un ticket |

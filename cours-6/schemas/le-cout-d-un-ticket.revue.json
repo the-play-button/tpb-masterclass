@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "d2ef3cee7334be335b504a0a7be6db2409230bff04e2390bd819b965785e6d04",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 02:15 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 2 zones et leurs titres en bas, 7 boîtes, 6 flèches et leurs libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Gorgias » glissée de 110 px vers le bas dans l'éditeur : la flèche pointillée « l'ancre » reste accrochée à elle et au prix du container, et devient oblique ; son texte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « l'ancre » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Les couleurs des deux mondes, les mêmes que dans « les deux mondes » et « le produit en couches » : le container en menthe/vert, la factory en lavande/violet ; Gorgias, l'outil du marché qui ancre le prix, en pêche/ambre."}
+  }
+}
