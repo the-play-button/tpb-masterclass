@@ -30,6 +30,8 @@ Les domaines viennent du framework The Perfect Business du cours 1. Tu y as vu l
 
 La carte a **vingt domaines**. Elle en avait dix-huit le 6 décembre 2026 au matin ; Matthieu a ajouté Admin et Legal le soir même. La carte est figée depuis le 7 décembre : seul un nouveau mot de Matthieu la change. Le 7 décembre, Matthieu a tranché trois points. Factory et Product restent deux domaines : Factory, c'est le CTO, et Product, c'est le CPO. tpb-messaging porte tout format comme un message, donc Création garde un seul conteneur. Lead marketing pourra encore se découper : Matthieu le détaillera.
 
+Ces vingt domaines ne sont pas les **13 domaines EOM** du cours 1 (governance, finance, hr…). Les domaines EOM rangent les fonctions d'une entreprise. Les vingt domaines de cette carte rangent le travail qu'un conteneur agentique fait, un conteneur par domaine. Les deux cartes ne se recouvrent pas une à une : le domaine EOM customer-success, par exemple, couvre ici Delivery, Help center et Help desk.
+
 ## Comment lire la carte
 
 - **Chaque ligne du funnel a ses deux modes.** Lead marketing parle à tous les prospects ; Lead sales parle à un prospect. Self-delivery met en route tous les clients par un parcours automatique ; Delivery livre un client à la fois, comme le ferait un humain. C'est le même couple à chaque étage.
