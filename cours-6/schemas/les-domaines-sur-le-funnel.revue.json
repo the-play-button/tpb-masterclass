@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "50d2a738d33d8bacdb89c517ccaf849c4fe04bad8c3a14bab5581829781beac5",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 00:45 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 7 lignes du funnel, les en-têtes des trois colonnes, les 21 boîtes, la Création et les 2 flèches s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Le tri » glissée de 80 px vers le bas dans l'éditeur : la flèche « à son domaine » reste accrochée au tri et à la ligne « L : livrer », et devient oblique ; le texte du tri le suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « à son domaine » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par nature, de la palette du skill : la tête (Architecture) en bleu, les leads en ambre, le centre en lavande, livrer, CARE et SAVE en vert, les fonctions support en gris, la Création ouverte en jaune, le tri en sarcelle ; chaque boîte reprend la couleur de sa ligne."}
+  }
+}
