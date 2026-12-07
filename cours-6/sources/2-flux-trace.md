@@ -2,12 +2,14 @@
 
 ## En bref
 
-- Un ticket naît de tes boîtes, de WhatsApp ou des shared mailboxes ; il passe d'abord par le tri, qui le remet au conteneur de son domaine, et le SUPERVISOR ne reprend que ce qu'on lui passe. Ton canal SUPERVISOR est le flux de l'usine, qui contourne ce système.
+- Mis à jour le 07/12 avec ta vision du 06/12 (un conteneur par domaine) et tes corrections du 07/12 à 01:53 UTC : F1, F2, F6 et F7.
+- Un ticket naît de tes boîtes, de WhatsApp ou des shared mailboxes ; il passe d'abord par le tri, qui le remet au conteneur de son domaine, et le SUPERVISOR ne reprend que ce qu'on lui passe. Ton canal SUPERVISOR est le flux de l'usine, qui contourne ce système : c'est le domaine Factory, celui du CTO, séparé de Product, celui du CPO.
+- Les 20 domaines de ta liste ont chacun leur ligne : ce qu'ils font, avec tes mots, et ce que le tri leur remet. Ce que tes mots tranchent est écrit comme acquis ; le reste est une décision que j'ai prise, avec sa raison.
 - Chaque étape d'un ticket laisse déjà une trace dans l'agentic factory : tes mots, les suivis du SUPERVISOR, les commits, les retours sur les guardrails, les rapports, tes cartes.
 - Aucun fil ne court du début à la fin. Chaque trace a sa propre clé (l'heure de ton message, le suivi, le canal, le chantier), et on relie un ticket en lisant des textes à la main.
 - Une trace complète est l'entrée de la productisation : elle montre ce qui se répète, donc ce qui peut passer dans l'agentic container.
 - Le premier relevé, sur la semaine du 30/11 au 06/12, montre que la qualification est le premier candidat : 182 de tes 456 gestes en attente sont des qualifications.
-- Ce document te pose 9 décisions. Chacune porte ses options et ma recommandation.
+- Les 9 choix de la fin sont mes recommandations pour les plans d'exécution, que tu relis avec le cours. F9 est déjà fait.
 
 ## Le flux cible d'un ticket : tout passe d'abord par le tri
 
@@ -15,13 +17,88 @@ Ma première version traçait un seul flux : toi qui écris au SUPERVISOR. Tu l'
 
 1. **Un ticket naît de n'importe quel message.** Il vient de chacune de tes boîtes mail, de chaque message WhatsApp que tu reçois, des shared mailboxes, ou de tes propres messages WhatsApp.
 2. **Le conteneur de tri le reçoit d'abord.** Il pose ses labels : l'organisation, le domaine et l'intention. Il n'exécute rien.
-3. **Le tri remet le message au conteneur de son domaine.** Aujourd'hui, il le renvoie à l'adresse « + » que lit ce conteneur. Le support de PXP et de KOMDAB, lui, démarre déjà sur l'événement « message reconnu » du tri, avec le même message et la même conversation.
+3. **Le tri remet le message au conteneur de son domaine.** Depuis le 06/12 à 17:10 UTC, 45 boîtes du tri (15 à TPB, 15 à WGE, 15 à PXP) démarrent un cas à l'entrée `case` du conteneur de leur domaine, avec le même message et la même conversation. Le support de PXP et de KOMDAB le fait depuis le 02/12. KOMDAN n'a pas encore de conteneur de tri.
 4. **Le conteneur fait son travail, ou passe la main.** Au début, avec une faible maturité, il passe presque tout.
 5. **Le SUPERVISOR reprend ce qui lui est passé.** C'est le chemin de la majorité des tickets.
 
-**Ton canal SUPERVISOR est le flux de l'usine.** Quand tu écris au SUPERVISOR, tu contournes ce système : c'est ton rôle de constructeur, dans le domaine Factory, avec l'agentic programming factory. Le client, lui, aura un assistant : ses messages suivront le flux cible ci-dessus. Les deux rôles se séparent : le tableau ci-dessous trace le flux de l'usine, pas celui du produit.
+**Ton canal SUPERVISOR est le flux de l'usine.** Quand tu écris au SUPERVISOR, tu contournes ce système : c'est ton rôle de constructeur, dans le domaine Factory, avec l'agentic programming factory. Factory est le domaine du CTO : il fabrique le produit. Product est le domaine du CPO : il tient la roadmap du produit. Ce sont deux domaines séparés, dans un SaaS comme dans toute autre entreprise. Le client, lui, aura un assistant : ses messages suivront le flux cible ci-dessus. Les deux rôles se séparent : le tableau ci-dessous trace le flux de l'usine, pas celui du produit.
 
-**Ce qui manque pour le flux cible.** Les 18 conteneurs ne sont pas installés pour toutes les organisations, donc le tri ne sait pas encore tout router. Les responsabilités de chaque domaine viennent de toi : je te les ai demandées en carte.
+**Ce qui manque pour le flux cible.** La production sert 65 conteneurs de domaine, et 29 cases de la carte sont encore vides (Admin et Legal partout, MML presque partout). Le tri ne remet donc pas encore un message à chaque domaine de chaque organisation. Tu détailleras Lead marketing et les fonctions support, comme tu l'as annoncé le 06/12 : tes mots corrigeront alors la partie suivante.
+
+## Les domaines où le tri remet un message (07/12, avec ta vision et tes corrections)
+
+Un conteneur par domaine et par organisation. Les noms restent ceux de ton framework, en anglais. Chaque ligne dit ce que le domaine reçoit
+du tri ; les mots entre guillemets sont les tiens (06/12 à 10:24 et 23:36 UTC, 07/12 à 01:53 UTC).
+
+| Domaine | Ce qu'il fait | Ce que le tri lui remet |
+|---|---|---|
+| Strategy | « l'equipe dirigeante et les architectes de l'entreprise qui regarde les chiffres (bi), qui prenne des decisions et qui lancent des projets (tpb tasks) » | Les chiffres, les décisions, les projets ; les partenaires |
+| Lead marketing | Définir les funnels et publier : un article, des posts, des commentaires, des vidéos, en organique ou en payant, plateforme par plateforme (Google, réseaux sociaux et YouTube, app stores, job boards, communautés) | Ce qui touche une publication, une plateforme, une campagne d'acquisition |
+| Product-led growth | « tout ce qui est gratuit et lead magnet » : un échantillon, un essai gratuit ; « le produit va chercher le client » | Une demande d'échantillon, d'essai, de ressource gratuite |
+| Offer | « comment on package le produit, comment on quote on price » : les plans, les bundles, les promotions, les pages de paiement, les devis | Une demande de prix, de devis, d'offre |
+| Product | Le conteneur « lié aux roadmaps produit », pour un SaaS ; le domaine du CPO | Une demande de fonctionnalité, un retour sur le produit |
+| Factory | L'agentic programming factory, qui fabrique le produit ; le domaine du CTO. Il existe seulement quand le produit est un logiciel que nous faisons nous-mêmes (TPB, KOMDAN) ; « côté PXP et WGE c'est vide » | Le travail de construction ; ton canal SUPERVISOR en est le flux |
+| Lead sales | L'outreach à froid multicanal, l'auto-reply et ses relances, le passage de main aux vendeurs pour closer, la banque de réponses aux objections ; on vit dans tpb-lrm, puis tpb-crm | La réponse d'un prospect, un rendez-vous, une objection |
+| Self-delivery | « tout ce qui est on boarding automatisé 1:many » : « la phase de setup qu'on productise » | Une demande de mise en route qu'un parcours automatique sait servir |
+| Delivery | La livraison 1:1 : toute la logistique de livraison et le suivi de commande, et ce qu'on fait en agentique, personnalisé comme si des humains le faisaient | Une commande à suivre, une livraison en défaut, un onboarding personnalisé |
+| Customer marketing | Les newsletters et les campagnes d'e-mails aux clients (Klaviyo chez PXP, l'account-based marketing chez WGE) | Ce qui touche une campagne envoyée aux clients |
+| Customer sales | Le CARE (check, amplify, retain, expand) des clients payants : les tâches du CRM, l'hygiène du CRM, les demandes de témoignages | Le message d'un client payant qui n'est pas du support |
+| Help center | « un KMS de support » : les documents publics que l'on donne à un agent de support, la partie SAVE | Une demande sur la documentation publique |
+| Help desk | Le support client, « exactement ce que fait Gorgias » | Une demande de support d'un client |
+| Studio | La création : présentations, documents, copywriting, vidéos, posts, reels | Une demande de création |
+| Engineering | Le logiciel qu'une organisation utilise pour elle-même ; porté par TPB pour WGE, PXP et MML | Un défaut ou une demande sur un outil interne |
+| IT ops | Le parc et les accès de chaque organisation | Un poste, un compte, un accès |
+| Accounting | La comptabilité et ses chiffres | Une facture, un relevé, une pièce |
+| Admin | « communication avec urssaf impots.gouv.fr etc. », les certifications, le CIR, le statut JEI | Un courrier d'une administration |
+| Legal | La revue de contrats, la veille réglementaire, une demande DSAR | Un contrat, une demande DSAR |
+| People | Le recrutement, et la RH : l'arrivée, la mobilité (formation, connaissance, management) et le départ | Une candidature, une arrivée, un départ |
+
+### Ce que tes mots ont décidé, écrit comme acquis
+
+- **Un conteneur porte autant de skills qu'il en faut** (F1). Il n'y a aucune règle « un skill par plateforme ». Pour Lead marketing,
+  tu hésites entre des sous-conteneurs et un seul conteneur aux campagnes préfixées : « c'est pas du tout final ». Un conteneur
+  `lead-marketing` sert aujourd'hui TPB, WGE, PXP et KOMDAN ; ton détail fixera sa forme.
+- **tpb-messaging porte tout format comme un message** (F2) : « un reel une video youtube un commentaire reddit au final c'est un
+  message ». Studio garde donc un seul conteneur par organisation, comme la production le sert. Les spécificités de chaque plateforme
+  deviennent des skills.
+- **Self-delivery est l'onboarding automatisé, 1:many** (F6). C'est la phase de setup qu'on productise. On la fait d'abord en agentique,
+  dans un conteneur, pour absorber les erreurs qu'on ne peut pas anticiper. Elle passe ensuite dans le logiciel, et le client se configure seul,
+  « off the shelf ». C'est « une extension du produit ». Notre exemple est le skill hub d'onboarding : un sous-skill par profil
+  (développeur, approbateur, lecteur de tableau de bord, opérateur IT, administrateur d'organisation, client externe, poste COGS). Chacun
+  donne les accès dans le logiciel, et aucun e-mail ne part. Ce hub entre dans un domaine `self-delivery` des skills de TPB (ta demande
+  du 07/12 à 01:58 UTC). La même mise en route, faite en agentique et personnalisée comme par un humain, est du 1:1 : elle vit dans
+  Delivery. Les séquences d'e-mails d'onboarding personnalisées en sont l'exemple. Pour un produit physique, « y'a rien dans cette case » :
+  le magasin est déjà « off the shelf ».
+- **Factory et Product sont deux domaines** (F7). Factory, c'est le CTO ; Product, c'est le CPO. La « fusion factory → product » de ma
+  carte du 07/12 est retirée partout : du plan 12.1, de la carte des domaines et du cours.
+- **Admin et Accounting sont séparés** : « en réalité c'est séparé ». Accounting calcule (la TVA, la liasse) ; Admin échange avec
+  l'administration (le dépôt, le courrier de l'URSSAF, le CIR, le JEI).
+- **Une demande DSAR va dans Legal**, comme celle de WGE.
+- **TPB Tasks sert Strategy** : l'équipe dirigeante y lance ses projets.
+- **Le devis vit dans Offer** : les pages de paiement, les webshops et les « quoting agent » sont dans Offer.
+- **PLG envoie lui-même la valeur gratuite** : dans l'exemple de GitGuardian, le produit scanne et envoie les résultats, « le produit va
+  chercher le client ».
+- **Les conteneurs sont les 20 domaines de ta liste** : les 18 du 06/12 à 10:24 UTC, plus Admin et Legal ajoutés à 23:36 UTC. Aucun
+  autre domaine n'a de conteneur.
+
+### Les décisions que j'ai prises, et pourquoi
+
+- **Delivery tient toute la logistique et tout le suivi de commande des produits physiques.** Ta phrase du 06/12 s'arrête sur « suivi
+  de commande pour les… » ; je la lis « pour les produits physiques (WGE, PXP) ». Le 07/12, tu écris que la case Self-delivery est vide
+  pour un produit physique. Le suivi de commande, même automatique, vit donc dans Delivery.
+- **Lead sales demande le devis à Offer pendant un deal.** Un seul domaine calcule un prix.
+- **La réponse à un envoi de PLG va dans Lead sales.** PLG envoie la valeur ; la personne qui répond devient un lead dans tpb-lrm. Lead
+  sales vit dans tpb-lrm et tient déjà l'auto-reply : un seul domaine répond aux prospects.
+- **Un lead devient client à l'offre acceptée.** C'est le passage de DEAL à CARE du framework : le lead quitte tpb-lrm, et le client vit
+  dans tpb-crm, où Customer sales travaille.
+- **Engineering et IT ops sont deux conteneurs.** Engineering fait le logiciel interne ; IT ops tient le parc et les accès. Ta liste les
+  nomme tous les deux. Engineering n'est pas Factory : Engineering sert l'organisation, Factory fabrique le produit vendu.
+- **Finance entre dans Accounting** tant qu'elle n'a pas de cas à elle : elle n'est pas dans ta liste. Knowledge, Training et Management
+  entrent dans People, sous la mobilité, comme tu l'as écrit.
+- **Le recrutement appartient à People, et ses annonces à Lead marketing.** Tu as nommé les job boards parmi les plateformes de Lead
+  marketing ; People tient la candidature, de son arrivée à l'embauche.
+- **Les partenaires appartiennent à Strategy**, où le skill `strategy/partnerships` vit déjà.
+
 
 ## Le parcours d'un ticket de l'usine aujourd'hui
 
@@ -103,7 +180,9 @@ Ce que j'en tire :
 4. **La clôture comptable a une fréquence connue**, et elle est déjà dans le conteneur Accounting.
 5. **Les guardrails disent où les agents tombent** : les quatre retours les plus fréquents parlent d'un arrêt ou d'une fin de tour. C'est une classe, à traiter en une fois.
 
-## Les décisions
+## Mes choix pour les plans d'exécution
+
+Ce ne sont pas des questions : ce sont mes recommandations pour les plans d'exécution. Tu les relis dans le cours et dans les plans, comme tu l'as demandé le 06/12 (« le livrable, là, c'est vraiment les plans d'exécution à la fin »). Une objection de ta part les change. L'ADR reste le tien.
 
 **F1. Quel identifiant porte un ticket ?**
 - Option A : l'id du suivi du SUPERVISOR, créé quand il confie le travail.
@@ -135,8 +214,6 @@ Ce que j'en tire :
 - **Je recommande le SUPERVISOR, les orchestrateurs et les opérateurs**, sans les superagents, comme tu l'as dit.
 
 **F9. Comment le tri remet-il un message à son conteneur ?**
-- Option A : il renvoie le message à l'adresse « + » que lit le conteneur, comme aujourd'hui pour tes boîtes.
-- Option B : il publie l'événement « message reconnu », et le conteneur démarre sur le même message, dans la même conversation. Le support le fait déjà depuis le 02/12.
-- **Je recommande B.** WhatsApp n'a pas d'adresse « + ». Un renvoi crée une copie du message et coupe la conversation : la réponse du conteneur ne part plus dans le fil d'origine. L'adresse « + » reste utile pour une boîte qu'un humain lit, pas pour un conteneur.
+- **C'est fait, par l'option B.** Le tri démarre un cas à l'entrée `case` du conteneur, sur le même message et dans la même conversation : 45 boîtes l'ont fait le 06/12. WhatsApp n'a pas d'adresse « + », et un renvoi coupe la conversation. L'adresse « + » reste utile pour une boîte qu'un humain lit, pas pour un conteneur.
 
 Le détail technique, le script du relevé et ses chiffres sont sur la forge, dans l'initiative « Les containers par organisation ».

@@ -42,9 +42,12 @@ Je recommande une destination par cause (décision R2) :
 | Hors de la politique, ou réservé à un humain | Le rôle superviseur de l'instance |
 | L'agent n'est pas sûr de lui | Le SUPERVISOR, puis Matthieu |
 
-## La factory vit dans Product
+## Factory et Product, deux domaines
 
-Matthieu, le 6 décembre 2026 : « cote TPB qui est un SaaS c'est une grosse partie, c'est la que vit notre agentic programming factory ». Aujourd'hui, la factory de TPB est encore un domaine à part. Je recommande de la fondre dans le conteneur Product (F7). La fusion est prête et attend sa réponse.
+Matthieu, le 7 décembre 2026 : « Factory = CTO Product = CPO ca n'a absolument rien a voir. SaaS ou tout autre entreprise y'a aucun moyen que ca soit la meme chose. »
+
+- Product tient la roadmap : c'est là que vit l'agent de roadmap.
+- Factory fabrique le produit : c'est là que vit l'agentic programming factory, et le canal de Matthieu au SUPERVISOR en est le flux.
 
 ## À retenir
 
@@ -52,4 +55,4 @@ Matthieu, le 6 décembre 2026 : « cote TPB qui est un SaaS c'est une grosse par
 - L'agent de roadmap du conteneur Product reçoit chaque demande de capacité.
 - Un passage de main va où sa cause le dit.
 
-Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), parties « Ce que nous vendons » et « La roadmap et son agent » ; [l'étude « Un conteneur par domaine »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md), F7.
+Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), parties « Ce que nous vendons » et « La roadmap et son agent » ; [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), les décisions du 7 décembre.

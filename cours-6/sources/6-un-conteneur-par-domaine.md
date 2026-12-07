@@ -3,18 +3,20 @@
 Matthieu, le 2026-12-06 à 23:36 UTC (fil matthieu-a-repondu-a-ta-question-sur-les-2338-da8e7cc9, clé
 tes-details-sur-les-18-conteneurs-du-framework). Ton message entier est gardé mot pour mot sur la forge, dans le dossier de l'initiative. Les citations ci-dessous le reprennent avec ses fautes de frappe.
 
+**Mis à jour le 07/12 après ta réponse de 01:53 UTC.** Tu as répondu sur F1, F2, F6 et F7, et ce document ne repart pas en carte. Les frontières sont tranchées dans [le flux tracé](https://github.com/the-play-button/tpb-plans/blob/main/cross-repo/2026-12-06_les-containers-par-organisation-container-supervisor-humain/for_user/2026-12-06_le-flux-trace-la-trace-d-un-ticket-chez-les-agents-polymorphes-et-la-capitalisation-progressive.md), partie « Les domaines où le tri remet un message » : tes mots y sont écrits comme acquis, et le reste comme une décision prise, avec sa raison.
+
 ## En bref
 
 - **J'ai lu les trois surfaces que tu as pointées** : le framework The Perfect Business, l'atlas business-map-v2 (par sa source, son mot
   de passe est réparé par une autre voie), et le hub cold email agency.
 - **Ta vision tient en une règle** : un conteneur par domaine, parce qu'un Gorgias prend à lui seul tout le help desk. Lead marketing
-  pourra en avoir plusieurs. Le conteneur Création reste une question ouverte.
+  pourra en avoir plusieurs. Création garde un seul conteneur : tpb-messaging porte tout format comme un message (F2).
 - **J'ai posé tes mots domaine par domaine** (partie 3), avec ce que chaque conteneur porte, nos BC et nos logiciels, et ceux du marché.
 - **J'ai ajouté Admin et Legal**, les deux domaines que tu avais oubliés. Ils entrent dans la carte des conteneurs.
 - **Le tableau de la partie 5 dit qui utilise quoi** : chaque BC de TPB et chaque logiciel du marché, avec son domaine.
-- **Dix-sept frontières et funnels restent à toi** (partie 6). Chacune a ma recommandation. Je n'attends pas tes réponses pour le reste.
-- **Pour répondre**, la carte « conteneurs-par-domaine-dix-sept-frontieres-a-trancher » t'attend dans tpb-approval : « A » garde
-  toutes mes recommandations ; « B » avec les numéros (F1 à F17) que tu corriges. Tu peux aussi commenter ce document.
+- **Les dix-sept frontières sont tranchées le 07/12** (partie 6) : tes mots pour F1, F2, F6 et F7, mes décisions avec leur raison
+  pour les autres, dans le flux tracé.
+- **La carte « conteneurs-par-domaine-dix-sept-frontieres-a-trancher » est fermée** par ta réponse du 07/12 à 01:53 UTC.
 - **Rien n'est construit ni acheté** : c'est une étude. Aucune instance n'est créée, aucune phase ne change.
 
 ## 1. Ce que j'ai lu, et ce que chaque surface apporte
@@ -34,7 +36,7 @@ C'est la question F3 de la partie 6.
 
 ## 2. La carte : 20 domaines au lieu de 18
 
-Les 18 domaines du 06/12 au matin, plus Admin et Legal, moins rien. Factory et Studio changent de nature : voir F7 et la partie 4.
+Les 18 domaines du 06/12 au matin, plus Admin et Legal, moins rien. Factory reste un domaine à part, celui du CTO (F7). Studio garde un seul conteneur (F2).
 
 | Couche | Un à plusieurs | Un à un | Hors des deux modes |
 |---|---|---|---|
@@ -119,12 +121,20 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 > qui genere le produit. Pour un produit physique on va pas forcement trop s'y interessé. Mais cote TPB qui est un SaaS c'est une grosse
 > partie, c'est la que vit notre agentic programming factory (le terme factory n'etait pas la au hasard) »
 
-- **Ce qu'il porte** : la roadmap du produit. Chez TPB, il porte aussi l'agentic programming factory.
-- **Nos BC et logiciels, chez TPB** : tpb-cogs et tpb-genai-agents (le produit lui-même) ; la factory : tpb-devops, tpb-entropy, tpb-git,
-  tpb-plans et les moteurs SAST, DAST, AUAT, AVAT, DELIVERY ; tpb-telemetry (la santé du produit).
+- **Ce qu'il porte** : la roadmap du produit. C'est le domaine du CPO. Le 07/12 : « Factory = CTO Product = CPO ca n'a absolument rien a voir. SaaS ou tout autre entreprise y'a aucun moyen que ca soit la meme chose. »
+- **Nos BC et logiciels, chez TPB** : tpb-cogs et tpb-genai-agents (le produit lui-même) ; tpb-telemetry (la santé du produit).
 - **Le marché** : Linear, Jira, Productboard.
-- **Aujourd'hui** : le conteneur product v2 dans quatre organisations ; le domaine factory à part chez TPB et KOMDAN. Le premier cas de
+- **Aujourd'hui** : le conteneur product v2 dans quatre organisations. Le premier cas de
   KOMDAN est le changement de carte d'un restaurant.
+
+### Factory
+
+> Factory = CTO Product = CPO ca n'a absolument rien a voir. SaaS ou tout autre entreprise y'a aucun moyen que ca soit la meme chose.
+
+- **Ce qu'il porte** : l'agentic programming factory, qui fabrique le produit. C'est le domaine du CTO. Il existe quand le produit
+  est un logiciel que l'organisation fait elle-même : TPB et KOMDAN ; chez PXP et WGE, la case est vide.
+- **Nos BC et logiciels, chez TPB** : tpb-devops, tpb-entropy, tpb-git, tpb-plans et les moteurs SAST, DAST, AUAT, AVAT, DELIVERY.
+- **Aujourd'hui** : le conteneur factory v2 chez TPB et KOMDAN. Le canal de Matthieu au SUPERVISOR est le flux de ce domaine.
 
 ### Lead sales
 
@@ -147,8 +157,13 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 > « simple des articles pour faciliter l'on boarding et des sequences d'emails d'on boarding, suivi de commandes etc pour produits
 > physique (wge et pxp) »
 
-- **Ce qu'il porte** : les articles d'onboarding, les séquences d'e-mails d'onboarding, le suivi de commande en un à plusieurs (une page,
-  un e-mail automatique à chaque étape).
+> 07/12 : « oui self delivery j'ai manqué de dire que c'est tout ce qui est on boarding automatisé 1:many […] En gros c'est la phase
+> de setup qu'on productise. »
+
+- **Ce qu'il porte** : l'onboarding automatisé, en un à plusieurs : la phase de setup qu'on productise. On le fait d'abord en
+  agentique, dans un conteneur, puis dans le logiciel, où le client se configure seul. L'exemple est le skill hub d'onboarding de TPB.
+  La mise en route personnalisée, client par client, et le suivi de commande vivent dans Delivery. Pour un produit physique, la case
+  est presque vide.
 - **Nos BC et logiciels** : tpb-kms-public (les articles), tpb-scheduler et tpb-email-service (les séquences), tpb-shipping (le statut
   d'un colis).
 - **Le marché** : Customer.io, AfterShip, les e-mails de suivi de Shopify.
@@ -262,12 +277,13 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 > on l'abstrait, qu'il s'agit de poster des "ads" dans tous les cas et que ces ads sont des "message". […] un reel une video youtube un
 > commentaire reddit au final c'est un message. Vu comme ca c'est possible qu'on fasse qu'un contenair. »
 
-Ce n'est pas une décision. Voici les deux voies, et ce qui les départagera.
+Tranché le 07/12 : tu as répondu « oui » à la question de F2, tpb-messaging portera un reel ou une vidéo comme un message. Création
+garde donc un seul conteneur, comme la production le sert. Le tableau garde les deux voies telles que je les avais posées.
 
 | | Plusieurs conteneurs | Un seul conteneur |
 |---|---|---|
 | L'idée | Un conteneur par segment de marché, comme les agences (vidéo, présentation, copywriting) | Le format est abstrait : une création est une « ad », et une ad est un « message » de tpb-messaging |
-| Les spécificités d'une plateforme | Un skill par plateforme, dans chaque conteneur | Un skill par plateforme, dans le seul conteneur |
+| Les spécificités d'une plateforme | Autant de skills qu'il en faut, dans chaque conteneur | Autant de skills qu'il en faut, dans le seul conteneur |
 | Ce qui doit exister d'abord | Rien de plus | tpb-messaging doit porter d'autres canaux que l'e-mail et la messagerie instantanée (un reel, une vidéo YouTube, un commentaire Reddit) |
 | Le risque | Des étapes en double entre conteneurs (le brief, la charte, la validation) | Un message trop générique pour un montage vidéo |
 
@@ -313,7 +329,7 @@ erreurs), tpb-storage (les fichiers), tpb-approval (une décision d'une personne
 | tpb-returns | Delivery | Help desk |
 | tpb-kms-public | Help center | Self-delivery |
 | tpb-cogs | Product (le produit de TPB) | Productivity (le poste d'une personne) |
-| tpb-devops, tpb-entropy, tpb-git, tpb-plans | Product (la factory de TPB) | Engineering |
+| tpb-devops, tpb-entropy, tpb-git, tpb-plans | Factory | Engineering |
 | tpb-accounting | Accounting | |
 | tpb-ats | People | |
 | tpb-lms | People, Knowledge | Training |
@@ -346,19 +362,20 @@ Sept dépôts n'avaient pas de rôle clair au premier coup d'œil. Je les ai lus
 Aucun de ces sept dépôts n'est le logiciel propre d'un domaine du funnel. Deux nourrissent Strategy, un Engineering ; les quatre autres
 sont la plateforme.
 
-## 6. Les frontières et les funnels à trancher
+## 6. Les frontières et les funnels, tranchés le 07/12
 
-Chaque question a ma recommandation. Je continue le reste du travail sans attendre ta réponse.
+Ta réponse du 07/12 à 01:53 UTC tranche F1, F2, F6 et F7. F3 à F5 étaient ma compréhension, pas des questions. Les autres sont
+tranchées avec tes mots et le framework, dans [le flux tracé](https://github.com/the-play-button/tpb-plans/blob/main/cross-repo/2026-12-06_les-containers-par-organisation-container-supervisor-humain/for_user/2026-12-06_le-flux-trace-la-trace-d-un-ticket-chez-les-agents-polymorphes-et-la-capitalisation-progressive.md). La colonne de droite dit ce qui est décidé.
 
 | # | La question | Ma recommandation |
 |---|---|---|
-| F1 | **Lead marketing : un conteneur, ou un par plateforme ?** | Un conteneur lead-marketing par organisation, avec une campagne par plateforme (SEO, AEO, Google Ads, réseaux sociaux…) et un skill par plateforme. On le coupe en lead-marketing-<plateforme> seulement quand une plateforme a son propre budget et son propre humain. L'ERD le permet déjà : une instance porte plusieurs campagnes |
-| F2 | **Création : un conteneur ou plusieurs ?** (partie 4) | Aucune. C'est ta question ouverte. Le premier critère est simple : tpb-messaging portera-t-il un reel et une vidéo comme un message ? |
+| F1 | **Lead marketing : un conteneur, ou un par plateforme ?** | Tes mots : un conteneur porte autant de skills qu'il en faut, sans règle « un skill par plateforme ». Lead marketing garde un conteneur par organisation ; ton détail fixera sa forme |
+| F2 | **Création : un conteneur ou plusieurs ?** (partie 4) | Tes mots : oui, tpb-messaging porte tout format comme un message. Création garde un seul conteneur |
 | F3 | **Où vit le travail de livraison : Delivery ou Product ?** Le framework dit Product (Delivery = les communications) ; ton message dit Delivery | Ton message : toute la logistique vit dans Delivery, et Product reste la roadmap. Le framework se corrige sur ce point si tu confirmes |
 | F4 | **Ta phrase sur Delivery s'arrête** : « suivi de commande pour les… » | Je lis « pour les produits physiques (WGE, PXP) », comme pour Self-delivery |
 | F5 | **Le suivi de commande est dans Self-delivery et dans Delivery** | Self-delivery = le suivi en un à plusieurs (une page, un e-mail automatique) ; Delivery = le suivi en un à un (un message personnel à chaque étape, une exception de transport) |
-| F6 | **Les articles d'onboarding : Self-delivery ou Help center ?** | Une seule source : le Help center tient les articles ; Self-delivery tient les séquences qui y renvoient (le « niveau zéro » du framework) |
-| F7 | **Product et Factory chez TPB** : le domaine factory existe à part (the-play-button-factory, komdan-factory) | Tes mots : la factory vit dans Product. Je recommande de fondre le domaine factory dans product. Je ne le fais pas ce soir : c'est un changement d'instance en production |
+| F6 | **Les articles d'onboarding : Self-delivery ou Help center ?** | Tes mots : Self-delivery est l'onboarding automatisé 1:many, la phase de setup qu'on productise ; la mise en route personnalisée est du Delivery |
+| F7 | **Product et Factory chez TPB** : le domaine factory existe à part (the-play-button-factory, komdan-factory) | Tes mots : Factory, c'est le CTO ; Product, c'est le CPO. Deux domaines séparés : aucune fusion |
 | F8 | **Engineering et IT ops** : l'atlas met IT ops dans Engineering ; la carte en fait deux domaines | Deux conteneurs : Engineering fait le logiciel (porté par TPB pour WGE, PXP et MML) ; IT ops tient le parc et les accès de chaque organisation |
 | F9 | **Le devis : Offer ou Lead sales ?** (l'atlas range le générateur de propositions dans les deux) | Le moteur de devis vit dans Offer (tpb-commerce) ; Lead sales l'appelle pendant un deal |
 | F10 | **PLG qui va chercher son client** (l'exemple de GitGuardian) : qui envoie le cold ? | PLG produit la valeur gratuite (le scan, l'échantillon, l'essai) ; l'envoi passe par Lead sales, son LRM et sa boucle de feedback |
@@ -376,6 +393,6 @@ Chaque question a ma recommandation. Je continue le reste du travail sans attend
   créée. La carte est régénérée depuis la production.
 - **Le skill follow-companies-accounting-administration passe d'Accounting à Admin**, selon tes mots (« en realité c'est séparé »).
 - **Les skills DSAR de WGE sont aussi cités par Legal** ; ils restent dans le dossier IT ops de WGE (F13).
-- **Rien d'autre ne change** avant tes réponses : Factory, Studio et les fonctions support gardent leur place (F2, F7, F14).
-- **Le chapitre de la masterclass (partie 2 : le framework et ses domaines) part de ce document.** Il enseigne tes mots, et il écrit
-  chaque question ouverte comme une question.
+- **Factory, Studio et les fonctions support gardent leur place** : ta réponse du 07/12 le confirme (F2, F7), et F14 suit ta liste.
+- **Le chapitre de la masterclass (partie 2 : le framework et ses domaines) part de ce document.** Il enseigne tes mots et les
+  décisions du 07/12.

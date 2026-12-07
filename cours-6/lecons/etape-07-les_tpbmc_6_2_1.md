@@ -21,19 +21,19 @@ Les domaines viennent du framework The Perfect Business du cours 1. Tu y as vu l
 |---|---|---|---|
 | Architecture | | | Strategy |
 | SEEQDEA (les leads) | Lead marketing | Lead sales | PLG (Product-led growth) |
-| Centre | | | Offer, Product |
+| Centre | | | Offer, Product, Factory |
 | L (livrer) | Self-delivery | Delivery | |
 | CARE (les clients) | Customer marketing | Customer sales | |
 | SAVE (le support) | Help center | Help desk | |
 | Fonctions support | | | Admin, Legal, Accounting, People, Engineering, IT ops |
 | Transverse | | | Création (aujourd'hui « Studio ») |
 
-La carte a **vingt domaines** le 7 décembre 2026 : les dix-huit du 6 décembre, plus Admin et Legal, que Matthieu a ajoutés le soir même. Elle peut encore bouger : Factory pourrait se fondre dans Product (F7), Création pourrait devenir plusieurs conteneurs (F2), et d'autres fonctions support pourraient entrer (F14).
+La carte a **vingt domaines** le 7 décembre 2026 : les dix-huit du 6 décembre, plus Admin et Legal, que Matthieu a ajoutés le soir même. Le 7 décembre, Matthieu a tranché deux points. Factory et Product restent deux domaines : Factory, c'est le CTO, et Product, c'est le CPO. tpb-messaging porte tout format comme un message, donc Création garde un seul conteneur. Lead marketing pourra encore se découper : Matthieu le détaillera.
 
 ## Comment lire la carte
 
-- **Chaque ligne du funnel a ses deux modes.** Lead marketing parle à tous les prospects ; Lead sales parle à un prospect. Self-delivery envoie le suivi à tous ; Delivery traite une commande. C'est le même couple à chaque étage.
-- **Le centre fabrique ce qui se vend.** Offer dit comment on le vend ; Product dit ce qu'on vend.
+- **Chaque ligne du funnel a ses deux modes.** Lead marketing parle à tous les prospects ; Lead sales parle à un prospect. Self-delivery met en route tous les clients par un parcours automatique ; Delivery livre un client à la fois, comme le ferait un humain. C'est le même couple à chaque étage.
+- **Le centre fabrique ce qui se vend.** Offer dit comment on le vend ; Product dit ce qu'on vend ; Factory le fabrique, quand le produit est un logiciel que l'on fait soi-même.
 - **Strategy regarde tout** : les chiffres, les décisions, les projets.
 - **Les fonctions support font tourner l'entreprise** : les comptes, l'administration, le droit, les personnes, les systèmes.
 

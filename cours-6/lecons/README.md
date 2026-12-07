@@ -19,7 +19,7 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 1 | [6](etape-06-les_tpbmc_6_1_6.md) | Le lancement : Julien d'abord, puis Enguerrand |
 | 2 | [7](etape-07-les_tpbmc_6_2_1.md) | Un conteneur par domaine : la règle et la carte |
 | 2 | [8](etape-08-les_tpbmc_6_2_2.md) | Les huit domaines du parcours du client |
-| 2 | [9](etape-09-les_tpbmc_6_2_3.md) | Le centre et la tête : Offer, Product, PLG, Strategy |
+| 2 | [9](etape-09-les_tpbmc_6_2_3.md) | Le centre et la tête : Offer, Product, Factory, PLG, Strategy |
 | 2 | [10](etape-10-les_tpbmc_6_2_4.md) | Les fonctions support : Admin, Legal, Accounting, People, Engineering, IT ops |
 | 2 | [11](etape-11-les_tpbmc_6_2_5.md) | Ce qui n'est pas un domaine : le tri, la plateforme, et la Création encore ouverte |
 | 2 | [12](etape-12-les_tpbmc_6_2_6.md) | Exercice : ranger dix messages dans leur domaine |

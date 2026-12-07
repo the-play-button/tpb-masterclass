@@ -12,31 +12,19 @@ Ce cours décrit une cible. Une partie de cette cible est décidée ; une autre 
 - **Les marges visées** : environ 85 % sur l'agentic container, environ 50 % sur l'agentic factory (partie 8).
 - **La preuve Gorgias avance par petits échantillons**, jusqu'à « same or better » plusieurs fois de suite. Le rejeu complet vient après (partie 7).
 
+### La carte des domaines : tranchée le 7 décembre
+
+Matthieu a répondu le 7 décembre à 01:53 UTC. Ses réponses et les décisions qui en découlent sont dans [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Les domaines où le tri remet un message ». Elles ne reviennent pas en carte.
+
+- **Un conteneur porte autant de skills qu'il en faut.** Il n'y a pas de règle « un skill par plateforme ».
+- **tpb-messaging porte tout format comme un message** : un reel, une vidéo, un commentaire. Création garde un seul conteneur.
+- **Self-delivery est l'onboarding automatisé, 1:many** : la phase de setup qu'on productise. La mise en route personnalisée, client par client, est du Delivery.
+- **Factory et Product sont deux domaines** : Factory, c'est le CTO ; Product, c'est le CPO.
+- Les autres frontières sont tranchées avec ses mots et le framework, chacune avec sa raison, dans le même document. Lead marketing reste à détailler par Matthieu.
+
 ## Ce qui reste ouvert
 
 Une recommandation n'est pas une décision. Chaque ligne ci-dessous s'écrit « je recommande », avec le numéro de sa carte. Les numéros F se répètent d'une étude à l'autre : on nomme donc toujours la carte avec le numéro.
-
-### La carte des domaines (F1 à F17)
-
-Aucune réponse au 7 décembre. Source : [l'étude « Un conteneur par domaine »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md).
-
-- **F1. Lead marketing.** Je recommande un seul conteneur `lead-marketing` par organisation, avec une campagne et un skill par plateforme.
-- **F2. Création.** Il n'y a pas de recommandation : c'est la question ouverte de Matthieu. Le premier critère est : tpb-messaging portera-t-il un reel et une vidéo comme un message ?
-- **F3. Le travail de livraison.** Je recommande Delivery pour toute la logistique, comme le dit Matthieu ; Product reste la roadmap.
-- **F4. La phrase coupée sur Delivery.** Je la lis « pour les produits physiques (WGE, PXP) ».
-- **F5. Le suivi de commande.** Je recommande Self-delivery pour le suivi d'un à plusieurs, et Delivery pour le suivi d'un à un.
-- **F6. Les articles d'onboarding.** Je recommande le Help center pour les articles, et Self-delivery pour les séquences qui y renvoient.
-- **F7. Product et Factory.** Je recommande de fondre le domaine `factory` dans `product`. C'est un changement en production : il attend la réponse.
-- **F8. Engineering et IT ops.** Je recommande deux conteneurs : Engineering fait le logiciel ; IT ops tient le parc et les accès.
-- **F9. Le devis.** Je recommande Offer pour le moteur de devis ; Lead sales l'appelle pendant un deal.
-- **F10. PLG qui va chercher son client.** Je recommande que PLG produise la valeur gratuite, et que l'envoi passe par Lead sales.
-- **F11. TPB Tasks.** Je recommande Strategy ; Project management n'est pas un conteneur à part.
-- **F12. Une déclaration fiscale.** Je recommande Accounting pour le calcul, et Admin pour l'échange avec l'administration.
-- **F13. Une demande DSAR.** Je recommande Legal pour la demande et sa réponse, et IT ops pour la collecte technique.
-- **F14. Les fonctions support.** Je recommande six conteneurs : Accounting, Admin, Legal, People, Engineering, IT ops.
-- **F15. Quand un lead devient client.** Je recommande l'offre acceptée : le lead quitte tpb-lrm et le client vit dans tpb-crm.
-- **F16. Les autres cibles.** Je recommande People pour les Workers, Strategy pour les Partners, et la fonction qui achète pour les Externs.
-- **F17. Les dépôts sans rôle.** Une seule question reste : tpb-api-broker doit-il vivre, ou les connexions restent-elles au bastion ?
 
 ### La carte de l'ERD (Q1 à Q11, H1 à H3, K1 à K6)
 
@@ -48,11 +36,10 @@ Matthieu a répondu le 6 décembre par une demande de repasse DDD, pas par un ch
 - **H1 à H3. Le passage de main.** Je recommande un seul chemin de retour vers le tri, un code de vérification remis seulement à l'agent qui l'attend, et ce critère : un même expéditeur ne remonte jamais deux fois au SUPERVISOR.
 - **K1 à K6. Les deux sortes de skills.** Je recommande deux noms (skill de l'agentic factory, skill de l'agentic container), la sorte lue dans la forme du skill, un seul check tpb-entropy comme garde, les nœuds Opus nommés et comptés au coût de la factory, et un seul espace de skills par organisation.
 
-### La carte du flux (F1 à F9)
+### Le flux (F1 à F9)
 
-Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md).
+Ce ne sont plus des questions : depuis le 7 décembre, ce sont mes recommandations pour les plans d'exécution. Une objection de Matthieu les change. F9 est fait : le tri démarre un cas dans le conteneur de son domaine, sur le même message. Source : [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md).
 
-- **F9. Comment le tri remet un message.** Je recommande l'option B : le tri publie l'événement « message reconnu », et le conteneur démarre sur le même message, dans la même conversation. Un renvoi à une adresse « + » couperait le fil, et WhatsApp n'a pas d'adresse « + ».
 - **F1 à F8. La trace d'un ticket.** Je recommande un identifiant né à l'entrée, la trace de cas de tpb-genai-agents pour les deux mondes, des hooks qui l'écrivent, l'intention posée par le tri, et une revue chaque lundi.
 
 ### La carte du lancement (R, P, Pr, S, C, L)

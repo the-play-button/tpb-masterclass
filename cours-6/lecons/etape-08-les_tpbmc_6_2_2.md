@@ -9,8 +9,8 @@ Le funnel du cours 1 a quatre étages, et chaque étage a ses deux modes. Cela f
 
 ## L : livrer
 
-- **Self-delivery** (un à plusieurs). Matthieu : « simple des articles pour faciliter l'on boarding et des sequences d'emails d'on boarding, suivi de commandes etc pour produits physique ». Nos logiciels : tpb-scheduler et tpb-email-service pour les séquences, tpb-shipping pour le statut d'un colis. Le marché : Customer.io, AfterShip.
-- **Delivery** (un à un). Matthieu : « c'est le lieu de toute le logistique de livraison et suivi de commande ». Nos logiciels : tpb-wms, tpb-inventory, tpb-fulfillment, tpb-shipping, tpb-returns, et l'EDI de WGE. Le marché : les transporteurs, les WMS, les plateformes EDI.
+- **Self-delivery** (un à plusieurs). Matthieu, le 7 décembre : « tout ce qui est on boarding automatisé 1:many » ; « En gros c'est la phase de setup qu'on productise ». On la fait d'abord en agentique, dans un conteneur, pour absorber les erreurs qu'on ne peut pas anticiper. Elle passe ensuite dans le logiciel, et le client se configure seul. L'exemple de TPB est son skill hub d'onboarding : un sous-skill par profil, qui donne les accès sans envoyer aucun e-mail. Pour un produit physique, la case est presque vide.
+- **Delivery** (un à un). Matthieu : « c'est le lieu de toute le logistique de livraison et suivi de commande ». Il porte aussi la mise en route faite en agentique et personnalisée, comme le ferait un humain : une séquence d'e-mails d'onboarding personnalisée, par exemple. Nos logiciels : tpb-wms, tpb-inventory, tpb-fulfillment, tpb-shipping, tpb-returns, et l'EDI de WGE. Le marché : les transporteurs, les WMS, les plateformes EDI.
 
 ## CARE : les clients
 
@@ -24,11 +24,11 @@ Le funnel du cours 1 a quatre étages, et chaque étage a ses deux modes. Cela f
 
 ## Trois frontières à connaître
 
-Ces frontières sont des recommandations, pas encore des décisions (leçon 6) :
+Ces frontières sont décidées depuis le 7 décembre 2026 (leçon 6) :
 
-- **Le suivi de commande** est dans Self-delivery et dans Delivery. Je recommande : Self-delivery fait le suivi pour tous (une page, un e-mail automatique) ; Delivery traite une commande (une exception de transport, un message personnel). C'est F5.
-- **Les articles d'onboarding** : je recommande une seule source. Help center tient les articles ; Self-delivery tient les séquences qui y renvoient. C'est F6.
-- **Quand un lead devient client** : je recommande « à l'offre acceptée », comme le dit le framework. Le lead quitte tpb-lrm, et le client vit dans tpb-crm. C'est F15.
+- **Le suivi de commande** vit dans Delivery, même quand il est automatique : pour un produit physique, Matthieu dit que la case Self-delivery est vide.
+- **Self-delivery ou Delivery** : un parcours automatique pour tous les clients est du Self-delivery ; une mise en route personnalisée, client par client, est du Delivery.
+- **Quand un lead devient client** : à l'offre acceptée, comme le dit le framework. Le lead quitte tpb-lrm, et le client vit dans tpb-crm.
 
 ## À retenir
 
