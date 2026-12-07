@@ -40,4 +40,4 @@ Ces coûts sont **au prix public des modèles**. Aujourd'hui, l'agentic factory 
 - Les marges visées : 85 % sur le container, environ 50 % sur la factory.
 - On compare au prix public des modèles, avec le coût réel à côté.
 
-Source : [l'étude « Le coût d'un ticket »](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit) ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « Les décisions », Le prix.
+Source : [l'étude « Le coût d'un ticket »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md) ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « Les décisions », Le prix.

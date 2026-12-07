@@ -32,4 +32,4 @@ L'étude de l'ERD les liste. La factory n'a pas de graphe : ses workflows sont d
 - Le SUPERVISOR, ses orchestrateurs et ses voies en sont les pièces.
 - Un ticket y coûte environ 18 $ : elle ne sert que pour ce qui est nouveau.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie « Les deux mondes, pièce par pièce » ; l'étude « Le coût d'un ticket » ([le document](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit)).
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Les deux mondes, pièce par pièce » ; l'étude « Le coût d'un ticket » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md)).

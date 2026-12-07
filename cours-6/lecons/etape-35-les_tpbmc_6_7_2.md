@@ -37,4 +37,4 @@ Le rejeu de masse et le shadow ne viennent **qu'après** la distillation sur de 
 - Le shadow suit le présent, avec un envoi prouvé à zéro.
 - Les deux viennent après la distillation.
 
-Source : [l'étude « La preuve Gorgias »](https://docs.google.com/document/d/1dO9coj1BLaTdMcLmkOECSXhVbqulxqt5ieQZTXgXS-g/edit) ; le skill « backtest and shadow an agent ».
+Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; le skill « backtest and shadow an agent ».

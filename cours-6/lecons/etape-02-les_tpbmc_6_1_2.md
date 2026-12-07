@@ -31,4 +31,4 @@ Un cas commence souvent dans la factory. Quand il se répète, il devient un wor
 - Le superviseur est vendu avec, même s'il coûte cher.
 - Le conteneur fait le répétable ; la factory fait le nouveau.
 
-Source : l'étude « Comment je lance mon produit » ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)) ; la doctrine de TPB, § 22 « Un message va d'abord à un workflow ».
+Source : l'étude « Comment je lance mon produit » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)) ; la doctrine de TPB, § 22 « Un message va d'abord à un workflow ».

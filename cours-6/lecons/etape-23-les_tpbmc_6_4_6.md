@@ -31,4 +31,4 @@ Un conteneur n'utilise une connexion que si son titulaire y a consenti. Une conn
 - Chaque organisation tourne isolée, sans accès à l'usine.
 - Les décisions S1, S2 et S5 sont des recommandations, en attente de Matthieu.
 
-Source : [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « La sécurité », décisions S1 à S5.
+Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La sécurité », décisions S1 à S5.

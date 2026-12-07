@@ -42,4 +42,4 @@ Ce qui est commun aux deux mondes, c'est une forme : une doctrine, des skills ac
 - Une version ne change jamais ; une instance se règle dans le contrat de sa version.
 - L'agent n'est pas une entité : sa définition est une valeur de la version, son exécution est un run.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie 8 « La repasse DDD ».
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie 8 « La repasse DDD ».

@@ -40,4 +40,4 @@ Après un cas, une question améliore le skill : « qu'est-ce qui t'aurait aidé
 - L'agent reçoit un travail déjà fait en grande partie : il coûte moins et se trompe moins.
 - C'est un usage de la séquence, pas une table.
 
-Source : la doctrine de TPB, § 22 ; [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), partie « Pourquoi la trace compte ».
+Source : la doctrine de TPB, § 22 ; [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Pourquoi la trace compte ».

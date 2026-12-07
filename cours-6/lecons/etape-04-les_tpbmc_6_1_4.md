@@ -30,4 +30,4 @@ L'écart est de plus de cent fois. C'est pour ça qu'un cas qui se répète doit
 - Marges visées : 85 % sur le conteneur, environ 50 % sur la factory.
 - Un ticket du conteneur doit coûter moins de 0,135 $ ; un ticket de la factory coûte environ cent fois plus.
 
-Sources : l'étude « Le coût d'un ticket » ([le document](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit)) ; l'étude « Comment je lance mon produit », décision Pr1 ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)).
+Sources : l'étude « Le coût d'un ticket » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md)) ; l'étude « Comment je lance mon produit », décision Pr1 ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)).

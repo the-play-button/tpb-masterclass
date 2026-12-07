@@ -40,4 +40,4 @@ Sans trace, rien ne se compte. Une trace propre de chaque ticket permet de dire 
 - Deux fois : on observe. Trois fois, ou une fréquence connue : on propose un workflow.
 - Le skill finit en workflow sous Sonnet ; le LLM garde l'inconnu.
 
-Source : la doctrine de TPB, § 22 ; [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), parties « Le workflow de capitalisation » et « Ce que montre la semaine du 30/11 au 06/12 ».
+Source : la doctrine de TPB, § 22 ; [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), parties « Le workflow de capitalisation » et « Ce que montre la semaine du 30/11 au 06/12 ».

@@ -52,4 +52,4 @@ Matthieu, le 6 décembre 2026 : « cote TPB qui est un SaaS c'est une grosse par
 - L'agent de roadmap du conteneur Product reçoit chaque demande de capacité.
 - Un passage de main va où sa cause le dit.
 
-Source : [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), parties « Ce que nous vendons » et « La roadmap et son agent » ; [l'étude « Un conteneur par domaine »](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit), F7.
+Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), parties « Ce que nous vendons » et « La roadmap et son agent » ; [l'étude « Un conteneur par domaine »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md), F7.

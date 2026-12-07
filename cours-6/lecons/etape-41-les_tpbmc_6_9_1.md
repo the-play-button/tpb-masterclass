@@ -18,7 +18,7 @@ Une recommandation n'est pas une décision. Chaque ligne ci-dessous s'écrit « 
 
 ### La carte des domaines (F1 à F17)
 
-Aucune réponse au 7 décembre. Source : [l'étude « Un conteneur par domaine »](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit).
+Aucune réponse au 7 décembre. Source : [l'étude « Un conteneur par domaine »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md).
 
 - **F1. Lead marketing.** Je recommande un seul conteneur `lead-marketing` par organisation, avec une campagne et un skill par plateforme.
 - **F2. Création.** Il n'y a pas de recommandation : c'est la question ouverte de Matthieu. Le premier critère est : tpb-messaging portera-t-il un reel et une vidéo comme un message ?
@@ -40,7 +40,7 @@ Aucune réponse au 7 décembre. Source : [l'étude « Un conteneur par domaine �
 
 ### La carte de l'ERD (Q1 à Q11, H1 à H3, K1 à K6)
 
-Matthieu a répondu le 6 décembre par une demande de repasse DDD, pas par un choix. La repasse a changé Q1 et Q4 (partie 5). Source : [l'étude de l'ERD](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit).
+Matthieu a répondu le 6 décembre par une demande de repasse DDD, pas par un choix. La repasse a changé Q1 et Q4 (partie 5). Source : [l'étude de l'ERD](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md).
 
 - **Q1. L'agent.** Je recommande : la définition d'un agent est une valeur de la version du moteur ; son exécution est le run ; le contrat commun aux deux mondes est le profil d'agent.
 - **Q4. Le workflow.** Je recommande de garder campagne, séquence et exécution. « Workflow » est le mot d'une personne pour une campagne et ses séquences, pas une table.
@@ -50,20 +50,20 @@ Matthieu a répondu le 6 décembre par une demande de repasse DDD, pas par un ch
 
 ### La carte du flux (F1 à F9)
 
-Source : [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit).
+Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md).
 
 - **F9. Comment le tri remet un message.** Je recommande l'option B : le tri publie l'événement « message reconnu », et le conteneur démarre sur le même message, dans la même conversation. Un renvoi à une adresse « + » couperait le fil, et WhatsApp n'a pas d'adresse « + ».
 - **F1 à F8. La trace d'un ticket.** Je recommande un identifiant né à l'entrée, la trace de cas de tpb-genai-agents pour les deux mondes, des hooks qui l'écrivent, l'intention posée par le tri, et une revue chaque lundi.
 
 ### La carte du lancement (R, P, Pr, S, C, L)
 
-Matthieu a demandé une passe plus profonde le 6 décembre. La seconde passe attend sa réponse. Source : [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit).
+Matthieu a demandé une passe plus profonde le 6 décembre. La seconde passe attend sa réponse. Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md).
 
 - **R1 à R5. La roadmap.** Je recommande la roadmap dans le BC tasks, un routage des passages de main par classe, un agent de roadmap qui avance seul sous quatre conditions, et une adoption automatique des versions après un rejeu en ombre.
 - **P1 à P5. Le produit.** Je recommande Julien (WGE) en premier, le canal que le dirigeant utilise déjà, Matthieu qui monte la phase tant que TPB a moins de trois clients, et une instance du help desk pour TPB avant le premier client.
 - **Pr1 à Pr3. Le prix.** Je recommande un prix par interaction résolue, ancré sur Gorgias (0,90 $), la refacturation existante pour WGE, et le pool de comptes partagés.
 - **S1 à S5. La sécurité.** Je recommande un runner par organisation, l'audit du bastion visible par le client, une vérification des conditions d'Anthropic avant la première facture, et l'expéditeur vérifié comme appelant, posé au nœud du tri.
-- **C1 à C5. Le coût.** Je recommande le ticket enregistré sur le run, une route de lecture des coûts, un relevé chaque lundi, le coût sur la carte, et le prix public des modèles comme base. Source : [l'étude « Le coût d'un ticket »](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit).
+- **C1 à C5. Le coût.** Je recommande le ticket enregistré sur le run, une route de lecture des coûts, un relevé chaque lundi, le coût sur la carte, et le prix public des modèles comme base. Source : [l'étude « Le coût d'un ticket »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md).
 - **L1 à L5. Le dream.** Je recommande un dream déclaré par chaque moteur et allumé sur accord, une passe chaque semaine par défaut, les améliorations communes dans la roadmap de TPB, une mesure par la part des propositions gardées, et des dreams de machine et de conteneur séparés.
 
 ## Comment challenger

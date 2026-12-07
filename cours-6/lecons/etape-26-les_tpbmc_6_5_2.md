@@ -40,4 +40,4 @@ Matthieu, doctrine § 22 : « Une campagne reçoit le message, et sa séquence l
 - L'exécution est un sujet qui traverse une séquence.
 - « Workflow » nomme la forme, pas une entité.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie 8 « La repasse DDD », sections 1 et 2.
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie 8 « La repasse DDD », sections 1 et 2.

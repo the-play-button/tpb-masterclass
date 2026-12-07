@@ -37,4 +37,4 @@ Je recommande de la lire dans sa forme (décision K2) : un skill qui porte un fi
 - Une sorte ne remplace pas l'autre.
 - Les décisions K1 à K6 sont des recommandations, en attente de Matthieu.
 
-Source : la doctrine de TPB, § 22 ; [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie « Deux sortes de skills ».
+Source : la doctrine de TPB, § 22 ; [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Deux sortes de skills ».

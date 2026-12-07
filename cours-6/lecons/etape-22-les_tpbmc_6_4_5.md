@@ -29,4 +29,4 @@ Le client, lui, n'écrit pas au SUPERVISOR. Il aura un **assistant** : une campa
 - Le client écrit à son assistant : ses messages suivent le flux du produit, par le tri.
 - Les deux flux ne se mélangent pas : coût, sécurité et mesure l'exigent.
 
-Source : [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), partie « Le flux cible d'un ticket » ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « Ce que nous vendons ».
+Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket » ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « Ce que nous vendons ».

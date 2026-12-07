@@ -49,4 +49,4 @@ Les données existent : l'usage de chaque tour, le coût de chaque exécution d'
 - Chaque geste qui passe au container a un coût qui tombe, souvent à zéro.
 - Le coût exact d'un ticket demande que le ticket soit posé sur chaque exécution.
 
-Source : [l'étude « Le coût d'un ticket »](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit).
+Source : [l'étude « Le coût d'un ticket »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md).

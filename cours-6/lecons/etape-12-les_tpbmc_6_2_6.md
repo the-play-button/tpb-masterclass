@@ -36,4 +36,4 @@ Les messages 1, 2, 3, 4, 6 et 10 viennent des premiers cas réels de nos clients
 - Deux messages qui se ressemblent peuvent aller à deux domaines : « où est ma commande ? » va au Help desk ; « envoie le suivi à tous les acheteurs » va au Self-delivery.
 - Quand tu hésites, cherche la frontière dans la liste F1 à F17 de l'étude.
 
-Source : l'étude « Un conteneur par domaine » ([le document](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit)), parties 3 et 6.
+Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 3 et 6.

@@ -44,4 +44,4 @@ Chaque pièce évolue par stades, « comme un Pokémon ». Une pièce ne monte d
 - Un skill descend par découpage, jamais par copie.
 - Une pièce ne monte d'un stade que sur une mesure.
 
-Source : la doctrine de TPB, § 22 ; [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie « L'évolution de chaque pièce » ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « Le parcours d'un client : Julien (WGE) ».
+Source : la doctrine de TPB, § 22 ; [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « L'évolution de chaque pièce » ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « Le parcours d'un client : Julien (WGE) ».

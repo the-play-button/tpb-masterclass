@@ -32,4 +32,4 @@ Dans le framework du cours 1, proposer plus à un client existant, c'est **CARE*
 - Un message vers un domaine non souscrit reçoit une proposition, jamais un silence.
 - C'est du CARE : une occasion de vente, pas une erreur.
 
-Source : l'étude « Comment je lance mon produit », partie « Ce que nous vendons » ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)).
+Source : l'étude « Comment je lance mon produit », partie « Ce que nous vendons » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)).

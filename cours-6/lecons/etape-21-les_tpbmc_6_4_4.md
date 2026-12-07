@@ -35,4 +35,4 @@ Le SUPERVISOR tourne sous Opus. Une décision lui coûte environ 2 $, puis le tr
 - Il écrit à l'humain par une carte, un brouillon ou une note.
 - Il renvoie une amélioration au conteneur : le même genre de message ne doit pas remonter deux fois.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie « Le retour d'une décision au conteneur » ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « La roadmap et son agent ».
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Le retour d'une décision au conteneur » ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La roadmap et son agent ».

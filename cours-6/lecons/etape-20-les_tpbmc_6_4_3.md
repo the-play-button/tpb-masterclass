@@ -31,4 +31,4 @@ Aujourd'hui, seul le conteneur Accounting écrit un passage de main de cette for
 - Rien ne part au-delà de sa phase.
 - Quand il ne sait pas, il écrit un passage de main, avec sa raison.
 
-Source : [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), partie « Le flux cible d'un ticket » ; la chaîne conteneur, SUPERVISOR, humain, décrite dans l'initiative « Les containers par organisation ».
+Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket » ; la chaîne conteneur, SUPERVISOR, humain, décrite dans l'initiative « Les containers par organisation ».

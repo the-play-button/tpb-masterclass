@@ -51,3 +51,5 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 8 | [38](etape-38-les_tpbmc_6_8_1.md) | Ce que coûte un ticket, de chaque côté |
 | 8 | [39](etape-39-les_tpbmc_6_8_2.md) | Suivre le coût de chaque ticket |
 | 8 | [40](etape-40-les_tpbmc_6_8_3.md) | Exercice : lire le coût d'un ticket |
+| 9 | [41](etape-41-les_tpbmc_6_9_1.md) | Les décisions encore ouvertes, à challenger |
+| 9 | [42](etape-42-les_tpbmc_6_9_2.md) | Quiz — Cours 6 : la cible de TPB |

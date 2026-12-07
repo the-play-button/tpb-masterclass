@@ -42,4 +42,4 @@ Le premier critère est simple : tpb-messaging saura-t-il porter un reel ou une 
 - La plateforme sert tous les conteneurs : bastion, genai-agents, scheduler, kms, messaging, telemetry, approval, sdk.
 - La Création est une question ouverte (F2) : un conteneur ou plusieurs.
 
-Source : l'étude « Un conteneur par domaine » ([le document](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit)), parties 2, 4 et 5.
+Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 2, 4 et 5.

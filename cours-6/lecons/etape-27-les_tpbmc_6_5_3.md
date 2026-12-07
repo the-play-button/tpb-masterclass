@@ -34,4 +34,4 @@ Aujourd'hui, monter la phase d'une instance est le geste de Matthieu, sur une pr
 - La phase a trois plafonds ; la plus basse s'applique, calculée une seule fois.
 - Le planificateur lit le plafond de l'instance par un événement : un écrivain, une projection.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie 8 « La repasse DDD », section 3.
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie 8 « La repasse DDD », section 3.

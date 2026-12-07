@@ -32,4 +32,4 @@ Un ticket de support dans l'agentic container coûte environ **0,14 $**, contre 
 - L'agent du conteneur tourne sous Sonnet, sur un cas déjà préparé.
 - Un conteneur naît en dry-run, et un humain monte sa phase sur la preuve.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), parties « Ce que l'ERD contient aujourd'hui » et « Les deux mondes, pièce par pièce » ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « Le coût d'un ticket ».
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), parties « Ce que l'ERD contient aujourd'hui » et « Les deux mondes, pièce par pièce » ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « Le coût d'un ticket ».

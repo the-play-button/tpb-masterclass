@@ -36,4 +36,4 @@ Ces frontières sont des recommandations, pas encore des décisions (leçon 6) :
 - Chaque domaine remplace un logiciel du marché que le client connaît déjà.
 - Le mode départage deux domaines voisins : un à plusieurs, ou un à un.
 
-Source : l'étude « Un conteneur par domaine » ([le document](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit)), partie 3.
+Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), partie 3.

@@ -54,4 +54,4 @@ PXP paie 0,90 $ à Gorgias par interaction automatisée. Le même travail nous c
 - Sonnet, bien outillé, bat Opus sur ce travail répété.
 - Chaque perte a une classe, corrigée à sa source ; la série « same or better » n'est pas encore atteinte.
 
-Source : [l'étude « La preuve Gorgias »](https://docs.google.com/document/d/1dO9coj1BLaTdMcLmkOECSXhVbqulxqt5ieQZTXgXS-g/edit) ; la mémoire du skill de distillation (« pxp-support »), relue le 7 décembre 2026.
+Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; la mémoire du skill de distillation (« pxp-support »), relue le 7 décembre 2026.

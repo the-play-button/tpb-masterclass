@@ -34,4 +34,4 @@ Chez un client, tu verras des demandes du type « ajoute ce champ à la séquenc
 - Un concept appartient à son domaine, pas à la table qui le stocke.
 - Un compte qui se déduit ne se stocke pas.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie 8 « La repasse DDD », sections 2 et 4.
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie 8 « La repasse DDD », sections 2 et 4.

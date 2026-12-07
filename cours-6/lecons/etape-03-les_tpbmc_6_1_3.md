@@ -37,4 +37,4 @@ Chaque instance a une **phase** : en ombre (elle travaille et n'envoie rien), en
 - Une demande de capacité va à la roadmap, jamais à un développement chez le client.
 - Monter une phase est le geste d'un humain, sur la preuve.
 
-Source : l'étude « Comment je lance mon produit », parties « Ce que nous vendons » et « La roadmap et son agent » ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)).
+Source : l'étude « Comment je lance mon produit », parties « Ce que nous vendons » et « La roadmap et son agent » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)).

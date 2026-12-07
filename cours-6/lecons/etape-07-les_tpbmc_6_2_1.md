@@ -43,4 +43,4 @@ La carte a **vingt domaines** le 7 décembre 2026 : les dix-huit du 6 décembre,
 - Le funnel donne la ligne ; le mode (un à plusieurs, un à un) donne la colonne.
 - La carte a vingt domaines aujourd'hui, et trois questions ouvertes peuvent la changer.
 
-Source : l'étude « Un conteneur par domaine » ([le document](https://docs.google.com/document/d/1Zr7oFTM_zc8aYdM8ExKxCTVM7rkWmJvwLU9D8eY-7N8/edit)), parties 2 et 3.
+Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 2 et 3.

@@ -38,4 +38,4 @@ Le meilleur feedback ne demande aucun effort à personne. Quand une personne cor
 - Le meilleur feedback ne coûte rien : c'est l'écart entre ce que l'agent propose et ce que la personne fait.
 - Chaque conteneur a sa boucle : poser les feedbacks, puis les prendre en compte.
 
-Source : [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « La boucle de feedback et le dream de chaque conteneur ».
+Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La boucle de feedback et le dream de chaque conteneur ».

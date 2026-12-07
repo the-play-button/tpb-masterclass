@@ -26,4 +26,4 @@ Fais chaque calcul, puis lis le corrigé. Les prix sont au prix public des modè
 - La factory coûte cher ; elle se justifie pour l'inconnu, et elle se refacture.
 - Un geste répété dans la factory est une économie qui attend son workflow.
 
-Source : [l'étude « Le coût d'un ticket »](https://docs.google.com/document/d/1xRfI3CevPzNKxyZ34Hiahz27HkYKH_ChPNWNyqauNY8/edit) ; [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « La boucle de feedback et le dream ».
+Source : [l'étude « Le coût d'un ticket »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/5-cout-d-un-ticket.md) ; [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md), partie « La boucle de feedback et le dream ».

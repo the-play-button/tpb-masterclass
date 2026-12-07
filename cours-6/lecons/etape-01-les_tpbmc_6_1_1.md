@@ -26,4 +26,4 @@ Ce qui manque au produit ne se code pas chez le client. Ça remonte à la roadma
 - Elle se découpe en un conteneur par domaine du framework.
 - Ton rôle de FDE : installer, régler, prouver, faire remonter.
 
-Source : l'étude « Comment je lance mon produit », partie « Ce que nous vendons » ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)).
+Source : l'étude « Comment je lance mon produit », partie « Ce que nous vendons » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)).

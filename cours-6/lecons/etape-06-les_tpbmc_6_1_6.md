@@ -31,4 +31,4 @@ Enguerrand vient ensuite, après la création de son identité dans l'organisati
 - Le parcours va de l'installation en ombre à l'envoi, sur la preuve.
 - Un cas connu reste dans le conteneur ; un besoin nouveau va à la roadmap.
 
-Source : l'étude « Comment je lance mon produit », partie « Le parcours d'un client : Julien (WGE) » ([le document](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit)).
+Source : l'étude « Comment je lance mon produit », partie « Le parcours d'un client : Julien (WGE) » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md)).

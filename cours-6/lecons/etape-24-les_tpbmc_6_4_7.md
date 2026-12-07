@@ -37,4 +37,4 @@ Puis réponds à une quatrième : qu'est-ce qui manque pour que le même genre d
 - Suis toujours un message nœud par nœud : tri, conteneur, SUPERVISOR, humain.
 - Un message bien traité par le SUPERVISOR n'est pas fini : sa décision doit revenir au conteneur.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie « Le cas d'école : trois messages du 06/12 à 18:27 UTC ».
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie « Le cas d'école : trois messages du 06/12 à 18:27 UTC ».

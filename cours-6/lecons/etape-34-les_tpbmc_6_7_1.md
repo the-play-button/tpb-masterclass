@@ -38,4 +38,4 @@ Monter une phase est le geste d'un humain. Aujourd'hui, c'est celui de Matthieu.
 - Rien ne part pendant la preuve ; l'instance réelle du client n'est jamais touchée.
 - La preuve décide de la phase, et un humain monte la phase.
 
-Source : [l'étude « La preuve Gorgias »](https://docs.google.com/document/d/1dO9coj1BLaTdMcLmkOECSXhVbqulxqt5ieQZTXgXS-g/edit) ; le skill de la distillation d'un conteneur agentique.
+Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; le skill de la distillation d'un conteneur agentique.

@@ -28,4 +28,4 @@ Les messages personnels de Matthieu au SUPERVISOR restent hors des conteneurs : 
 - Le client n'apprend rien de nouveau : il écrit là où il écrit déjà.
 - Chaque message garde l'organisation de sa boîte.
 
-Source : [l'étude du flux tracé](https://docs.google.com/document/d/1C9VpmdKQZc2yifgY0hHHEJ2FZhJTD6S1Eks1MHF86C8/edit), partie « Le flux cible d'un ticket ».
+Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket ».

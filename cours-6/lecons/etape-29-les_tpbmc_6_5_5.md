@@ -27,4 +27,4 @@ Pour chaque question, dis quel BC et quel agrégat sont concernés. Puis lis le 
 - Avant d'écrire une donnée, nomme le BC et l'agrégat qui la possèdent.
 - Une capacité nouvelle passe par une version du moteur ; un réglage passe par l'instance.
 
-Source : [l'étude de l'ERD du conteneur](https://docs.google.com/document/d/1sSSn7gvxPzskECChReqaBf5YD4NRKlkRXn68lsX3NWM/edit), partie 8 « La repasse DDD ».
+Source : [l'étude de l'ERD du conteneur](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/1-erd-du-conteneur-agentique.md), partie 8 « La repasse DDD ».
