@@ -57,7 +57,7 @@ Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-master
 
 ### La carte du lancement (R, P, Pr, S, C, L)
 
-Matthieu a demandé une passe plus profonde le 6 décembre. La seconde passe attend sa réponse. Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md).
+Matthieu a fermé la carte de la seconde passe le 6 décembre : il n'est pas contre ce qu'il a lu, et ces recommandations entrent dans les plans d'exécution. Elles ne reviennent pas en carte ; elles restent à challenger. Source : [l'étude du lancement](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/4-comment-je-lance-mon-produit.md).
 
 - **R1 à R5. La roadmap.** Je recommande la roadmap dans le BC tasks, un routage des passages de main par classe, un agent de roadmap qui avance seul sous quatre conditions, et une adoption automatique des versions après un rejeu en ombre.
 - **P1 à P5. Le produit.** Je recommande Julien (WGE) en premier, le canal que le dirigeant utilise déjà, Matthieu qui monte la phase tant que TPB a moins de trois clients, et une instance du help desk pour TPB avant le premier client.
@@ -69,7 +69,7 @@ Matthieu a demandé une passe plus profonde le 6 décembre. La seconde passe att
 ## Comment challenger
 
 - Lis la recommandation, puis sa source. Cherche le cas qu'elle ne couvre pas.
-- Une objection s'écrit sur la carte de tpb-approval, avec son numéro et le nom de la carte.
+- Une objection s'écrit sur la carte de tpb-approval, avec son numéro et le nom de la carte. Pour la carte du lancement, déjà fermée, elle s'écrit au SUPERVISOR, avec son numéro.
 - Ta réponse change l'étude, puis le cours, puis les plans d'exécution. Le livrable final, ce sont ces plans.
 
 ## Où se place ce cours
