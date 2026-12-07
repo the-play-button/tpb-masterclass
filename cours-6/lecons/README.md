@@ -40,3 +40,7 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 5 | [27](etape-27-les_tpbmc_6_5_3.md) | L'intention et la phase |
 | 5 | [28](etape-28-les_tpbmc_6_5_4.md) | Les frontières : ce que le conteneur possède, et ce qu'il lit chez les autres |
 | 5 | [29](etape-29-les_tpbmc_6_5_5.md) | Exercice : lire l'ERD du conteneur |
+| 6 | [30](etape-30-les_tpbmc_6_6_1.md) | Ce qu'est un feedback |
+| 6 | [31](etape-31-les_tpbmc_6_6_2.md) | Le dream d'un conteneur |
+| 6 | [32](etape-32-les_tpbmc_6_6_3.md) | D'un skill à un workflow : la répétition décide |
+| 6 | [33](etape-33-les_tpbmc_6_6_4.md) | Le context priming : préparer le travail avant l'agent |

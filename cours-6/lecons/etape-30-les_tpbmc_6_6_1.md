@@ -1,0 +1,41 @@
+# Ce qu'est un feedback
+
+Un conteneur s'améliore par ses cas. Cette partie montre comment : il pose des feedbacks pendant le travail, puis son dream les prend en compte.
+
+## La règle de Matthieu
+
+Matthieu, le 6 décembre 2026, sur la carte du Rêve du support :
+
+> « Pour moi, tout conteneur agentique doit avoir sa feedback loop. […] La feedback loop, c'est poser les feedbacks, mais après, il faut les prendre en compte, ces feedbacks, et c'est ça, le dream. »
+
+## Un feedback est un fait, pas un avis
+
+Un feedback est un fait posé **pendant le travail**, jamais un avis rédigé après coup. En voici les sortes :
+
+- le sort d'un brouillon : envoyé tel quel, modifié, rejeté ;
+- une note ou un CSAT (la satisfaction) du client ;
+- un passage de main, avec sa cause ;
+- une intention corrigée ;
+- le pouce posé sur un guardrail (son verdict était juste, ou faux) ;
+- une décision du SUPERVISOR ou de Matthieu sur un cas ;
+- le coût mesuré du cas.
+
+## Pourquoi « pendant le travail »
+
+Un fait posé sur le moment est exact et gratuit. Un avis écrit plus tard dépend de la mémoire de celui qui l'écrit, et il coûte un appel de modèle.
+
+Le meilleur feedback ne demande aucun effort à personne. Quand une personne corrige un brouillon avant de l'envoyer, l'écart entre le brouillon et l'envoi **est** le feedback.
+
+## Les trois principes de la boucle
+
+1. **Les conteneurs sont fixes et opinionated.** Chaque domaine a un seul conteneur, le même pour toute organisation. Une organisation règle son instance ; elle ne dessine pas son conteneur.
+2. **Chaque conteneur a sa boucle, en deux temps** : il pose les feedbacks, puis son dream les relit et propose des améliorations.
+3. **Le dream change d'un conteneur à l'autre.** Le squelette est commun ; ce qu'il lit, ce qu'il écrit et sa cadence suivent le domaine.
+
+## À retenir
+
+- Un feedback est un fait posé pendant le travail : le sort d'un brouillon, une note, un passage de main, une correction.
+- Le meilleur feedback ne coûte rien : c'est l'écart entre ce que l'agent propose et ce que la personne fait.
+- Chaque conteneur a sa boucle : poser les feedbacks, puis les prendre en compte.
+
+Source : [l'étude du lancement](https://docs.google.com/document/d/1Ufp3AWdyO9SYFCcUMqf5IzR8wq0OAbJPLODmOk2AfOM/edit), partie « La boucle de feedback et le dream de chaque conteneur ».
