@@ -13,6 +13,11 @@ En bas de la carte, des domaines ne parlent pas aux clients. Ils font tourner l'
 | Engineering | Développer et opérer les logiciels de l'entreprise | tpb-devops, tpb-entropy, tpb-git |
 | IT ops | Le parc, les postes et les accès de chaque organisation | tpb-it-ops, tpb-mdm, tpb-fleet ; les accès passent par tpb-bastion, de la plateforme (leçon 5) |
 
+## Ce que Matthieu a décidé pour People et IT ops
+
+- **People : un départ démarre sur la demande écrite du responsable.** Matthieu a répondu « Oui » le 6 décembre 2026 (carte `conteneur-people-ce-qui-declenche-un-depart`). Le message du responsable arrive au tri, classé People. Le conteneur prépare en brouillon la liste des accès à fermer, puis passe la main ; il ne coupe rien et n'envoie rien.
+- **IT ops : le conteneur agit sur les postes par le RMM, sans validation une à une.** Matthieu, le 4 décembre 2026 (carte `conteneur-it-wge-commandes-rmm`) : « C'est pas oui, mais Hugo valide un à un. Non, non, la réponse, c'est un grand, grand oui ! Les agences sont autonomes, et on a créé tout ça pour que l'autonomie soit maximale, pas pour que Hugo soit dans la boucle tout le temps. » Un petit skill de prudence évite de gêner une personne qui utilise son poste.
+
 ## Admin et Legal : les deux oubliés
 
 Matthieu les a ajoutés le 6 décembre au soir.

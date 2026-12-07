@@ -21,6 +21,8 @@ Cette règle est dans la doctrine de TPB depuis le 6 décembre. Une sorte de ski
 | Sa forme | Long, avec des scripts et des références | Court, en « SI … ALORS … », avec ses intentions |
 | Son coût par ticket | Environ 18 $ en médiane | Environ 0,14 $ |
 
+Matthieu, le 6 décembre 2026, sur le help desk de KOMDAB : « Les procédures côté skill Gordias, c'est plutôt des `if`, `then`, `else`, `when`, etc. » ; « dans le container, il faut des skills de procédure, vraiment. »
+
 ## Les pièges que tu verras chez un client
 
 - **Un agent Opus logé dans un conteneur.** C'est déjà le cas : le mainteneur du tri, quatre agents de Lead sales et trois d'Accounting tournent sous Opus avec des skills de la factory. Je recommande de les garder, de les nommer comme des voies de la factory, et de les compter à son coût (décision K4).

@@ -29,7 +29,7 @@ Sinon, il écrit une carte produit à Matthieu. Le client entend alors : « J'ai
 
 ## La phase
 
-Chaque instance a une **phase** : `dry-run` (elle travaille et n'envoie rien), `draft` (un humain valide chaque envoi), puis `live` (elle envoie seule). Une instance naît en `dry-run`. Monter une phase est un geste humain, sur une preuve. L'**ombre** (shadow) n'est pas une phase : c'est un réglage de l'instance qui la plafonne en `dry-run`, comme chez PXP.
+Chaque instance a une **phase** : `dry-run` (elle travaille et n'envoie rien), `draft` (un humain valide chaque envoi), puis `live` (elle envoie seule). Une instance naît en `dry-run`. Monter une phase est un geste humain, sur une preuve. L'**ombre** (shadow) n'est pas une phase : c'est un réglage de l'instance qui la plafonne en `dry-run`, comme chez PXP pendant la preuve Gorgias. Il ne sert qu'à une preuve. Matthieu, le 6 décembre 2026, sur la carte du dépôt comptable de MML : « Mettre une ombre sur le container, pour moi, ça veut rien dire. » Le conteneur agentique Accounting qui reproduit le travail de l'expert-comptable (ComptaStar, pour MML Capital) n'est pas en ombre : « c'est le fonctionnement nominal d'un conteneur agentique que de reproduire le travail du comptable ».
 
 ## À retenir
 

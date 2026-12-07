@@ -23,7 +23,7 @@ Un conteneur agentique sans procédure passe la main pour chaque cas, et Matthie
 
 ## Le trou connu
 
-Aujourd'hui, seul le moteur accounting écrit un passage de main de cette forme. Le support passe la main à un humain par un autre chemin, et la raison est encore du texte libre. La partie 6 montre comment la boucle se referme.
+Depuis le 6 décembre 2026 à 14:08 UTC (D6, en production sur le geste de Matthieu), un passage de main porte une classe typée et repart avec une amélioration proposée. Les moteurs accounting et it-ops l'écrivent. Le support passe encore la main à un humain par un autre chemin. La partie 6 montre comment la boucle se referme.
 
 ## À retenir
 

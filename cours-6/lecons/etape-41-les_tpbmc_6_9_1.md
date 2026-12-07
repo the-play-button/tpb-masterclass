@@ -2,7 +2,7 @@
 
 Ce cours décrit une cible. Une partie de cette cible est décidée ; une autre partie attend encore la réponse de Matthieu. Cette leçon sépare les deux. Elle donne chaque question ouverte avec sa recommandation, pour que tu puisses la challenger.
 
-État relevé le 7 décembre 2026 à 10:56 UTC, sur les cartes de décision de tpb-approval et sur les mots de Matthieu au SUPERVISOR.
+État relevé le 7 décembre 2026 à 11:22 UTC, sur chaque réponse de Matthieu dans tpb-approval (du 4 au 7 décembre) et sur ses mots au SUPERVISOR.
 
 ## Ce que Matthieu a déjà décidé
 
@@ -16,11 +16,29 @@ Ce cours décrit une cible. Une partie de cette cible est décidée ; une autre 
 
 Matthieu a répondu le 7 décembre à 01:53 UTC. Ses réponses et les décisions qui en découlent sont dans [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Les domaines où le tri remet un message ». Elles ne reviennent pas en carte.
 
-- **Un conteneur porte autant de skills qu'il en faut.** Il n'y a pas de règle « un skill par plateforme ».
+- **Un conteneur porte autant de skills qu'il en faut.** « un contenair n’a pas "un skill par plateforme" y’aura autant de skills qu’il faut ».
 - **tpb-messaging porte tout format comme un message** : un reel, une vidéo, un commentaire. Création garde un seul conteneur.
 - **Self-delivery est l'onboarding automatisé, 1:many** : la phase de setup qu'on productise. La mise en route personnalisée, client par client, est du Delivery.
 - **Factory et Product sont deux domaines** : Factory, c'est le CTO ; Product, c'est le CPO.
 - Les autres frontières sont tranchées avec ses mots et le framework, chacune avec sa raison, dans le même document. Lead marketing reste à détailler par Matthieu.
+
+### Ses autres réponses dans tpb-approval, du 4 au 7 décembre
+
+| Carte | Sa réponse | Où le cours la porte |
+|---|---|---|
+| `erd-du-conteneur-agentique-onze-decisions` (6 décembre) | Le produit, c'est tout ; 85 % de marge sur l'agentic container, environ 50 % sur l'agentic factory ; l'upsell ; les noms du framework restent en anglais ; une repasse DDD sans se fier à ses mots ; un doute sur l'absence d'une entité « workflow » | Partie 1 ; partie 2 ; partie 5, leçons 1 et 2 |
+| `tes-details-sur-les-18-conteneurs-du-framework` (6 décembre) | Le framework The Perfect Business, son funnel, un conteneur par domaine, le détail de chaque domaine | Partie 2 |
+| `conteneurs-par-domaine-dix-sept-frontieres-a-trancher` (7 décembre) | F1, F2, F6, F7, ci-dessus | Partie 2 ; cette leçon |
+| `reve-du-modele-support-chaque-nuit` (6 décembre) | Tout conteneur a sa feedback loop et son dream ; les conteneurs sont fixes pour toute organisation ; un dream global suffit pour l'instant ; le rêve du support est éteint, pas supprimé | Partie 6, leçons 1 et 2 |
+| `conteneur-d6-deploiement-en-production` (6 décembre) | Son geste : D6 est en production | Partie 4, leçon 3 |
+| `conteneur-people-ce-qui-declenche-un-depart` (6 décembre) | Oui : un départ démarre sur la demande écrite du responsable | Partie 2, leçon 4 |
+| `conteneur-it-wge-commandes-rmm` (4 décembre) | « un grand, grand oui » : le conteneur IT agit par le RMM, sans validation une à une | Partie 2, leçon 4 |
+| `komdab-support-hand-over-et-tri-messageries` (6 décembre) | Oui ; les procédures sont des `if`, `then`, `else`, `when`, en skills de procédure | Partie 3, leçon 3 |
+| `doctrine-deux-sortes-de-skills` (6 décembre) | Oui : les deux sortes de skills entrent dans la doctrine (§ 22) | Partie 3, leçon 3 |
+| `pxp-deux-espaces-de-skills-un-seul` (6 décembre) | Il a demandé un bilan des espaces de PXP avant de choisir | Partie 3, leçon 3 (K6, ouverte) |
+| `comptabilite-mml-depot-reel-ou-ombre` (6 décembre) | Dépôt réel ; reproduire le travail du comptable est le fonctionnement nominal, jamais une ombre | Partie 1, leçon 3 |
+| `tri-depot-comptable-reel` (4 décembre) | A : le dépôt réel des justificatifs, qui appartient depuis le 6 décembre au conteneur Accounting | Partie 4, leçon 2 |
+| `regime-critique-normal-et-focus-agentic-container` (7 décembre) | Réponse dans le chat à 10:26 : la priorité est l'agentic container, en parallèle | Ci-dessous |
 
 ### L'usine et les conteneurs : décidé le 7 décembre au matin
 

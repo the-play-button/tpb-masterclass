@@ -9,7 +9,7 @@ Tout message passe d'abord par **le tri** : l'instance du moteur mailbox-message
 
 ## Étiqueter
 
-Le tri lit le message et pose trois étiquettes : **l'organisation**, **le domaine** et **l'intention**. Il filtre aussi le bruit (un code de vérification, une publicité). Il n'exécute rien et ne répond jamais lui-même à un client.
+Le tri lit le message et pose trois étiquettes : **l'organisation**, **le domaine** et **l'intention**. Il filtre aussi le bruit (un code de vérification, une publicité). Il ne répond jamais lui-même à un client. Il ne fait pas le travail d'un domaine : depuis le 6 décembre 2026, le dépôt réel des justificatifs comptables, que Matthieu a autorisé le 4 décembre (carte `tri-depot-comptable-reel`, réponse A), appartient au conteneur agentique Accounting de chaque organisation, et le tri lui remet ces messages.
 
 ## Remettre
 

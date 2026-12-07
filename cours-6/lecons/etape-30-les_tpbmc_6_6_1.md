@@ -8,6 +8,8 @@ Matthieu, le 6 décembre 2026, sur la carte du Rêve du support :
 
 > « Pour moi, tout conteneur agentique doit avoir sa feedback loop. […] La feedback loop, c'est poser les feedbacks, mais après, il faut les prendre en compte, ces feedbacks, et c'est ça, le dream. »
 
+> « Les conteneurs, ils seront fixes pour n'importe quelle organisation. À partir de là, on va, je pense, caler effectivement systématiquement des dreams, mais potentiellement, ce ne sera peut-être pas exactement les mêmes dreams. On va se permettre de customiser les workflows de dream par conteneur. »
+
 ## Un feedback est un fait, pas un avis
 
 Un feedback est un fait posé **pendant le travail**, jamais un avis rédigé après coup. En voici les sortes :

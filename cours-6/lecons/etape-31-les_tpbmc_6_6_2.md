@@ -34,6 +34,8 @@ Une passe coûte à peu près un appel de Sonnet sur un lot de cas résumés : 0
 
 Matthieu a fermé la carte du lancement le 6 décembre : ces recommandations entrent dans les plans d'exécution, et elles restent à challenger (partie 9). Je recommande :
 
+Aujourd'hui, Matthieu juge qu'un dream global suffit (6 décembre 2026) : « Pour l'instant, on a du dreaming juste sur une machine, et c'est un dream global, OK ? Je pense que ça suffit. » Le rêve de nuit du support est éteint sans être supprimé, en dev et en production, depuis le 7 décembre.
+
 - **L1** : chaque moteur déclare son dream, mais son déclencheur reste éteint. Il s'allume pour une instance qui a de vrais cas fermés, sur accord de Matthieu. C'est ce qu'il a décidé pour le support : le Rêve du support est désactivé, pas supprimé.
 - **L2** : chaque semaine par défaut ; chaque jour au-dessus de 20 cas fermés par jour.
 - **L4** : un dream se juge à la part de ses propositions gardées.

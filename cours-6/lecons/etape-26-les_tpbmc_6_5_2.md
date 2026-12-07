@@ -33,6 +33,8 @@ Une **exécution** est un sujet (un ticket, un client, une facture) qui traverse
 
 Matthieu, doctrine § 22 : « Une campagne reçoit le message, et sa séquence le pousse dans des étapes déterministes. »
 
+Ce point n'est pas fermé. Matthieu, le 6 décembre 2026, sur la carte de l'ERD : « En soi, je pense qu'on veut parler de workflow, honnêtement, parce que c'est le terme qu'Anthropic a défini. Le fait qu'on n'ait pas d'entité workflow, honnêtement, ça me dérange aussi. » La repasse DDD a gardé campagne, séquence et exécution ; c'est la recommandation Q4 de la partie 9, à challenger.
+
 ## À retenir
 
 - La campagne dit pour qui, quand, à quelle phase et avec quel budget.
