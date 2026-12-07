@@ -38,6 +38,7 @@ Matthieu a répondu le 7 décembre à 01:53 UTC. Ses réponses et les décisions
 | `pxp-deux-espaces-de-skills-un-seul` (6 décembre) | Il a demandé un bilan des espaces de PXP avant de choisir | Partie 3, leçon 3 (K6, ouverte) |
 | `comptabilite-mml-depot-reel-ou-ombre` (6 décembre) | Dépôt réel ; reproduire le travail du comptable est le fonctionnement nominal, jamais une ombre | Partie 1, leçon 3 |
 | `tri-depot-comptable-reel` (4 décembre) | A : le dépôt réel des justificatifs, qui appartient depuis le 6 décembre au conteneur Accounting | Partie 4, leçon 2 |
+| `cycle-de-vie-d-une-reponse-six-adr` (6 décembre) | A : les six décisions sur le cycle de vie de sa réponse (un suivi par réponse, une échéance à chaque relais, « fait » veut dire « geste fait ») | Partie 4, leçon 4 |
 | `regime-critique-normal-et-focus-agentic-container` (7 décembre) | Réponse dans le chat à 10:26 : la priorité est l'agentic container, en parallèle | Ci-dessous |
 
 ### L'usine et les conteneurs : décidé le 7 décembre au matin
