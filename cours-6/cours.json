@@ -1,0 +1,20 @@
+{
+  "id": "course_tpbmc_6",
+  "prefixe": "tpbmc",
+  "numero": 6,
+  "titre": "Cours 6 — La cible de TPB : le produit, l'agentic container et l'agentic factory",
+  "description": "Pour un FDE : ce que TPB vend, les domaines du framework et leurs conteneurs, l'agentic factory et l'agentic container, le flux d'un message, l'ERD du conteneur, la boucle de feedback, la preuve, le coût d'un ticket.",
+  "programme": "prog_tpbmc",
+  "progression": "free",
+  "sections": {
+    "1": "Le produit, c'est tout",
+    "2": "Le framework The Perfect Business et ses domaines",
+    "3": "Les deux mondes : l'agentic factory et l'agentic container",
+    "4": "Le flux d'un message",
+    "5": "L'ERD du conteneur",
+    "6": "La boucle de feedback et le dream",
+    "7": "La preuve",
+    "8": "Le coût d'un ticket et le prix",
+    "9": "Les décisions ouvertes, et le quiz"
+  }
+}
