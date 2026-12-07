@@ -125,31 +125,47 @@ Un feedback est un fait posé pendant le travail, jamais un avis rédigé après
 
 ### Le squelette commun d'un dream
 
-1. **Un lot déterministe** lit les cas fermés depuis la dernière passe, avec leurs feedbacks, du plus parlant au moins parlant (transférés, corrigés, notés). Sans cas fermé dans la fenêtre, le dream ne tourne pas, et il ne coûte rien.
-2. **Un seul appel d'agent, sous Sonnet**, lit ce lot et rend une sortie typée : des propositions d'amélioration.
-3. **Une écriture déterministe** range chaque proposition, à l'état « proposée ». En dry-run, elle est seulement planifiée.
-4. **La bonne personne décide.** Une amélioration propre à une organisation (une procédure, une règle, une connaissance) va au rôle superviseur de l'instance. Une amélioration qui vaut pour toutes les organisations va au container Product de TPB, donc à ta roadmap : aucun dream ne change un moteur directement.
+Le dream d'un conteneur suit le modèle du COGS Dream, qui marche chaque nuit pour chaque personne : la consolidation de la mémoire
+d'abord, puis l'amélioration des surfaces, en plusieurs étapes, sous Opus. Tu l'as corrigé le 07/12 : « le Dream, c'est avant tout la
+consolidation des mémoires normalement. […] Il est sous Opus, il a pas genre 3 étapes. » Le rêveur est un méta-agent : il améliore le
+conteneur et ne traite aucun cas.
 
-Ce squelette existe déjà : le Rêve du support le suit, et le socle commun des 18 moteurs porte un dream hebdomadaire.
+1. **Un lot déterministe**, sans modèle, lit les cas fermés depuis la dernière passe, leurs feedbacks, toutes les mémoires de
+   l'instance et les propositions encore ouvertes. Sans rien de nouveau, le dream s'arrête là, et il ne coûte rien.
+2. **Le rêveur**, un agent sous Opus (`<moteur>-dreamer`), fait la passe en étapes dans une seule session :
+   - **A, la mémoire** : il fusionne, réécrit ou retire les mémoires de l'instance. Un script écrit chaque changement après avoir gardé
+     l'état premier de la mémoire ; rien n'est supprimé, une mémoire retirée reste lisible ;
+   - **B, les procédures** : la nouvelle version d'un skill dont la procédure manquait ou se trompait ;
+   - **C, les intentions** : des exemples pour une intention ratée ;
+   - **D, les guardrails** : un cas pour le banc d'un guardrail qui s'est trompé ;
+   - **E, la connaissance** : un article pour un fait qui manquait.
+3. **Une écriture déterministe** range chaque proposition de B à E, à l'état « proposée ». En dry-run, elle est seulement planifiée.
+4. **Un journal déterministe** écrit ce que la passe a lu, ce qu'elle a changé, ce qu'elle propose et ce qui reste à trancher.
+5. **La bonne personne décide.** Une amélioration propre à une organisation (une procédure, une règle, une connaissance) va au rôle
+   superviseur de l'instance. Une amélioration qui vaut pour toutes les organisations va au container Product de TPB, donc à ta
+   roadmap : aucun dream ne change un moteur directement.
+
+Ce squelette est en place depuis le 07/12 : le skill `dream-of-an-agentic-container` porte les étapes et leurs scripts, et le socle
+commun des moteurs porte le rêveur et sa séquence. Le Rêve du support garde ses propres nœuds, éteint.
 
 ### Le dream proposé pour chaque conteneur
 
-Les coûts sont des estimations, à mesurer à la première passe réelle. Une passe coûte à peu près un appel de Sonnet sur un lot de cas résumés, soit 0,10 à 0,50 $.
+Les coûts sont des estimations au prix public d'Opus 5.5, à mesurer à la première passe réelle. Une passe coûte environ 1 à 4 $, plafonnée à 5 $ ; une semaine sans cas nouveau ne coûte rien. Un dream hebdomadaire coûte donc 4 à 20 $ par mois pour un conteneur qui a des cas, et un dream quotidien peut monter à 120 $.
 
 | Conteneur | Ce qu'il lit | Ce qu'il écrit | Cadence | Coût estimé par instance |
 |---|---|---|---|---|
-| Help desk | Les conversations fermées : transférées, corrigées, notées ; le sort des brouillons ; le CSAT | Des consignes apprises en « SI … ALORS … », des exemples d'intention, des articles de connaissance | Chaque jour au-dessus de 20 cas fermés par jour, sinon chaque semaine | 3 à 15 $ par mois |
+| Help desk | Les conversations fermées : transférées, corrigées, notées ; le sort des brouillons ; le CSAT | Des consignes apprises en « SI … ALORS … », des exemples d'intention, des articles de connaissance | Chaque jour au-dessus de 20 cas fermés par jour, sinon chaque semaine | 4 à 20 $ par mois chaque semaine, jusqu'à 120 $ chaque jour |
 | Le tri des messages (la porte d'entrée, pas un domaine) | Les qualifications, les décisions sur les conversations sans réponse, les messages qui sont remontés, les règles qui se sont trompées | Des règles du tri ; le retrait des règles qui ne servent plus | À chaque décision, sans modèle (déjà en place) ; une revue des règles chaque semaine | Moins de 2 $ par mois |
-| Lead sales | Le sort des réponses aux prospects, les rendez-vous pris, les rebonds, les désinscriptions | Des modèles de réponse, des corrections de cible, des exemples d'intention | Chaque semaine | 2 à 20 $ par mois (ses agents tournent encore sous Opus) |
+| Lead sales | Le sort des réponses aux prospects, les rendez-vous pris, les rebonds, les désinscriptions | Des modèles de réponse, des corrections de cible, des exemples d'intention | Chaque semaine | 4 à 20 $ par mois |
 | Customer sales | Les changements du CRM rejetés ou corrigés | Des règles d'hygiène du CRM | Chaque jour (sa boucle existe déjà) | Moins de 5 $ par mois |
-| Accounting (recouvrement compris) | Les écritures corrigées, les rapprochements rejetés, les retours du recouvrement | Des règles de rapprochement, des correspondances de fournisseurs | Chaque semaine, et une passe à chaque clôture mensuelle | 2 à 10 $ par mois |
-| Delivery | Les Shipment Requests et Production Orders corrigés, les contrôles en échec, les passages de main | Des paramètres de configuration, des règles | Chaque semaine | Moins de 2 $ par mois |
-| Strategy (le front joignable du dirigeant) | Les demandes du dirigeant et leur issue : fait, en validation, bloqué | Des intentions et des flows pour les demandes qui reviennent | Chaque semaine | Moins de 2 $ par mois |
-| Product (TPB seulement) | Les demandes de capacité, les décisions de l'agent de roadmap, le coût réel des éléments avancés | La carte hebdomadaire de la demande, pour ta roadmap | Chaque semaine | Moins de 2 $ par mois |
-| Engineering | Les checks d'entropie en échec, corrigés ou contournés | Des améliorations de checks | Chaque semaine | Moins de 2 $ par mois |
+| Accounting (recouvrement compris) | Les écritures corrigées, les rapprochements rejetés, les retours du recouvrement | Des règles de rapprochement, des correspondances de fournisseurs | Chaque semaine, et une passe à chaque clôture mensuelle | 5 à 24 $ par mois |
+| Delivery | Les Shipment Requests et Production Orders corrigés, les contrôles en échec, les passages de main | Des paramètres de configuration, des règles | Chaque semaine | 4 à 20 $ par mois s'il a des cas chaque semaine |
+| Strategy (le front joignable du dirigeant) | Les demandes du dirigeant et leur issue : fait, en validation, bloqué | Des intentions et des flows pour les demandes qui reviennent | Chaque semaine | 4 à 20 $ par mois s'il a des cas chaque semaine |
+| Product (TPB seulement) | Les demandes de capacité, les décisions de l'agent de roadmap, le coût réel des éléments avancés | La carte hebdomadaire de la demande, pour ta roadmap | Chaque semaine | 4 à 20 $ par mois s'il a des cas chaque semaine |
+| Engineering | Les checks d'entropie en échec, corrigés ou contournés | Des améliorations de checks | Chaque semaine | 4 à 20 $ par mois s'il a des cas chaque semaine |
 | Les autres domaines, dans leur première version | Les passages de main, par cause | Des procédures proposées pour les cas qui manquent, des demandes de capacité pour la roadmap | Chaque semaine | Presque rien tant qu'ils ont peu de cas |
 
-Pour une organisation de 14 conteneurs comme WGE, le total reste sous 60 $ par mois, au prix public des modèles.
+Pour une organisation de 14 conteneurs comme WGE, dont trois ont des cas aujourd'hui, le total serait d'environ 15 à 60 $ par mois, au prix public des modèles. Il dépasserait 100 $ si le help desk passait au dream quotidien : c'est ta décision (L6).
 
 ### Ce qui est fait aujourd'hui
 
@@ -268,6 +284,14 @@ Les cinq décisions de la boucle sont dans « Les décisions », sous « La bouc
 - **Je recommande de compter la part de ses propositions gardées.** Un dream dont la plupart des propositions sont rejetées se corrige, comme un guardrail qui se trompe.
 
 **L5. Le dream d'une machine et ceux des conteneurs restent-ils séparés ?**
-- **Je recommande oui** : l'un porte la mémoire d'une personne, les autres portent les cas d'un conteneur.
+- **Je recommande oui** : l'un porte la mémoire d'une personne, les autres portent les cas d'un conteneur. Les deux suivent le même
+  modèle, celui du COGS Dream : la mémoire d'abord, puis les surfaces, sous Opus.
+
+**L6. Quel budget pour une passe du dream d'un conteneur ?**
+- Avant le 07/12, une passe était un appel de l'agent du domaine sous Sonnet, plafonné à 1,5 $. Le rêveur sous Opus coûte environ 1 à
+  4 $ par passe.
+- Option A : plafonner une passe à 5 $. Un dream hebdomadaire coûte alors 4 à 20 $ par mois pour un conteneur qui a des cas.
+- Option B : garder 1,5 $. Le rêveur s'arrête avant la fin de sa passe dès qu'il réécrit un skill entier.
+- **Je recommande A.** Les versions des moteurs qui portent ce budget ne se publient qu'après ta décision.
 
 Le détail technique, la première passe et les sources sont sur la forge, dans l'initiative « Les containers par organisation ».

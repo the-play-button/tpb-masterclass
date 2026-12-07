@@ -71,10 +71,10 @@
       "question": "Que fait le dream d'un conteneur agentique ?",
       "options": [
         "Il rejoue tous les tickets chaque nuit",
-        "Il relit les cas fermés et leur feedback, puis propose des améliorations",
+        "Il consolide d'abord la mémoire du conteneur, puis propose des améliorations à partir des cas fermés et de leur feedback",
         "Il change son moteur tout seul"
       ],
-      "answer": "Il relit les cas fermés et leur feedback, puis propose des améliorations"
+      "answer": "Il consolide d'abord la mémoire du conteneur, puis propose des améliorations à partir des cas fermés et de leur feedback"
     },
     {
       "question": "Que veut dire « same or better » ?",

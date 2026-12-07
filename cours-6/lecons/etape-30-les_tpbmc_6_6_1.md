@@ -31,7 +31,7 @@ Le meilleur feedback ne demande aucun effort à personne. Quand une personne cor
 ## Les trois principes de la boucle
 
 1. **Les moteurs sont fixes et opinionated.** Chaque domaine a un seul moteur, le même pour toute organisation. Une organisation règle son instance ; elle ne dessine pas le moteur.
-2. **Chaque conteneur agentique a sa boucle, en deux temps** : il pose les feedbacks, puis son dream les relit et propose des améliorations.
+2. **Chaque conteneur agentique a sa boucle, en deux temps** : il pose les feedbacks pendant le travail ; puis son dream consolide sa mémoire et propose des améliorations à partir de ces feedbacks.
 3. **Le dream change d'un moteur à l'autre.** Le squelette est commun ; ce qu'il lit, ce qu'il écrit et sa cadence suivent le domaine.
 
 ## À retenir
