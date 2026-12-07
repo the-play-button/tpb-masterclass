@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "9de2b7e514cd940dbdcf4ee0c81f07e55512cfd9439cab8972ccb230de487c0d",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 01:30 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "checks": {
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 4 zones (un BC chacune), 13 boîtes, 10 flèches et leurs libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Campagne » glissée de 80 px vers le bas dans l'éditeur : la flèche « porte » reste accrochée à elle et à l'instance, et devient oblique ; la flèche « 1 à N » la suit aussi ; son texte la suit."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « porte » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par BC, de la palette du skill : tpb-genai-agents (le conteneur) en menthe/vert comme dans les autres schémas du cours, tpb-scheduler en sarcelle, le KMS en bleu, COGS (l'agentic factory) en lavande/violet ; les liens d'événement et de projection en pointillés."}
+  }
+}

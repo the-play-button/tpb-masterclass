@@ -35,3 +35,8 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 4 | [22](etape-22-les_tpbmc_6_4_5.md) | Le flux de l'usine, à part : le builder et l'assistant |
 | 4 | [23](etape-23-les_tpbmc_6_4_6.md) | La sécurité du flux : qui est l'appelant |
 | 4 | [24](etape-24-les_tpbmc_6_4_7.md) | Exercice : suivre trois messages réels de bout en bout |
+| 5 | [25](etape-25-les_tpbmc_6_5_1.md) | Le moteur et l'instance : ce qu'on publie, ce qu'on installe |
+| 5 | [26](etape-26-les_tpbmc_6_5_2.md) | La campagne, la séquence et l'exécution |
+| 5 | [27](etape-27-les_tpbmc_6_5_3.md) | L'intention et la phase |
+| 5 | [28](etape-28-les_tpbmc_6_5_4.md) | Les frontières : ce que le conteneur possède, et ce qu'il lit chez les autres |
+| 5 | [29](etape-29-les_tpbmc_6_5_5.md) | Exercice : lire l'ERD du conteneur |
