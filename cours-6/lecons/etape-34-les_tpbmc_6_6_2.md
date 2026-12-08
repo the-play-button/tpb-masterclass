@@ -63,7 +63,7 @@ C'est une estimation au prix public d'Opus 5.5 : 4 $ par million de jetons lus, 
 - Un dream hebdomadaire coûte environ 4 à 20 $ par mois pour un conteneur qui a des cas. Un conteneur sans cas nouveau ne lance aucun agent et ne coûte rien.
 - Un dream quotidien peut monter à 120 $ par mois. Au-dessus de 100 $ par mois, le client décide avant de l'allumer.
 
-La première passe réelle mesure ce coût, et le journal le garde.
+La première passe réelle l'a mesuré : un conteneur Lead sales qui avait des cas a rêvé une semaine pour 2,19 $, sous le plafond de 5 $. Le journal de chaque passe garde son coût.
 
 ## Quand il tourne
 
