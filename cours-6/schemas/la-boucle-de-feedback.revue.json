@@ -1,10 +1,10 @@
 {
-  "artifact_sha256": "e2a7574aebabb893f291fb43a9bfe43191ed950bde3e9c865923281cb5b0e7f9",
-  "reviewer": "Voie 49 (da8e7cc9), 2026-12-07 01:45 UTC, Chrome de test dédié (dev_test_chrome.py, profil 8a159854)",
+  "artifact_sha256": "caa725d979c4462a7216ef2f4c571b49641a36aca7cf2f92da0b3acfa55a1a1c",
+  "reviewer": "Voie 49 (da8e7cc9), 2026-12-08 00:25 UTC, Chrome de test dédié (dev_test_chrome.py, profil 33afbbd7)",
   "checks": {
-    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur : les 3 zones (le travail, le dream, la décision), 6 boîtes, 5 flèches et leurs libellés s'affichent comme le rendu de la CLI (capture du 2026-12-07)."},
-    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Vaut pour toutes » glissée de 90 px vers la droite dans l'éditeur : la flèche « toutes » reste accrochée à l'écriture et à elle, et devient oblique ; son texte la suit."},
-    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « toutes » reste au milieu de sa flèche devenue oblique : c'est un texte lié à sa flèche (containerId)."},
-    "semantic_palette": {"passed": true, "evidence": "Une couleur par temps, de la palette du skill : le travail du conteneur en menthe/vert (comme dans les autres schémas), le dream en sarcelle (le workflow déterministe de tpb-scheduler, comme dans l'ERD), la décision humaine en bleu."}
+    "opens_after_reload": {"passed": true, "evidence": "Le fichier déposé sur https://excalidraw.com/ s'ouvre sans erreur (« Contenu remplacé ») : les 3 zones (le travail, le dream hors de tout cas, la décision), les 7 boîtes (le cas, le lot, le rêveur sous Opus avec ses étapes A à E, la proposition, le journal, l'organisation, la roadmap) et les flèches s'affichent comme le rendu de la CLI."},
+    "bindings_survive_move": {"passed": true, "evidence": "La boîte « Vaut pour toutes : la roadmap de TPB » glissée de 90 px vers la gauche dans l'éditeur : la flèche « toutes » reste accrochée à la proposition et à elle, et change d'angle."},
+    "labels_attached": {"passed": true, "evidence": "Après le déplacement, le libellé « toutes » reste au milieu de sa flèche : c'est un texte lié à sa flèche (containerId). Les libellés « les cas fermés » et « une seule » restent sur leurs flèches."},
+    "semantic_palette": {"passed": true, "evidence": "Une couleur par temps, de la palette du skill : le travail du conteneur en vert, le dream en sarcelle (le workflow déterministe de tpb-scheduler), le rêveur en violet (le seul nœud qui appelle un modèle), la décision humaine en bleu."}
   }
 }

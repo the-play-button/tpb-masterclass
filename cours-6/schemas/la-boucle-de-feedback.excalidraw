@@ -9,7 +9,7 @@
       "x": 0,
       "y": 0,
       "width": 270,
-      "height": 190,
+      "height": 250,
       "angle": 0,
       "strokeColor": "#22c55e",
       "backgroundColor": "#d3f9d8",
@@ -73,10 +73,10 @@
     {
       "id": "zone_dream",
       "type": "rectangle",
-      "x": 400,
+      "x": 330,
       "y": 0,
-      "width": 1060,
-      "height": 190,
+      "width": 1240,
+      "height": 250,
       "angle": 0,
       "strokeColor": "#12b886",
       "backgroundColor": "#c3fae8",
@@ -103,7 +103,7 @@
     {
       "id": "zone_dream_titre",
       "type": "text",
-      "x": 416,
+      "x": 346,
       "y": 10,
       "width": 338.0,
       "height": 25,
@@ -140,9 +140,9 @@
     {
       "id": "zone_decision",
       "type": "rectangle",
-      "x": 780,
-      "y": 290,
-      "width": 680,
+      "x": 1000,
+      "y": 330,
+      "width": 570,
       "height": 190,
       "angle": 0,
       "strokeColor": "#4a9eed",
@@ -170,8 +170,8 @@
     {
       "id": "zone_decision_titre",
       "type": "text",
-      "x": 796,
-      "y": 445,
+      "x": 1016,
+      "y": 485,
       "width": 312.0,
       "height": 25,
       "angle": 0,
@@ -208,9 +208,9 @@
       "id": "cas",
       "type": "rectangle",
       "x": 20,
-      "y": 60,
+      "y": 80,
       "width": 230,
-      "height": 100,
+      "height": 110,
       "angle": 0,
       "strokeColor": "#22c55e",
       "backgroundColor": "#ebfbee",
@@ -247,7 +247,7 @@
       "id": "cas_texte",
       "type": "text",
       "x": 28,
-      "y": 80.0,
+      "y": 105.0,
       "width": 214,
       "height": 60,
       "angle": 0,
@@ -283,10 +283,10 @@
     {
       "id": "lot",
       "type": "rectangle",
-      "x": 430,
-      "y": 60,
-      "width": 260,
-      "height": 100,
+      "x": 360,
+      "y": 80,
+      "width": 230,
+      "height": 110,
       "angle": 0,
       "strokeColor": "#12b886",
       "backgroundColor": "#e6fcf5",
@@ -316,7 +316,7 @@
         },
         {
           "type": "arrow",
-          "id": "f_lot_sonnet"
+          "id": "f_lot_reveur"
         }
       ],
       "updated": 1765065600000,
@@ -326,9 +326,9 @@
     {
       "id": "lot_texte",
       "type": "text",
-      "x": 438,
-      "y": 80.0,
-      "width": 244,
+      "x": 368,
+      "y": 105.0,
+      "width": 214,
       "height": 60,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -350,8 +350,8 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "1. Le lot : les cas\nfermés de la fenêtre\n(déterministe)",
-      "originalText": "1. Le lot : les cas\nfermés de la fenêtre\n(déterministe)",
+      "text": "Le lot, sans modèle :\nles cas fermés, les\nfeedbacks, les mémoires",
+      "originalText": "Le lot, sans modèle :\nles cas fermés, les\nfeedbacks, les mémoires",
       "fontSize": 16,
       "fontFamily": 5,
       "textAlign": "center",
@@ -361,15 +361,15 @@
       "autoResize": true
     },
     {
-      "id": "sonnet",
+      "id": "reveur",
       "type": "rectangle",
-      "x": 810,
-      "y": 60,
-      "width": 260,
-      "height": 100,
+      "x": 640,
+      "y": 40,
+      "width": 300,
+      "height": 190,
       "angle": 0,
-      "strokeColor": "#12b886",
-      "backgroundColor": "#e6fcf5",
+      "strokeColor": "#8b5cf6",
+      "backgroundColor": "#f3f0ff",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -388,15 +388,15 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "sonnet_texte"
+          "id": "reveur_texte"
         },
         {
           "type": "arrow",
-          "id": "f_lot_sonnet"
+          "id": "f_lot_reveur"
         },
         {
           "type": "arrow",
-          "id": "f_sonnet_ecriture"
+          "id": "f_reveur_proposition"
         }
       ],
       "updated": 1765065600000,
@@ -404,12 +404,12 @@
       "locked": false
     },
     {
-      "id": "sonnet_texte",
+      "id": "reveur_texte",
       "type": "text",
-      "x": 818,
-      "y": 80.0,
-      "width": 244,
-      "height": 60,
+      "x": 648,
+      "y": 75.0,
+      "width": 284,
+      "height": 120,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -430,23 +430,23 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "2. Un seul appel\nSonnet : des\npropositions typées",
-      "originalText": "2. Un seul appel\nSonnet : des\npropositions typées",
+      "text": "Le rêveur, sous Opus\nA. la mémoire, d'abord\nB. les procédures\nC. les intentions\nD. les guardrails\nE. la connaissance",
+      "originalText": "Le rêveur, sous Opus\nA. la mémoire, d'abord\nB. les procédures\nC. les intentions\nD. les guardrails\nE. la connaissance",
       "fontSize": 16,
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "sonnet",
+      "containerId": "reveur",
       "lineHeight": 1.25,
       "autoResize": true
     },
     {
-      "id": "ecriture",
+      "id": "proposition",
       "type": "rectangle",
-      "x": 1180,
-      "y": 60,
-      "width": 260,
-      "height": 100,
+      "x": 1030,
+      "y": 80,
+      "width": 230,
+      "height": 110,
       "angle": 0,
       "strokeColor": "#12b886",
       "backgroundColor": "#e6fcf5",
@@ -468,19 +468,23 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "ecriture_texte"
+          "id": "proposition_texte"
         },
         {
           "type": "arrow",
-          "id": "f_sonnet_ecriture"
+          "id": "f_reveur_proposition"
         },
         {
           "type": "arrow",
-          "id": "f_ecriture_organisation"
+          "id": "f_proposition_journal"
         },
         {
           "type": "arrow",
-          "id": "f_ecriture_roadmap"
+          "id": "f_proposition_organisation"
+        },
+        {
+          "type": "arrow",
+          "id": "f_proposition_roadmap"
         }
       ],
       "updated": 1765065600000,
@@ -488,11 +492,11 @@
       "locked": false
     },
     {
-      "id": "ecriture_texte",
+      "id": "proposition_texte",
       "type": "text",
-      "x": 1188,
-      "y": 80.0,
-      "width": 244,
+      "x": 1038,
+      "y": 105.0,
+      "width": 214,
       "height": 60,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -514,26 +518,26 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "3. L'écriture : chaque\nproposition « proposée »\n(déterministe)",
-      "originalText": "3. L'écriture : chaque\nproposition « proposée »\n(déterministe)",
+      "text": "La proposition,\nsans modèle : chaque\namélioration « proposée »",
+      "originalText": "La proposition,\nsans modèle : chaque\namélioration « proposée »",
       "fontSize": 16,
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "ecriture",
+      "containerId": "proposition",
       "lineHeight": 1.25,
       "autoResize": true
     },
     {
-      "id": "organisation",
+      "id": "journal",
       "type": "rectangle",
-      "x": 810,
-      "y": 320,
-      "width": 260,
-      "height": 100,
+      "x": 1310,
+      "y": 80,
+      "width": 230,
+      "height": 110,
       "angle": 0,
-      "strokeColor": "#4a9eed",
-      "backgroundColor": "#e7f5ff",
+      "strokeColor": "#12b886",
+      "backgroundColor": "#e6fcf5",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -552,11 +556,11 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "organisation_texte"
+          "id": "journal_texte"
         },
         {
           "type": "arrow",
-          "id": "f_ecriture_organisation"
+          "id": "f_proposition_journal"
         }
       ],
       "updated": 1765065600000,
@@ -564,11 +568,11 @@
       "locked": false
     },
     {
-      "id": "organisation_texte",
+      "id": "journal_texte",
       "type": "text",
-      "x": 818,
-      "y": 340.0,
-      "width": 244,
+      "x": 1318,
+      "y": 105.0,
+      "width": 214,
       "height": 60,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -590,22 +594,22 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "Propre à l'organisation :\nle superviseur\nde l'instance",
-      "originalText": "Propre à l'organisation :\nle superviseur\nde l'instance",
+      "text": "Le journal, sans\nmodèle : ce qui a changé,\nce qui reste à trancher",
+      "originalText": "Le journal, sans\nmodèle : ce qui a changé,\nce qui reste à trancher",
       "fontSize": 16,
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "organisation",
+      "containerId": "journal",
       "lineHeight": 1.25,
       "autoResize": true
     },
     {
-      "id": "roadmap",
+      "id": "organisation",
       "type": "rectangle",
-      "x": 1180,
-      "y": 320,
-      "width": 260,
+      "x": 1030,
+      "y": 360,
+      "width": 230,
       "height": 100,
       "angle": 0,
       "strokeColor": "#4a9eed",
@@ -628,11 +632,11 @@
       "boundElements": [
         {
           "type": "text",
-          "id": "roadmap_texte"
+          "id": "organisation_texte"
         },
         {
           "type": "arrow",
-          "id": "f_ecriture_roadmap"
+          "id": "f_proposition_organisation"
         }
       ],
       "updated": 1765065600000,
@@ -640,11 +644,11 @@
       "locked": false
     },
     {
-      "id": "roadmap_texte",
+      "id": "organisation_texte",
       "type": "text",
-      "x": 1188,
-      "y": 340.0,
-      "width": 244,
+      "x": 1038,
+      "y": 380.0,
+      "width": 214,
       "height": 60,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -666,8 +670,84 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "Vaut pour toutes :\nle conteneur Product\nde TPB, la roadmap",
-      "originalText": "Vaut pour toutes :\nle conteneur Product\nde TPB, la roadmap",
+      "text": "Propre à l'organisation :\nle superviseur\nde l'instance",
+      "originalText": "Propre à l'organisation :\nle superviseur\nde l'instance",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "organisation",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "roadmap",
+      "type": "rectangle",
+      "x": 1310,
+      "y": 360,
+      "width": 230,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#4a9eed",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a019",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1019,
+      "version": 2,
+      "versionNonce": 5019,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "roadmap_texte"
+        },
+        {
+          "type": "arrow",
+          "id": "f_proposition_roadmap"
+        }
+      ],
+      "updated": 1765065600000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "roadmap_texte",
+      "type": "text",
+      "x": 1318,
+      "y": 390.0,
+      "width": 214,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a020",
+      "roundness": null,
+      "seed": 1020,
+      "version": 2,
+      "versionNonce": 5020,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1765065600000,
+      "link": null,
+      "locked": false,
+      "text": "Vaut pour toutes :\nla roadmap de TPB",
+      "originalText": "Vaut pour toutes :\nla roadmap de TPB",
       "fontSize": 16,
       "fontFamily": 5,
       "textAlign": "center",
@@ -680,8 +760,8 @@
       "id": "f_cas_lot",
       "type": "arrow",
       "x": 250,
-      "y": 110.0,
-      "width": 180,
+      "y": 135.0,
+      "width": 110,
       "height": 0.0,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -693,13 +773,13 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a019",
+      "index": "a021",
       "roundness": {
         "type": 2
       },
-      "seed": 1019,
+      "seed": 1021,
       "version": 2,
-      "versionNonce": 5019,
+      "versionNonce": 5021,
       "isDeleted": false,
       "boundElements": [
         {
@@ -716,7 +796,7 @@
           0
         ],
         [
-          180,
+          110,
           0.0
         ]
       ],
@@ -744,8 +824,8 @@
     {
       "id": "f_cas_lot_libelle",
       "type": "text",
-      "x": 280.0,
-      "y": 100.0,
+      "x": 245.0,
+      "y": 125.0,
       "width": 120,
       "height": 20,
       "angle": 0,
@@ -758,11 +838,11 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a020",
+      "index": "a022",
       "roundness": null,
-      "seed": 1020,
+      "seed": 1022,
       "version": 2,
-      "versionNonce": 5020,
+      "versionNonce": 5022,
       "isDeleted": false,
       "boundElements": [],
       "updated": 1765065600000,
@@ -779,132 +859,12 @@
       "autoResize": true
     },
     {
-      "id": "f_lot_sonnet",
+      "id": "f_lot_reveur",
       "type": "arrow",
-      "x": 690,
-      "y": 110.0,
-      "width": 120,
+      "x": 590,
+      "y": 135.0,
+      "width": 50,
       "height": 0.0,
-      "angle": 0,
-      "strokeColor": "#1e1e1e",
-      "backgroundColor": "transparent",
-      "fillStyle": "solid",
-      "strokeWidth": 2,
-      "strokeStyle": "solid",
-      "roughness": 1,
-      "opacity": 100,
-      "groupIds": [],
-      "frameId": null,
-      "index": "a021",
-      "roundness": {
-        "type": 2
-      },
-      "seed": 1021,
-      "version": 2,
-      "versionNonce": 5021,
-      "isDeleted": false,
-      "boundElements": [],
-      "updated": 1765065600000,
-      "link": null,
-      "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          120,
-          0.0
-        ]
-      ],
-      "lastCommittedPoint": null,
-      "startArrowhead": null,
-      "endArrowhead": "arrow",
-      "startBinding": {
-        "elementId": "lot",
-        "fixedPoint": [
-          1,
-          0.5
-        ],
-        "mode": "orbit"
-      },
-      "endBinding": {
-        "elementId": "sonnet",
-        "fixedPoint": [
-          0,
-          0.5
-        ],
-        "mode": "orbit"
-      },
-      "elbowed": false
-    },
-    {
-      "id": "f_sonnet_ecriture",
-      "type": "arrow",
-      "x": 1070,
-      "y": 110.0,
-      "width": 110,
-      "height": 0.0,
-      "angle": 0,
-      "strokeColor": "#1e1e1e",
-      "backgroundColor": "transparent",
-      "fillStyle": "solid",
-      "strokeWidth": 2,
-      "strokeStyle": "solid",
-      "roughness": 1,
-      "opacity": 100,
-      "groupIds": [],
-      "frameId": null,
-      "index": "a022",
-      "roundness": {
-        "type": 2
-      },
-      "seed": 1022,
-      "version": 2,
-      "versionNonce": 5022,
-      "isDeleted": false,
-      "boundElements": [],
-      "updated": 1765065600000,
-      "link": null,
-      "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          110,
-          0.0
-        ]
-      ],
-      "lastCommittedPoint": null,
-      "startArrowhead": null,
-      "endArrowhead": "arrow",
-      "startBinding": {
-        "elementId": "sonnet",
-        "fixedPoint": [
-          1,
-          0.5
-        ],
-        "mode": "orbit"
-      },
-      "endBinding": {
-        "elementId": "ecriture",
-        "fixedPoint": [
-          0,
-          0.5
-        ],
-        "mode": "orbit"
-      },
-      "elbowed": false
-    },
-    {
-      "id": "f_ecriture_organisation",
-      "type": "arrow",
-      "x": 1245.0,
-      "y": 160,
-      "width": 305.0,
-      "height": 160,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -923,12 +883,7 @@
       "version": 2,
       "versionNonce": 5023,
       "isDeleted": false,
-      "boundElements": [
-        {
-          "type": "text",
-          "id": "f_ecriture_organisation_libelle"
-        }
-      ],
+      "boundElements": [],
       "updated": 1765065600000,
       "link": null,
       "locked": false,
@@ -938,38 +893,38 @@
           0
         ],
         [
-          -305.0,
-          160
+          50,
+          0.0
         ]
       ],
       "lastCommittedPoint": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "startBinding": {
-        "elementId": "ecriture",
+        "elementId": "lot",
         "fixedPoint": [
-          0.25,
-          1
+          1,
+          0.5
         ],
         "mode": "orbit"
       },
       "endBinding": {
-        "elementId": "organisation",
+        "elementId": "reveur",
         "fixedPoint": [
-          0.5,
-          0
+          0,
+          0.5
         ],
         "mode": "orbit"
       },
       "elbowed": false
     },
     {
-      "id": "f_ecriture_organisation_libelle",
-      "type": "text",
-      "x": 1032.5,
-      "y": 230.0,
-      "width": 120,
-      "height": 20,
+      "id": "f_reveur_proposition",
+      "type": "arrow",
+      "x": 940,
+      "y": 135.0,
+      "width": 90,
+      "height": 0.0,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -981,7 +936,9 @@
       "groupIds": [],
       "frameId": null,
       "index": "a024",
-      "roundness": null,
+      "roundness": {
+        "type": 2
+      },
       "seed": 1024,
       "version": 2,
       "versionNonce": 5024,
@@ -990,23 +947,44 @@
       "updated": 1765065600000,
       "link": null,
       "locked": false,
-      "text": "une seule",
-      "originalText": "une seule",
-      "fontSize": 14,
-      "fontFamily": 5,
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "f_ecriture_organisation",
-      "lineHeight": 1.25,
-      "autoResize": true
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          90,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "reveur",
+        "fixedPoint": [
+          1,
+          0.5
+        ],
+        "mode": "orbit"
+      },
+      "endBinding": {
+        "elementId": "proposition",
+        "fixedPoint": [
+          0,
+          0.5
+        ],
+        "mode": "orbit"
+      },
+      "elbowed": false
     },
     {
-      "id": "f_ecriture_roadmap",
+      "id": "f_proposition_journal",
       "type": "arrow",
-      "x": 1310.0,
-      "y": 160,
-      "width": 0.0,
-      "height": 160,
+      "x": 1260,
+      "y": 135.0,
+      "width": 50,
+      "height": 0.0,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -1025,10 +1003,70 @@
       "version": 2,
       "versionNonce": 5025,
       "isDeleted": false,
+      "boundElements": [],
+      "updated": 1765065600000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "proposition",
+        "fixedPoint": [
+          1,
+          0.5
+        ],
+        "mode": "orbit"
+      },
+      "endBinding": {
+        "elementId": "journal",
+        "fixedPoint": [
+          0,
+          0.5
+        ],
+        "mode": "orbit"
+      },
+      "elbowed": false
+    },
+    {
+      "id": "f_proposition_organisation",
+      "type": "arrow",
+      "x": 1145.0,
+      "y": 190,
+      "width": 0.0,
+      "height": 170,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a026",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1026,
+      "version": 2,
+      "versionNonce": 5026,
+      "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "f_ecriture_roadmap_libelle"
+          "id": "f_proposition_organisation_libelle"
         }
       ],
       "updated": 1765065600000,
@@ -1041,14 +1079,14 @@
         ],
         [
           0.0,
-          160
+          170
         ]
       ],
       "lastCommittedPoint": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "startBinding": {
-        "elementId": "ecriture",
+        "elementId": "proposition",
         "fixedPoint": [
           0.5,
           1
@@ -1056,7 +1094,7 @@
         "mode": "orbit"
       },
       "endBinding": {
-        "elementId": "roadmap",
+        "elementId": "organisation",
         "fixedPoint": [
           0.5,
           0
@@ -1066,10 +1104,10 @@
       "elbowed": false
     },
     {
-      "id": "f_ecriture_roadmap_libelle",
+      "id": "f_proposition_organisation_libelle",
       "type": "text",
-      "x": 1250.0,
-      "y": 230.0,
+      "x": 1085.0,
+      "y": 265.0,
       "width": 120,
       "height": 20,
       "angle": 0,
@@ -1082,11 +1120,113 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a026",
+      "index": "a027",
       "roundness": null,
-      "seed": 1026,
+      "seed": 1027,
       "version": 2,
-      "versionNonce": 5026,
+      "versionNonce": 5027,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1765065600000,
+      "link": null,
+      "locked": false,
+      "text": "une seule",
+      "originalText": "une seule",
+      "fontSize": 14,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "f_proposition_organisation",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "f_proposition_roadmap",
+      "type": "arrow",
+      "x": 1225.5,
+      "y": 190,
+      "width": 153.5,
+      "height": 170,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a028",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1028,
+      "version": 2,
+      "versionNonce": 5028,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "f_proposition_roadmap_libelle"
+        }
+      ],
+      "updated": 1765065600000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          153.5,
+          170
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "proposition",
+        "fixedPoint": [
+          0.85,
+          1
+        ],
+        "mode": "orbit"
+      },
+      "endBinding": {
+        "elementId": "roadmap",
+        "fixedPoint": [
+          0.3,
+          0
+        ],
+        "mode": "orbit"
+      },
+      "elbowed": false
+    },
+    {
+      "id": "f_proposition_roadmap_libelle",
+      "type": "text",
+      "x": 1242.25,
+      "y": 265.0,
+      "width": 120,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a029",
+      "roundness": null,
+      "seed": 1029,
+      "version": 2,
+      "versionNonce": 5029,
       "isDeleted": false,
       "boundElements": [],
       "updated": 1765065600000,
@@ -1098,7 +1238,7 @@
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "f_ecriture_roadmap",
+      "containerId": "f_proposition_roadmap",
       "lineHeight": 1.25,
       "autoResize": true
     }
