@@ -1,5 +1,9 @@
 # Le tri : étiqueter, puis remettre au conteneur agentique du domaine
 
+**Ce que tu sauras faire.** Dire les trois étiquettes que pose le tri. Dire ce que le tri ne fait jamais. Expliquer comment il remet un message au conteneur de son domaine, et pourquoi cette remise garde la conversation.
+
+**Pourquoi chez un client.** Le tri est la première étape que tu règles chez un client, et la première que tu lis quand une réponse manque. Un message mal étiqueté va au mauvais conteneur, ou nulle part. Le FDE qui comprend le tri trouve en une lecture pourquoi un message n'a pas eu de réponse.
+
 Tout message passe d'abord par **le tri** : l'instance du moteur mailbox-message-routing dans l'organisation de la boîte.
 
 ## Le flux, nœud par nœud
@@ -9,28 +13,39 @@ Tout message passe d'abord par **le tri** : l'instance du moteur mailbox-message
 
 ## Étiqueter
 
-Le tri lit le message et pose trois étiquettes : **l'organisation**, **le domaine** et **l'intention**. Il filtre aussi le bruit (un code de vérification, une publicité). Il ne répond jamais lui-même à un client. Il ne fait pas le travail d'un domaine : depuis le 6 décembre 2026, le dépôt réel des justificatifs comptables, que Matthieu a autorisé le 4 décembre (carte `tri-depot-comptable-reel`, réponse A), appartient au conteneur agentique Accounting de chaque organisation, et le tri lui remet ces messages.
+Le tri lit le message et pose trois étiquettes : **l'organisation**, **le domaine** et **l'intention**. Il filtre aussi le bruit (un code de vérification, une publicité). Il ne répond jamais lui-même à un client. Il ne fait pas le travail d'un domaine : le dépôt des justificatifs comptables, par exemple, appartient au conteneur agentique Accounting de chaque organisation, et le tri lui remet ces messages.
 
 ## Remettre
 
 Le tri remet ensuite le message au conteneur agentique de son domaine, dans la même organisation. Le conteneur reçoit le message et sa conversation (50 messages au plus).
 
-Deux façons de remettre ont existé. Le choix était la décision F9 de l'étude du flux ; elle est faite depuis le 7 décembre 2026 (partie 9) :
-
-- **A. L'adresse « + ».** Le tri renvoie le message à une adresse « + » que lit le conteneur. Les boîtes de Matthieu l'ont utilisée.
-- **B. L'événement « message reconnu ».** Le tri publie un événement, et le conteneur démarre sur le même message, dans la même conversation. Le support de PXP et de KOMDAB le fait depuis le 2 décembre 2026.
-
-B est retenue : le tri démarre un cas dans le conteneur de son domaine, sur le même message. WhatsApp n'a pas d'adresse « + ». Un renvoi crée une copie du message et coupe la conversation : la réponse du conteneur ne part plus dans le fil d'origine.
+Le tri publie un événement « message reconnu ». Le conteneur démarre un cas sur le même message, dans la même conversation. Sa réponse part donc dans le fil d'origine. Le support de PXP et de KOMDAB fonctionne ainsi.
 
 ## Ce qui manque aujourd'hui
 
 Une organisation n'a pas le conteneur agentique de chaque domaine. Quand l'organisation n'a pas le conteneur du domaine d'un message, la réponse est une proposition, jamais un silence (partie 1, leçon 5).
 
+## Exemple : une facture fournisseur
+
+Un fournisseur envoie une facture à la boîte « compta » d'un client. Le tri pose : organisation du client, domaine Accounting, intention « dépôt d'un justificatif ». Il publie l'événement « message reconnu ». Le conteneur Accounting démarre un cas sur ce message, lit la pièce jointe et la dépose dans l'outil comptable. Le tri n'a rien déposé lui-même.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| La remise par l'événement « message reconnu » | Le tri renvoie le message à une adresse « + » que lit le conteneur | Un renvoi crée une copie du message et coupe la conversation : la réponse ne part plus dans le fil d'origine. WhatsApp n'a pas d'adresse « + ». Le coût : chaque conteneur doit savoir démarrer un cas sur un événement. |
+| Le tri ne répond jamais à un client | Le tri répond lui-même aux questions simples | Une réponse vient toujours du conteneur qui connaît le domaine ; le tri reste rapide et peu cher. Le coût : une étape de plus, même pour une question simple. |
+| Le tri ne fait pas le travail d'un domaine | Le tri fait les gestes faciles, comme le dépôt d'une pièce | Le travail d'un domaine a ses règles et sa phase ; il vit dans son conteneur. Le coût : un client sans conteneur Accounting n'a pas ce dépôt. |
+| Une proposition quand le conteneur manque | Le message est ignoré | Un silence perd un client ; une proposition peut vendre un domaine. Le coût : un texte de proposition par domaine. |
+
+## Exercice
+
+Un client se plaint : « Mon client a écrit sur WhatsApp, et personne ne lui a répondu. » Dis, dans l'ordre, les trois étiquettes que tu vérifies, puis ce que tu lis si les trois sont justes.
+
 ## À retenir
 
 - Le tri étiquette (organisation, domaine, intention) et filtre le bruit.
-- Il remet le message au conteneur agentique de son domaine, avec sa conversation.
+- Il remet le message au conteneur agentique de son domaine, avec sa conversation, par l'événement « message reconnu ».
 - Il ne répond jamais lui-même à un client.
-- La remise passe par l'événement « message reconnu » (décision F9, faite).
 
-Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket » et décision F9.
+Source : [l'étude du flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md), partie « Le flux cible d'un ticket ».
