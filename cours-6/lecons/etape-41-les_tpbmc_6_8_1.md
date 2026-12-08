@@ -1,6 +1,8 @@
 # Ce que coûte un ticket, de chaque côté
 
-Chaque ticket a un budget, parce qu'il se refacture au client. Un FDE doit savoir ce qu'il coûte, d'où vient ce coût, et ce qu'il rapporte.
+**Ce que tu sauras faire.** Dire ce que coûte un ticket chez Gorgias, dans l'agentic container et dans l'agentic factory, et d'où vient chaque chiffre. Calculer une marge. Nommer les trois leviers qui font baisser le coût d'un ticket du container.
+
+**Pourquoi chez un client.** Chaque ticket se refacture au client. Si tu ne sais pas ce qu'il coûte, tu vends à perte, ou tu ne sais pas justifier ton prix face à l'outil qu'il a déjà. Le FDE qui connaît ces trois chiffres défend le prix, et il sait où chercher la marge.
 
 ## Les trois chiffres
 
@@ -11,28 +13,45 @@ Chaque ticket a un budget, parce qu'il se refacture au client. Un FDE doit savoi
 |---|---|---|
 | Gorgias (le support de PXP) | 0,90 $ par interaction automatisée | La facture de PXP : 4 428 $ par an pour 4 920 interactions |
 | L'agentic container (le support de PXP, sous Sonnet) | Environ 0,14 $ | Le rejeu de la preuve Gorgias : 0,085 $ par cas, 1,64 cas par ticket |
-| L'agentic factory (un ticket confié à une voie, sous Opus) | 18 $ en médiane ; 50 $ pour le quart le plus cher ; 133 $ pour le dixième le plus cher | La semaine du 30 novembre au 6 décembre 2026, sur 420 tickets |
+| L'agentic factory (un ticket confié à une voie, sous Opus) | 18 $ en médiane ; 50 $ pour le quart le plus cher ; 133 $ pour le dixième le plus cher | Une semaine de mesure de décembre 2026, sur 420 tickets |
 
 ## Les marges visées
 
-Matthieu, le 6 décembre 2026 : la marge visée est de **85 % sur l'agentic container**, comme Gorgias, et d'**environ 50 % sur l'agentic factory**. Côté factory, il accepte un coût beaucoup plus haut : « on accepte un coût 20 fois plus cher ».
+La marge visée est de **85 % sur l'agentic container**, comme Gorgias, et d'**environ 50 % sur l'agentic factory**. Côté factory, Matthieu accepte un coût beaucoup plus haut : « on accepte un coût 20 fois plus cher ».
 
 - **Le container.** Au prix de Gorgias (0,90 $), 0,14 $ de coût donne 84 % de marge. Pour tenir 85 %, le coût doit passer sous 0,135 $.
 - **La factory.** Un ticket de 18 $ se refacture environ 36 $ pour tenir 50 %.
 
 ## Le prix
 
-Je recommande (décision Pr1 de l'étude du lancement) un prix **par interaction réglée**, ancré sur Gorgias (0,90 $), pour l'agentic container. Le travail de l'agentic factory se refacture au ticket. C'est une recommandation : le prix est une décision de Matthieu.
+La cible vend l'agentic container **par interaction réglée**, au prix ancré sur Gorgias (0,90 $). Le travail de l'agentic factory se refacture au ticket. Le prix reste une décision de Matthieu.
 
 ## La base de comparaison
 
-Ces coûts sont **au prix public des modèles**. Aujourd'hui, l'agentic factory tourne sur les abonnements de TPB et coûte beaucoup moins en trésorerie. Mais seul le prix public compare la factory, le container et Gorgias. Je recommande de toujours écrire le coût réel à côté (décision C5).
+Ces coûts sont **au prix public des modèles**. Aujourd'hui, l'agentic factory tourne sur les abonnements de TPB et coûte beaucoup moins en trésorerie. Mais seul le prix public compare la factory, le container et Gorgias. On écrit toujours le coût réel à côté.
 
 ## Les trois leviers pour passer sous 0,135 $
 
 1. **Le déterminisme** : les intentions qui se répètent (statut de commande, suivi, retour) passent par des règles, des flows et du contexte préparé.
 2. **Le cache** : un début de prompt stable, relu d'un cas à l'autre. Une lecture de cache coûte environ douze fois moins qu'une écriture.
 3. **Un petit modèle** pour reconnaître l'intention et résumer le contexte. Sonnet garde la réponse.
+
+## Exemple : la question du client
+
+Le dirigeant de PXP demande : « Gorgias me coûte 0,90 $, pourquoi vous payer autant ? » Tu réponds avec les chiffres : même prix par interaction réglée, réponses meilleures sur 81 % des cas jugés (partie 7), et aucun fait inventé sur les dernières itérations. Ta marge, elle, vient du coût : 0,14 $ par ticket aujourd'hui, et les trois leviers pour passer sous 0,135 $.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Un prix par interaction réglée, ancré sur Gorgias | Un abonnement mensuel fixe | Le client compare ligne à ligne avec ce qu'il paie déjà, et il ne paie que ce qui est réglé. Le coût : le revenu suit le volume du client, et un mois calme rapporte peu. |
+| Le travail de la factory se refacture au ticket | La factory est comprise dans le prix du container | Un ticket de factory coûte cent fois un ticket du container : l'inclure ruinerait la marge. Le coût : le client voit une deuxième ligne sur sa facture. |
+| La comparaison au prix public des modèles | La comparaison au coût réel des abonnements | Seul le prix public compare honnêtement la factory, le container et Gorgias. Le coût : les chiffres paraissent plus hauts que la trésorerie réelle ; on écrit les deux. |
+| Le déterminisme d'abord, le petit modèle ensuite | Un modèle moins cher pour tout | Un nœud sans modèle coûte zéro ; un modèle moins cher coûte encore. Le coût : chaque nœud déterministe est un travail de construction. |
+
+## Exercice
+
+Un client paie 0,90 $ par interaction réglée. Son conteneur coûte 0,16 $ par ticket. Calcule sa marge, dis si elle tient la cible, et choisis le levier que tu essaies en premier.
 
 ## À retenir
 

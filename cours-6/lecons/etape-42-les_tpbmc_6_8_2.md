@@ -1,10 +1,14 @@
 # Suivre le coût de chaque ticket
 
+**Ce que tu sauras faire.** Lire le coût d'une semaine de la factory par origine de tour. Nommer les deux fuites. Dire ce qui manque pour connaître le coût exact de chaque ticket.
+
+**Pourquoi chez un client.** Une marge qui ne se mesure pas se perd sans bruit. Chez un client, tu dois pouvoir dire, ticket par ticket, ce qu'il a coûté et pourquoi. Le FDE qui sait lire ces coûts trouve la fuite avant qu'elle mange la marge.
+
 Une marge ne se tient que si elle se mesure, ticket par ticket. Voici ce qui se mesure déjà, ce qui fuit, et ce qui manque.
 
 ## Ce que montre une semaine de la factory
 
-Sur la semaine du 30 novembre au 6 décembre 2026, sur un seul poste :
+Sur une semaine de mesure de décembre 2026, sur un seul poste :
 
 - le coût de la semaine, tous canaux : 94 580 $ au prix public ;
 - 604 tickets, dont 420 rattachés à leur travail ;
@@ -36,12 +40,28 @@ Chaque geste qui passe de la factory au container est donc une économie mesurab
 
 ## Ce qui manque pour suivre chaque ticket
 
-Les données existent : l'usage de chaque tour, le coût de chaque exécution d'agent, la liste des tickets. Il manque quatre pièces, et je recommande chacune (décisions C1 à C4) :
+Les données existent : l'usage de chaque tour, le coût de chaque exécution d'agent, la liste des tickets. Il manque quatre pièces :
 
 1. **poser le ticket sur chaque exécution d'agent**, pour que son coût soit la somme exacte de ses exécutions ;
 2. **une route de lecture des coûts dans COGS**, par exécution et par canal, sur une période ;
 3. **un relevé automatique chaque lundi**, sur toute la flotte, voies Codex comprises ;
 4. **le coût sur la carte de chaque ticket fermé**, à côté de sa preuve.
+
+## Exemple : un ticket qui coûte trop
+
+Un ticket de la factory a coûté 64 $, quand la médiane est de 18 $. Tu lis ses tours : deux compactions (24 $), trois relances de guardrail (24 $), et le travail lui-même. La moitié du coût vient de deux fuites, pas du travail. Le ticket était trop long pour un seul contexte : découpé en deux, il n'aurait eu aucune compaction.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Le ticket posé sur chaque exécution d'agent | Le coût d'un ticket estimé par sa durée | La somme exacte des exécutions ne se discute pas avec le client. Le coût : chaque exécution doit porter son ticket, sans oubli. |
+| Un relevé automatique chaque lundi, sur toute la flotte | Un relevé à la main, quand on y pense | Une fuite se voit dans la semaine, sur toutes les machines. Le coût : un relevé de plus à tenir. |
+| Le coût sur la carte de chaque ticket fermé | Le coût dans un rapport à part | La personne qui ferme le ticket voit son coût à côté de sa preuve. Le coût : une carte un peu plus chargée. |
+
+## Exercice
+
+Une semaine montre 15 % du coût en compactions et 25 % hors de tout ticket. Dis ce que chaque chiffre veut dire, et ce que tu changes en premier.
 
 ## À retenir
 
