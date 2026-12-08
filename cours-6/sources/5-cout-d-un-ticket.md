@@ -13,7 +13,7 @@
 
 | Nom | Ce que c'est | Son moteur |
 |---|---|---|
-| Agentic factory | Ce qui tourne aujourd'hui : le SUPERVISOR, les superagents, les orchestrateurs, les opérateurs et les moteurs de l'usine | Beaucoup de LLM, sous Opus 5.5 |
+| Agentic factory | Ce qui tourne aujourd'hui : le SUPERVISOR, les superagents, les orchestrateurs, les opérateurs et les lignes de l'usine | Beaucoup de LLM, sous Opus 5.5 |
 
 **Le produit, c'est les deux**, avec le superviseur donné au client et toutes les surfaces où l'humain décide. Chaque ticket se refacture : tu vises 85 % de marge sur l'agentic container et environ 50 % sur l'agentic factory.
 | Agentic container | Les containers des domaines, proches de Gorgias : un moteur versionné, des instances par organisation, des règles, des intentions, des flows | Beaucoup de déterminisme, et Sonnet pour le reste |

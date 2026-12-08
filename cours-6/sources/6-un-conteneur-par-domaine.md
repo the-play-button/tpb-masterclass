@@ -133,7 +133,7 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 
 - **Ce qu'il porte** : l'agentic programming factory, qui fabrique le produit. C'est le domaine du CTO. Il existe quand le produit
   est un logiciel que l'organisation fait elle-même : TPB et KOMDAN ; chez PXP et WGE, la case est vide.
-- **Nos BC et logiciels, chez TPB** : tpb-devops, tpb-entropy, tpb-git, tpb-plans et les moteurs SAST, DAST, AUAT, AVAT, DELIVERY.
+- **Nos BC et logiciels, chez TPB** : tpb-devops, tpb-entropy, tpb-git, tpb-plans et les lignes de l'usine SAST, DAST, AUAT, AVAT, DELIVERY.
 - **Aujourd'hui** : le conteneur factory v2 chez TPB et KOMDAN. Le canal de Matthieu au SUPERVISOR est le flux de ce domaine.
 
 ### Lead sales
