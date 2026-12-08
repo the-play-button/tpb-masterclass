@@ -1,6 +1,8 @@
 # L'agentic factory : des agents polymorphiques pour l'inconnu
 
-TPB fait tourner deux mondes. Cette leçon décrit le premier : l'**agentic factory**, l'usine où des agents construisent ce qui n'existe pas encore.
+**Ce que tu sauras faire.** Dire ce que fait l'agentic factory, nommer ses pièces (le SUPERVISOR, les orchestrateurs, les voies, les skills, les guardrails) et dire pourquoi un de ses tickets coûte cher. Reconnaître chez un client le travail qui doit aller à la factory.
+
+**Pourquoi chez un client.** Un client pose parfois une demande que son conteneur ne sait pas traiter : une capacité nouvelle, un cas jamais vu. Cette demande va à la factory, et elle coûte cent fois plus qu'un ticket du conteneur. Le FDE qui comprend la factory sait expliquer au client ce délai et ce coût, et il sait faire descendre ensuite le cas vers son conteneur.
 
 ## Ce qu'elle fait
 
@@ -20,11 +22,27 @@ Elle tourne sous **Opus 5.5** : la doctrine de TPB y met tout le développement 
 
 ## Ce qu'elle coûte
 
-Un ticket de l'agentic factory coûte environ **18 $** en médiane, au prix public des modèles (semaine du 30 novembre au 6 décembre 2026). Ce coût est accepté parce qu'elle ne sert que pour ce qui est nouveau. La marge visée sur ce travail est d'environ 50 % (partie 1, leçon 4).
+Un ticket de l'agentic factory coûte environ **18 $** en médiane, au prix public des modèles (mesuré sur une semaine de décembre 2026). Ce coût est accepté parce qu'elle ne sert que pour ce qui est nouveau. La marge visée sur ce travail est d'environ 50 % (partie 1, leçon 4).
 
 ## Ce qui lui manque encore
 
-L'étude de l'ERD les liste. La factory n'a pas de graphe : ses workflows sont des playlists et des orchestrateurs qui sont eux-mêmes des agents. Elle ne mesure pas encore si un agent trouve le bon skill. Et un modèle écrit toujours la réponse, même quand un chemin sans LLM suffirait.
+La factory n'a pas de graphe : ses workflows sont des playlists et des orchestrateurs qui sont eux-mêmes des agents. Elle ne mesure pas encore assez bien si un agent trouve le bon skill. Et un modèle écrit toujours la réponse, même quand un chemin sans LLM suffirait. La leçon 7 de cette partie fait l'état de chaque trou.
+
+## Exemple : une demande sans procédure
+
+Un client demande un rapport qu'aucun moteur ne sait produire : le suivi des retards de ses fournisseurs. Le SUPERVISOR ouvre une voie. La voie lit les données du client, écrit le script du rapport, le teste sur une semaine réelle, puis le livre. Ce travail coûte quelques dizaines de dollars une fois. Si le client le demande chaque lundi, le rapport descend ensuite dans son conteneur, où il coûte quelques centimes (leçon 4).
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Des agents polymorphiques, qui activent leurs skills | Un agent spécialisé par tâche, avec ses outils fixes | L'inconnu ne se prévoit pas : un agent qui choisit ses skills couvre un cas que personne n'a préparé. Le coût : chaque ticket est cher, et l'agent peut choisir le mauvais skill. |
+| Tout le développement sous Opus | Un modèle moins cher pour les tâches de code simples | Un code faux coûte plus cher à réparer qu'un modèle cher. Le coût : environ 18 $ par ticket en médiane. |
+| La factory sert seulement l'inconnu | La factory traite aussi les cas répétés | Un cas répété traité par la factory coûte cent fois trop. Le coût : il faut faire descendre chaque cas répété vers un conteneur, ce qui demande un travail de découpage. |
+
+## Exercice
+
+Lis ces trois demandes d'un client : « réponds à ce client qui demande où est sa commande » ; « branche notre nouvel outil de facturation » ; « envoie la relance des factures en retard ». Dis laquelle va à la factory, et pourquoi les deux autres vont à un conteneur.
 
 ## À retenir
 
