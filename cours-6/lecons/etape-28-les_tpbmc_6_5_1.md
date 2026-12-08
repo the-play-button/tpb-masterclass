@@ -1,6 +1,10 @@
 # Le moteur et l'instance : ce qu'on publie, ce qu'on installe
 
-Cette partie enseigne l'ERD du conteneur agentique, tel que la repasse DDD du 6 décembre 2026 l'a redessiné. Le cours 3 montre l'ERD d'avant ; cette partie le complète sans le remplacer.
+**Ce que tu sauras faire.** Distinguer le moteur, sa version et l'instance. Dire ce que porte chacun, et qui le fait évoluer. Dire pourquoi l'agent n'est pas une entité de l'ERD.
+
+**Pourquoi chez un client.** Chez un client, tu règles des instances ; tu ne changes jamais un moteur. Si tu confonds les deux, tu promets un changement que seule une version nouvelle peut porter, ou tu modifies à la main ce qui sera écrasé à la prochaine adoption. Le FDE qui lit l'ERD sait où se fait chaque changement.
+
+Cette partie enseigne l'ERD du conteneur agentique, tel que la repasse DDD l'a redessiné. Le cours 3 montre l'ERD d'avant ; cette partie le complète sans le remplacer.
 
 Un agrégat est un groupe d'objets qui change d'un seul bloc, autour d'une racine. Chaque ligne de cette partie dit quel est l'agrégat, et pourquoi.
 
@@ -34,7 +38,24 @@ On dit souvent « l'agent du support » pour l'agent final du conteneur support.
 - **l'exécution d'un agent** est un **run** : il commence, puis il finit ou il échoue. Sa trace dit les skills activés, les verdicts des guardrails et les actions appelées ;
 - **un agent polymorphique de l'agentic factory** vit dans un canal de COGS, avec ses skills actifs.
 
-Ce qui est commun aux deux mondes, c'est une forme : une doctrine, des skills actifs, un modèle. Je recommande d'en faire un contrat publié, le **profil d'agent**, que COGS et la version valident tous les deux (V4).
+Ce qui est commun aux deux mondes, c'est une forme : une doctrine, des skills actifs, un modèle. Cette forme est un contrat publié, le **profil d'agent**, que COGS et la version valident tous les deux (partie 3, leçon 7).
+
+## Exemple : le dream hebdomadaire
+
+TPB publie la version 15 du moteur customer-sales : elle change la cadence de son dream, d'un jour à une semaine. L'instance de WGE est encore sur la version 14 ; rien ne change chez WGE. Le jour où WGE adopte la version 15, son instance reçoit le dream hebdomadaire, mais elle garde ses réglages, ses rôles et ses consentements. Personne ne modifie l'instance à la main pour changer la cadence.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Une version publiée ne change jamais | On corrige la version servie en place | Chaque instance sait exactement ce qu'elle fait tourner, et un retour se lit dans l'historique. Le coût : une correction, même petite, est une version nouvelle à publier. |
+| L'instance adopte une version par un geste | Toutes les instances suivent la dernière version | Le client adopte quand il est prêt, sans surprise. Le coût : des instances restent sur des versions anciennes, et il faut les suivre. |
+| L'agent n'est pas une entité | Une table « agent », avec ses réglages | La définition vit dans la version, l'exécution dans le run : aucune troisième copie ne diverge. Le coût : « l'agent » se lit à deux endroits. |
+| Un retrait garde l'instance, marquée désinstallée | Un retrait supprime l'instance | L'historique et les traces restent lisibles. Le coût : des instances retirées restent en base. |
+
+## Exercice
+
+Un client veut que son conteneur support refuse les remboursements au-delà de 100 €. Dis si ce changement va dans le moteur, la version, l'instance ou le jeu de règles, et pourquoi.
 
 ## À retenir
 

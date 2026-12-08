@@ -1,5 +1,9 @@
 # L'intention et la phase
 
+**Ce que tu sauras faire.** Dire d'où vient le catalogue d'intentions, et pourquoi on ne le corrige jamais à la main. Calculer la phase qui s'applique à partir de ses trois plafonds. Dire qui monte une phase.
+
+**Pourquoi chez un client.** Deux questions reviennent chez un client : « pourquoi ce message a pris ce chemin ? » et « pourquoi rien n'est parti ? ». La première se lit dans l'intention, la seconde dans la phase. Le FDE qui sait les lire répond sans ouvrir le code.
+
 Deux notions décident du sort d'un message : l'intention choisit le chemin, la phase borne ce que le chemin a le droit de faire.
 
 ## Le catalogue d'intentions
@@ -26,7 +30,25 @@ Le plafond de l'instance appartient à tpb-genai-agents. Le planificateur en tie
 
 ## Qui monte une phase
 
-Aujourd'hui, monter la phase d'une instance est le geste de Matthieu, sur une preuve (partie 7). Je recommande (décision P3 de l'étude du lancement) que ce geste passe au rôle superviseur du client, avec un seuil écrit par moteur, quand TPB aura trois clients.
+Aujourd'hui, monter la phase d'une instance est le geste de Matthieu, sur une preuve (partie 7). Dans la cible, ce geste passe au rôle superviseur du client, avec un seuil écrit par moteur, quand TPB aura trois clients.
+
+## Exemple : rien n'est parti
+
+Le support d'un client a écrit dix bonnes réponses, et aucune n'est partie. Tu lis les plafonds : la version permet `live`, la campagne est en `live`, la séquence permet `live`, mais l'instance est plafonnée en `draft`. La phase qui s'applique est `draft` : les dix réponses attendent dans tpb-approval. Rien n'est cassé ; le client doit valider, ou décider de monter son plafond sur une preuve.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Le catalogue d'intentions est une projection des skills | Un catalogue édité à la main dans l'instance | Le skill reste la seule source ; le catalogue ne diverge jamais de lui. Le coût : une intention se corrige dans son skill, puis par une adoption. |
+| Trois plafonds, la plus basse s'applique | Une seule phase, sur l'instance | Chacun borne son vecteur : TPB son moteur, le client son organisation, l'auteur son graphe. Le coût : il faut lire trois valeurs pour comprendre la phase. |
+| La phase se calcule une seule fois, au planificateur | Chaque étape vérifie la phase à nouveau | Un seul nœud décide (doctrine § 21). Le coût : le planificateur doit tenir la projection du plafond de l'instance à jour. |
+| Le plafond de l'instance est lu par un événement | Le planificateur garde sa propre copie, écrite à la main | Un seul écrivain ; l'autre BC suit l'événement. Le coût : un événement à publier et à consommer. |
+| Le superviseur du client montera la phase, avec un seuil par moteur | Matthieu monte toujours chaque phase | Le client décide chez lui, sur un seuil écrit. Le coût : un seuil à définir et à mesurer pour chaque moteur. |
+
+## Exercice
+
+L'instance d'un client est plafonnée en `live`, sa campagne est en `draft`, la séquence permet `live`, et la version du moteur est plafonnée en `dry-run`. Dis quelle phase s'applique, ce que voit le client, et qui peut changer chaque plafond.
 
 ## À retenir
 
