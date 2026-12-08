@@ -50,6 +50,15 @@
       "answer": "Quand il se répète et s'automatise bien"
     },
     {
+      "question": "Que veut dire « la factory est le miroir de l'agentic container » ?",
+      "options": [
+        "La factory et le container sont le même logiciel, sur deux machines",
+        "Chaque pièce (skill, guardrail, workflow, mémoire…) existe des deux côtés, sous la forme de la factory et sous celle du container",
+        "Le container copie chaque skill de la factory tel quel"
+      ],
+      "answer": "Chaque pièce (skill, guardrail, workflow, mémoire…) existe des deux côtés, sous la forme de la factory et sous celle du container"
+    },
+    {
       "question": "Qu'est-ce que le context priming ?",
       "options": [
         "Un cache de réponses déjà écrites",
@@ -126,9 +135,9 @@
       "options": [
         "C'est une décision",
         "C'est une règle de la doctrine",
-        "Ce n'est pas une décision tant que Matthieu n'a pas répondu sur sa carte"
+        "Une proposition, avec son alternative et son coût : ce n'est pas une décision tant que Matthieu ne l'a pas tranchée"
       ],
-      "answer": "Ce n'est pas une décision tant que Matthieu n'a pas répondu sur sa carte"
+      "answer": "Une proposition, avec son alternative et son coût : ce n'est pas une décision tant que Matthieu ne l'a pas tranchée"
     }
   ]
 }
