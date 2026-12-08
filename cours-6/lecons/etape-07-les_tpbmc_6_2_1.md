@@ -1,14 +1,14 @@
 # Un conteneur par domaine : la règle et la carte
 
-La partie 1 a dit ce que TPB vend : un conteneur agentique par domaine. Cette partie dit **où passe la frontière de chaque domaine**.
+**Ce que tu sauras faire.** Dire pourquoi TPB fait un conteneur agentique par domaine. Placer un domaine sur la carte, par son étage du funnel et son mode. Distinguer les vingt domaines de cette carte des treize domaines EOM du cours 1.
+
+**Pourquoi chez un client.** Un client te demande souvent « qui fait quoi » : quel conteneur répond à ses clients, lequel relance ses prospects, lequel fait ses comptes. Si tu ne sais pas placer un travail sur la carte, tu installes le mauvais conteneur, ou deux conteneurs qui se marchent dessus. La carte te donne la réponse en deux questions : à quel étage du funnel est ce travail, et parle-t-il à un seul interlocuteur ou à tous.
 
 ## La règle
 
-Matthieu, le 6 décembre 2026 :
+Le marché vend déjà un logiciel par domaine : Gorgias pour le help desk, Klaviyo pour le customer marketing, HubSpot pour les ventes. TPB vend un conteneur agentique à la place de chacun. Un domaine du framework a donc un moteur, et chaque organisation qui prend ce domaine en a une instance : son conteneur agentique de ce domaine.
 
-> « En constatant qu'un gorgias prend tout un domaine help desk, c'est pas trop dur de comprendre pourquoi je choisis de faire un contenair par domaine (sauf ptete lead marketing qui pourrait en avoir plus). »
-
-Le marché vend déjà un logiciel par domaine : Gorgias pour le help desk, Klaviyo pour le customer marketing, HubSpot pour les ventes. TPB vend un conteneur agentique à la place de chacun. Un domaine du framework a donc un moteur, et chaque organisation qui prend ce domaine en a une instance : son conteneur agentique de ce domaine. Lead marketing est la seule exception possible : il pourrait avoir plusieurs conteneurs, et Matthieu le détaillera.
+Lead marketing est la seule exception possible : il pourrait avoir plusieurs conteneurs, un par canal par exemple. Son découpage n'est pas encore décidé.
 
 ## La carte
 
@@ -28,7 +28,7 @@ Les domaines viennent du framework The Perfect Business du cours 1. Tu y as vu l
 | Fonctions support | | | Admin, Legal, Accounting, People, Engineering, IT ops |
 | Transverse | | | Création (aujourd'hui « Studio ») |
 
-La carte a **vingt domaines**. Elle en avait dix-huit le 6 décembre 2026 au matin ; Matthieu a ajouté Admin et Legal le soir même. La carte est figée depuis le 7 décembre : seul un nouveau mot de Matthieu la change. Le 7 décembre, Matthieu a tranché trois points. Factory et Product restent deux domaines : Factory, c'est le CTO, et Product, c'est le CPO. tpb-messaging porte tout format comme un message, donc Création garde un seul conteneur. Lead marketing pourra encore se découper : Matthieu le détaillera.
+La carte a **vingt domaines**. Elle est figée : un domaine ne s'ajoute ou ne se retire que sur une décision de Matthieu.
 
 Ces vingt domaines ne sont pas les **13 domaines EOM** du cours 1 (governance, finance, hr…). Les domaines EOM rangent les fonctions d'une entreprise. Les vingt domaines de cette carte rangent le travail qu'un conteneur agentique fait, un conteneur par domaine. Les deux cartes ne se recouvrent pas une à une : le domaine EOM customer-success, par exemple, couvre ici Delivery, Help center et Help desk.
 
@@ -39,10 +39,27 @@ Ces vingt domaines ne sont pas les **13 domaines EOM** du cours 1 (governance, f
 - **Strategy regarde tout** : les chiffres, les décisions, les projets.
 - **Les fonctions support font tourner l'entreprise** : les comptes, l'administration, le droit, les personnes, les systèmes.
 
+## Exemple : la newsletter et la relance
+
+Une boutique envoie une newsletter à tous ses clients, et relance un client qui n'a pas commandé depuis six mois. Les deux parlent à des clients : c'est l'étage CARE. La newsletter parle à tous : c'est Customer marketing. La relance parle à une personne : c'est Customer sales. Deux conteneurs, deux métiers, deux logiciels du marché (Klaviyo d'un côté, un CRM de l'autre).
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Un conteneur par domaine | Un seul conteneur pour toute l'entreprise | Un conteneur unique devrait tout savoir : ses skills, ses règles et ses coûts se mélangent, et une erreur dans un domaine touche tous les autres. Le coût : vingt moteurs, et un tri qui choisit le bon conteneur. |
+| Un domaine par étage du funnel et par mode | Un domaine par équipe du client | Les équipes changent d'un client à l'autre ; le funnel et ses modes restent les mêmes. Le coût : le FDE traduit l'organisation du client en domaines. |
+| Une carte figée | Une carte qui grandit à chaque besoin | Chaque domaine ajouté est un moteur de plus à tenir. Le coût : un besoin nouveau entre d'abord dans un domaine existant. |
+| Vingt domaines de travail, à côté des treize domaines EOM | Reprendre les treize domaines EOM | Les domaines EOM rangent des fonctions ; un conteneur range un travail, avec son mode. Le coût : deux cartes à connaître. |
+
+## Exercice
+
+Place ces quatre travaux sur la carte (étage, mode, domaine) : une page d'atterrissage pour une nouvelle offre ; l'appel d'un commercial à un prospect ; le suivi d'un colis en retard ; la FAQ publique d'une boutique.
+
 ## À retenir
 
 - Un moteur par domaine, et un conteneur agentique par domaine dans chaque organisation, parce que le marché vend déjà un logiciel par domaine.
 - Le funnel donne la ligne ; le mode (un à plusieurs, un à un) donne la colonne.
-- La carte a vingt domaines et elle est figée depuis le 7 décembre 2026 ; seul Lead marketing reste à détailler par Matthieu.
+- La carte a vingt domaines et elle est figée ; seul le découpage de Lead marketing reste ouvert.
 
 Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 2 et 3.

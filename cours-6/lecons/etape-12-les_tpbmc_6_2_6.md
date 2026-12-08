@@ -1,10 +1,23 @@
 # Exercice : ranger dix messages dans leur domaine
 
+**Ce que tu sauras faire.** Lire un message et dire quel domaine le reçoit, comme le fait le tri. Séparer deux messages qui se ressemblent mais vont à deux domaines.
+
+**Pourquoi chez un client.** Le premier jour chez un client, tu lis ses messages et tu dis quels conteneurs il lui faut. Si tu ranges mal un message, tu installes le mauvais conteneur, ou le tri remet le message à un conteneur qui ne sait pas y répondre. Cet exercice entraîne le geste que tu feras sur sa boîte mail.
+
+## La méthode
+
+Pour chaque message, pose deux questions :
+
+- **Qui écrit ?** Un prospect, un client, un salarié, une administration, la direction.
+- **Quel est le mode ?** Un à un (une personne, une réponse) ou un à plusieurs (une campagne, une publication).
+
+Puis cherche le domaine sur la carte de la leçon 1 de cette partie.
+
+## Les messages
+
 Tu es le tri. Pour chaque message, écris le domaine qui le reçoit. Puis lis le corrigé.
 
 Les messages 1, 2, 3, 4, 6 et 10 viennent des premiers cas réels de nos clients (TPB, WGE, PXP, KOMDAN), reformulés. Les autres sont des cas typiques.
-
-## Les messages
 
 1. « Peux-tu me donner le ROAS réel de nos publicités de la semaine ? » (PXP)
 2. « L'échange EDI de ce matin avec un distributeur a échoué. » (WGE)
@@ -30,10 +43,22 @@ Les messages 1, 2, 3, 4, 6 et 10 viennent des premiers cas réels de nos clients
 9. **Customer marketing.** Une campagne d'e-mails vers les clients existants, en un à plusieurs.
 10. **Création** (aujourd'hui « Studio »). C'est le premier cas de WGE dans ce domaine.
 
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Le domaine se lit dans la personne qui écrit et dans le mode | Le domaine se lit dans le sujet du message (« commande », « prix ») | Le même sujet traverse plusieurs domaines : une commande touche Delivery, Help desk et Accounting. La personne et le mode, eux, séparent les domaines. Le coût : le tri doit savoir qui écrit, donc lire le CRM ou l'annuaire avant de trier. |
+| Un message va à un seul domaine | Un message est copié à tous les domaines qu'il touche | Un seul conteneur répond, et la personne reçoit une seule réponse. Le coût : ce conteneur demande lui-même aux autres ce qui lui manque (une passation). |
+
 ## Ce que l'exercice doit t'apprendre
 
-- Le domaine se lit dans **la personne qui écrit** (un prospect, un client, une administration) et dans **le mode** (un à un, un à plusieurs).
+- Le domaine se lit dans **la personne qui écrit** et dans **le mode** (un à un, un à plusieurs).
 - Deux messages qui se ressemblent peuvent aller à deux domaines : « où est ma commande ? » va au Help desk ; « envoie au client le suivi de sa commande » va à Delivery, qui tient le suivi de commande.
-- Quand tu hésites, lis les décisions du 7 décembre dans [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md).
+- Quand tu hésites, lis les frontières décidées dans [le flux tracé](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/2-flux-trace.md).
+
+## À retenir
+
+- Deux questions rangent un message : qui écrit, et dans quel mode.
+- Un message va à un seul domaine ; les autres aident par une passation.
 
 Source : l'étude « Un conteneur par domaine » ([le document](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/6-un-conteneur-par-domaine.md)), parties 3 et 6.
