@@ -1,10 +1,14 @@
 # La distillation sur de petits échantillons
 
+**Ce que tu sauras faire.** Mener une itération de distillation : tirer un échantillon neuf, le rejouer, le faire juger, corriger chaque cause à sa source. Dire quand la distillation est finie, et ce que garde la mémoire.
+
+**Pourquoi chez un client.** La distillation est le travail des premières semaines chez un client : c'est elle qui fait passer son conteneur de « presque » à « same or better ». Le FDE qui la mène par petits échantillons trouve les trous en une heure, pour quelques dollars, au lieu de les payer mille fois.
+
 La distillation est la méthode qui fait passer un conteneur de « presque » à « same or better ». Elle travaille par petites itérations.
 
 ## La règle de Matthieu
 
-Matthieu, le 6 décembre 2026 :
+Matthieu :
 
 > « il faut que tu continues avec cette taille d'échantillon-là et que tu fasses de façon itérative, parce que juste avec un petit échantillon, t'as trouvé plein de trous […] Quand on sera vraiment same or better 2, 3, 4, 5, 6 fois d'affilée sur des échantillons différents, là, on pourra peut-être passer sur le rejeu »
 
@@ -37,6 +41,24 @@ Une voie dédiée sous Opus, avec le contexte du banc, et une **message playlist
 ## Pourquoi petit
 
 Un petit échantillon neuf coûte quelques dollars (0,07 $ par cas environ) et montre les trous en une heure. Un rejeu de masse coûte des centaines de dollars et montre les mêmes trous, mille fois.
+
+## Exemple : une itération du support
+
+Une itération tire 43 tickets neufs du support d'une boutique, un par strate. Le jury juge : 33 meilleures, 6 égales, 4 moins bonnes, et un fait inventé de notre côté. Chaque perte reçoit une cause. Deux réponses étaient dans la mauvaise langue : le logiciel nomme maintenant la langue du client. Une réponse redemandait une photo déjà jointe : le banc télécharge les photos. La mémoire du skill garde « la réponse suit la langue du client », jamais le texte du ticket. L'itération suivante tire 43 tickets neufs.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Un échantillon neuf à chaque itération | On rejoue le même échantillon après chaque correction | Un échantillon déjà vu mesure l'apprentissage de l'échantillon, pas du conteneur. Le coût : il faut assez de cas pour tirer des échantillons neufs. |
+| Un échantillon stratifié, un cas par strate | Un tirage au hasard | Le hasard tire surtout les cas fréquents, et rate les cas rares qui font les pertes. Le coût : il faut définir les strates. |
+| Chaque cause se corrige à sa source | On ajoute une consigne au prompt de l'agent | Une consigne de plus cache le défaut sans le corriger, et le prompt grossit. Le coût : il faut trouver la source : le moteur, un skill, une procédure ou une donnée du banc. |
+| Trois échantillons d'affilée pour sortir | Un seul bon échantillon suffit | Un bon échantillon peut être de la chance. Le coût : plus d'itérations. |
+| La mémoire garde la classe du défaut | Elle garde le ticket du client | Une classe sert tous les cas suivants, et aucun texte de client ne fuit. Le coût : il faut nommer la classe. |
+
+## Exercice
+
+Une itération donne 40 meilleures, 2 égales, 1 moins bonne, et aucun fait inventé. La précédente était « same or better ». Dis si celle-ci l'est, ce que tu fais de la réponse moins bonne, et combien d'itérations il reste au minimum.
 
 ## À retenir
 

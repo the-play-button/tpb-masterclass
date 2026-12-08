@@ -1,6 +1,10 @@
 # Ce que la preuve Gorgias a appris
 
-Le conteneur agentique support de PXP est le premier conteneur mis à l'épreuve face à un outil du marché : le conteneur agentique de Gorgias, que PXP utilise pour son help desk. Cette leçon donne ses chiffres et ses leçons, relevés le 7 décembre 2026.
+**Ce que tu sauras faire.** Lire les chiffres d'une preuve face à un outil du marché. Dire ce qui a le plus amélioré les réponses. Dire ce qu'un backtest sait reproduire du passé, et ce qu'il ne sait pas.
+
+**Pourquoi chez un client.** Le premier client qui compare ton conteneur à son outil actuel te demandera des chiffres, et il te demandera ce qu'ils ne disent pas. La preuve Gorgias est le premier cas complet : ses chiffres, ses défauts corrigés et ses limites te donnent un modèle de réponse.
+
+Le conteneur agentique support de PXP est le premier conteneur mis à l'épreuve face à un outil du marché : le conteneur agentique de Gorgias, que PXP utilise pour son help desk. Cette leçon donne ses chiffres et ses leçons, relevés en décembre 2026.
 
 ## Les premiers échantillons
 
@@ -44,8 +48,8 @@ Deux faits ressortent :
 
 | Itération | Jugés | Meilleurs | Égaux | Moins bons | Faits inventés (nous / Gorgias) | Coût par cas |
 |---|---|---|---|---|---|---|
-| 01 (6 décembre) | 43 | 33 | 6 | 4 | 1 / 8 | 0,071 $ |
-| 02 (7 décembre) | 43 | 38 | 3 | 2 | 1 / 15 | 0,065 $ |
+| 01 | 43 | 33 | 6 | 4 | 1 / 8 | 0,071 $ |
+| 02 | 43 | 38 | 3 | 2 | 1 / 15 | 0,065 $ |
 | 03 | 43 | 29 | 9 | 5 | 1 / 7 | 0,075 $ |
 | 04 | 44 | 34 | 2 | 8 | 2 / 8 | 0,070 $ |
 | 05 | 37 | 25 | 9 | 3 | 0 / 7 | 0,071 $ |
@@ -85,7 +89,7 @@ Un backtest doit voir le monde tel qu'il était à l'heure du ticket. Nous n'avo
 
 Chaque itération finit par une capitalisation. Chaque cas perdu donne une leçon générale, rangée une seule fois, à son niveau :
 
-- **Ce qui vaut pour tout conteneur agentique** va dans le hub `the-play-button-agentic-container`, dans son dossier `knowledge/` (41 leçons le 7 décembre 2026). C'est le skill qui dit ce qu'est le conteneur agentique : moteurs, versions, instances, campagnes, skills et guardrails. Il route vers les skills qui créent un moteur, installent une instance ou font tourner son dream.
+- **Ce qui vaut pour tout conteneur agentique** va dans le hub `the-play-button-agentic-container`, dans son dossier `knowledge/` (41 leçons à la fin de la preuve). C'est le skill qui dit ce qu'est le conteneur agentique : moteurs, versions, instances, campagnes, skills et guardrails. Il route vers les skills qui créent un moteur, installent une instance ou font tourner son dream.
 - **La méthode de distillation** va dans le skill `distill-an-agentic-container`.
 - **Ce qui ne vaut que pour le support de PXP** va dans les skills de PXP.
 - **Ce que le modèle de données doit porter** va dans le rapport, puis dans l'ERD.
@@ -96,6 +100,19 @@ On active le hub avant de travailler dans le conteneur ou sur lui, et quand on �
 
 PXP paie 0,90 $ à Gorgias par interaction automatisée. Le même travail nous coûte environ 0,14 $ par ticket en production, soit 84 % de marge. La cible est 85 % (partie 8).
 
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| L'agent final sous Sonnet | L'agent final sous Opus | Sur les 34 cas difficiles, Sonnet fait mieux (19 meilleures contre 6), pour la moitié du coût. Le coût : un skill court et des liens d'intention, sans lesquels Sonnet se perd. |
+| Le verdict se lit d'abord sur les cas fidèles | Le verdict sur tout le corpus | Un cas dont le passé n'est pas reconstruit mesure le banc, pas l'agent. Le coût : moins de cas au premier verdict. |
+| Le contexte du moment se prouve par l'ombre | On construit une sauvegarde datée de chaque système | L'ombre voit le monde tel qu'il est, sans copie à tenir. Le coût : il faut attendre des semaines de vrais messages. |
+| Chaque leçon est rangée une fois, à son niveau | Chaque leçon reste dans le skill de PXP | Le moteur suivant part de ce que la preuve a appris. Le coût : il faut décider du niveau de chaque leçon. |
+
+## Exercice
+
+Un client te montre le tableau des dix itérations et dit : « Vous n'avez pas atteint votre cible, donc ça ne marche pas. » Écris ta réponse en quatre phrases : ce que dit la cible, ce que dit la tendance, ce que le backtest ne sait pas mesurer, et l'étape suivante.
+
 ## À retenir
 
 - Le premier gain vient de la structure (les liens d'intention), pas du modèle.
@@ -104,4 +121,4 @@ PXP paie 0,90 $ à Gorgias par interaction automatisée. Le même travail nous c
 - Un backtest mesure le raisonnement. Le contexte du moment se prouve en ombre.
 - Chaque perte a une classe, corrigée à sa source, et sa leçon va dans le hub du conteneur agentique.
 
-Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; la mémoire du skill de distillation (« pxp-support »), relue le 7 décembre 2026.
+Source : [l'étude « La preuve Gorgias »](https://github.com/the-play-button/tpb-masterclass/blob/main/cours-6/sources/3-preuve-gorgias.md) ; la mémoire du skill de distillation (« pxp-support »), relue à la fin de la preuve.

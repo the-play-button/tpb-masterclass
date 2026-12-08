@@ -1,5 +1,9 @@
 # Le backtest et le shadow
 
+**Ce que tu sauras faire.** Préparer un backtest par sa projection : ce qu'il teste, ce qu'il ne teste pas, le contexte du passé source par source. Dire comment juge le jury. Dire ce que le shadow prouve, et ce qui tient son envoi à zéro.
+
+**Pourquoi chez un client.** Un backtest mal préparé mesure ce qui manque au banc, pas la qualité du conteneur : il fait perdre un client sur de faux chiffres. Le FDE qui écrit la projection avant de rejouer montre au client des chiffres qui tiennent.
+
 Deux outils prouvent un conteneur à grande échelle : le backtest rejoue le passé, le shadow suit le présent.
 
 ## Le backtest : rejouer l'historique
@@ -28,7 +32,24 @@ L'envoi est **prouvé à zéro** : le plafond de phase de l'instance, un guardra
 
 ## L'ordre
 
-Le rejeu de masse et le shadow ne viennent **qu'après** la distillation sur de petits échantillons (leçon 3). Un rejeu de masse lancé trop tôt rejoue des milliers de cas avec les mêmes trous. Matthieu l'a fait arrêter le 6 décembre 2026 : 29 exécutions arrêtées, aucune étape lancée, rien détruit.
+Le rejeu de masse et le shadow ne viennent **qu'après** la distillation sur de petits échantillons (leçon 3). Un rejeu de masse lancé trop tôt rejoue des milliers de cas avec les mêmes trous. Matthieu a fait arrêter un rejeu lancé trop tôt : 29 exécutions arrêtées, aucune étape lancée, rien détruit.
+
+## Exemple : un banc sans les photos
+
+Le banc du support de PXP rejouait les tickets sans les photos que les clients avaient jointes. Sur 89 cas avec photo, 71 étaient touchés : le conteneur répondait « pouvez-vous m'envoyer une photo ? » à un client qui l'avait déjà envoyée. Le jury jugeait ces réponses moins bonnes. Le défaut n'était pas dans le conteneur, mais dans le banc : le rejeu télécharge maintenant les photos avant de rejouer.
+
+## Les choix de la cible, et leurs alternatives
+
+| Choix | Alternative | Pourquoi ce choix, et ce qu'il coûte |
+|---|---|---|
+| Une projection écrite avant le backtest | On rejoue, puis on lit les chiffres | Sans projection, le banc mesure ce qui lui manque au lieu de la qualité. Le coût : un document à écrire, source par source, avant tout rejeu. |
+| Un jury de deux familles de modèles | Un seul modèle juge | Un modèle seul a ses biais, et il préfère souvent son propre style. Le coût : deux appels par cas, et des désaccords à analyser. |
+| Le jury juge et ne répond jamais | Le meilleur modèle juge et écrit la réponse de référence | Un juge qui répond juge sa propre réponse. Le coût : la référence reste celle de l'existant, avec ses défauts. |
+| Le shadow avec un envoi prouvé à zéro | Le shadow tient par le réglage de phase seul | Trois barrières indépendantes : le plafond de phase, un guardrail, un contrôle à chaque montée. Le coût : trois choses à tenir. |
+
+## Exercice
+
+Tu prépares le backtest du conteneur Delivery d'un client, qui répond aux questions sur les livraisons. Écris sa projection : deux choses qu'il teste, deux qu'il ne teste pas, et trois sources du passé, avec pour chacune si tu sais la reconstruire.
 
 ## À retenir
 
