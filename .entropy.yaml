@@ -1,0 +1,4 @@
+# tpb-masterclass is the public folder of the TPB Masterclass exercises (README.md) : frozen copies that a course reads, no app.
+# The layout check asks frontend/, backend/ and db/ of an app ; this repository has none of them and serves nothing.
+tpb_checks:
+  required_tpb_dirs: false
