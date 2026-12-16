@@ -1,0 +1,13 @@
+{
+  "id": "course_dialer_101",
+  "prefixe": "dialer",
+  "numero": 101,
+  "titre": "TPB Dialer — Passer tes premiers appels",
+  "description": "Un cours court, en images : ouvrir ta campagne, appeler, noter le résultat en un clic, reprendre le lendemain.",
+  "programme": "prog_mc_sales_academy",
+  "progression": "free",
+  "sections": {
+    "1": "Tes premiers appels"
+  },
+  "audience": "publique"
+}
