@@ -247,7 +247,7 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 
 - **Ce qu'il porte** : les demandes DSAR, la revue de contrats, la veille réglementaire.
 - **Nos BC et logiciels** : tpb-dsar (le BC des demandes d'accès aux données). Les skills existants :
-  wonder-grip-europe-skills/operations/it-ops/dsar-claim et dsar-laptop-collection (aujourd'hui sous IT ops), les skills de contrat
+  wonder-grip-europe-skills/it-ops/dsar-claim et dsar-laptop-collection (aujourd'hui sous IT ops), les skills de contrat
   des SME (sme-anthropic-skills/knowledge-work-plugins/legal/contracts, sme-alireza-rezvani-skills/risk/regulatory-affairs-head).
 - **Le marché** : Ironclad, Juro, Docusign CLM ; les outils de veille réglementaire.
 - **Aujourd'hui** : aucun conteneur. La mission DSAR de l'atlas est déjà rangée sous Legal.
