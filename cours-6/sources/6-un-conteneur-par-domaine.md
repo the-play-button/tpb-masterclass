@@ -234,8 +234,8 @@ Chaque fiche dit : tes mots, ce que le conteneur porte, nos BC et nos logiciels,
 
 - **Ce qu'il porte** : les échanges avec les administrations (URSSAF, impots.gouv.fr), les certifications, les demandes de CIR, le statut
   JEI.
-- **Nos BC et logiciels** : aucun BC dédié. Les skills existants : matthieu-ml-skills/legal/handle-administrative-correspondence (ses
-  organismes, ses cas) et matthieu-ml-skills/legal/follow-companies-accounting-administration (aujourd'hui rangé sous Accounting dans
+- **Nos BC et logiciels** : aucun BC dédié. Les skills existants : matthieu-ml-skills/accounting/administratif/handle-administrative-correspondence (ses
+  organismes, ses cas) et matthieu-ml-skills/accounting/administratif/follow-companies-accounting-administration (aujourd'hui rangé sous Accounting dans
   la carte).
 - **Le marché** : les portails des administrations ; les cabinets de CIR et de JEI.
 - **Aujourd'hui** : aucun conteneur.
