@@ -1,0 +1,53 @@
+{
+  "step_id": "les_tpbmc_7_6_2",
+  "name": "Quiz — Cours 7 : le conteneur, sa factory miroir et ses humains",
+  "pass_threshold": 80,
+  "questions": [
+    {
+      "question": "Qui prend un cas qu'un conteneur ne sait pas traiter seul ?",
+      "options": [
+        "La factory miroir de son organisation et de son domaine",
+        "Le SUPERVISOR, qui le traite lui-même",
+        "Le rôle superviseur de l'instance"
+      ],
+      "answer": "La factory miroir de son organisation et de son domaine"
+    },
+    {
+      "question": "Quel rôle une instance atteint-elle par une surface ?",
+      "options": [
+        "L'approver",
+        "La factory miroir",
+        "Le grand architecte"
+      ],
+      "answer": "L'approver"
+    },
+    {
+      "question": "Que fait l'architecte d'une entreprise ?",
+      "options": [
+        "Il demande des changements sur son conteneur, sans voir le moteur",
+        "Il publie les versions du moteur",
+        "Il relit chaque brouillon avant qu'il parte"
+      ],
+      "answer": "Il demande des changements sur son conteneur, sans voir le moteur"
+    },
+    {
+      "question": "Quand change un réglage qu'un script du moteur lit par son nom ?",
+      "options": [
+        "À l'adoption de la version neuve, avec les réglages renommés",
+        "Avant la publication du contrat",
+        "Jamais : on garde les deux noms"
+      ],
+      "answer": "À l'adoption de la version neuve, avec les réglages renommés"
+    },
+    {
+      "question": "Que fait le SUPERVISOR d'aujourd'hui d'une trace handover ?",
+      "options": [
+        "Il la route vers la factory miroir du domaine",
+        "Il la traite et écrit l'amélioration",
+        "Il l'envoie au client"
+      ],
+      "answer": "Il la route vers la factory miroir du domaine"
+    }
+  ],
+  "tally_form_id": "4ak90X"
+}
