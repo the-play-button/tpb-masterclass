@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "16bc4c10f6bea621000d24f1a7e28ebb8f0ef36a05c963323d1227b078ac621d",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T13:47Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 36 éléments sur 36, son canevas est rendu (capture revues/le-traitement-monte.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « intention », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_tri (end) : bout de 200 à 335 ; f_intention (start) : bout de 200 à 335 ; f_ne_sait_pas (start) : bout de 240 à 396."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Après le déplacement, « linked » reste lié à f_intention ; « ne sait pas » reste lié à f_ne_sait_pas (containerId)."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}

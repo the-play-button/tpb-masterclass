@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "9e1f20e8982c00698856455112a3636d9c8e1aec6d110a59281638f351e497b3",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T13:49Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 30 éléments sur 30, son canevas est rendu (capture revues/les-mots-d-avant.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « agent », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_agent (start) : bout de 75 à 223."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Après le déplacement, « devient » reste lié à f_agent (containerId)."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "fa5ad0a8c938f90c07053c4ab266f8aa264ddafdc9a344fe9edb9f61cb94d89b",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T15:50Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 38 éléments sur 38, son canevas est rendu (capture revues/un-seul-geste.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « version », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_5 (end) : bout de 480 à 624 ; f_6 (start) : bout de 515 à 643."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Les flèches de cette boîte n'ont pas de libellé ; chaque libellé du schéma est un texte lié à sa flèche (containerId), contrôlé par validate.py du skill."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "741462b5c3045a68c42b2a7f0cf234ebedff3b7e1fc85e419060ff0aa6727650",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T15:47Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 38 éléments sur 38, son canevas est rendu (capture revues/les-humains-de-la-boucle.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « instance », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_instance_approver (start) : bout de 300 à 444 ; f_architecte (end) : bout de 332 à 463 ; f_ouvre (start) : bout de 340 à 469 ; f_suit (start) : bout de 380 à 536 ; f_handover (start) : bout de 380 à 535."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Après le déplacement, « une surface » reste lié à f_instance_approver ; « règle » reste lié à f_architecte ; « voit » reste lié à f_ouvre ; « suit une version » reste lié à f_suit ; « trace handover » reste lié à f_handover (containerId)."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}

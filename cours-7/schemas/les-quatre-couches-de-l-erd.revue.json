@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "2bb8a63bd0ee0e2330b48bf26dd5a960a9fb0597c074c670ccb879c0c4d1fc22",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T13:52Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 46 éléments sur 46, son canevas est rendu (capture revues/les-quatre-couches-de-l-erd.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « store », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_suit_reglages (end) : bout de 470 à 619 ; f_juge (end) : bout de 400 à 544."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Après le déplacement, « suit » reste lié à f_suit_reglages ; « juge » reste lié à f_juge (containerId)."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}

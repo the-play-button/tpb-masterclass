@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "3328305e997b6281a36037cd4a11ba66cc716db9c9ff04198d114b22715c1bed",
+  "reviewer": "Voie ERD (ab1d618a), 2026-12-18T15:51Z, Chrome de la machine assistante Linux (gr-qlscidsd, profil 35d10963), https://excalidraw.com/, par _build/05.1/revue_dans_l_editeur.py",
+  "checks": {
+    "opens_after_reload": {
+      "passed": true,
+      "evidence": "La scène posée dans l'éditeur puis rechargée : l'éditeur relit 28 éléments sur 28, son canevas est rendu (capture revues/la-page-d-un-moteur.png)."
+    },
+    "bindings_survive_move": {
+      "passed": true,
+      "evidence": "La boîte « automatisation », sélectionnée au pointeur sur le canevas puis déplacée dans l'éditeur (30 × Maj + flèche bas), descend de 150 dans la scène que l'éditeur a sauvegardée ; chaque flèche liée garde ses deux liaisons et son bout suit : f_3_4 (end) : bout de 510 à 654."
+    },
+    "labels_attached": {
+      "passed": true,
+      "evidence": "Après le déplacement, « ce qui revient » reste lié à f_3_4 (containerId)."
+    },
+    "semantic_palette": {
+      "passed": true,
+      "evidence": "Une couleur par monde, la même que dans les schémas du cours 6 (couleurs.py) : le conteneur en vert, la factory en violet, l'approver et TPB Approvals en bleu, le moteur en sarcelle, une décision ou une entrée en ambre, l'avant et ce qui ne change pas en gris."
+    }
+  }
+}
