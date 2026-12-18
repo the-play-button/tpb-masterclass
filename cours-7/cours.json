@@ -3,16 +3,20 @@
   "prefixe": "tpbmc",
   "numero": 7,
   "titre": "Cours 7 — Le conteneur, sa factory miroir et ses humains : l'ERD sans les mots d'avant",
-  "description": "Le cours magistral de l'ERD du conteneur agentique, après le retrait des mots d'avant (Supervisor, Reviewer, Architect) : le traitement qui monte du conteneur à la factory miroir puis à l'approver, l'automatisation qui descend, chaque racine de l'ERD et ses rôles, la page d'un moteur, la méthode qui change un mot dans tout le système en un seul geste, et les mises à jour que le cours 6 doit recevoir.",
+  "description": "Le cours magistral de l'écosystème conteneur ↔ factory et de l'ERD du conteneur, après le retrait des mots d'avant (Supervisor, Reviewer, Architect) : d'où viennent ces mots, le traitement qui monte du conteneur à la factory miroir puis à l'approver, l'automatisation qui descend par la répétition, chaque couche de l'ERD (le moteur, le catalogue, la configuration, l'instance et ses cas), les humains de la boucle, la page d'un moteur, la méthode qui change un mot dans tout le système en un seul geste, et les mises à jour du cours 6.",
   "programme": "prog_tpbmc",
   "progression": "free",
   "sections": {
-    "1": "Les mots d'avant",
-    "2": "L'écosystème : ce qui monte, ce qui descend",
-    "3": "L'ERD sans les mots d'avant",
-    "4": "La page d'un moteur",
-    "5": "Changer un mot dans tout le système",
-    "6": "Les mises à jour du cours 6, et le quiz"
+    "1": "Les mots d'avant, et ce qu'ils coûtaient",
+    "2": "Le traitement monte : du conteneur à l'approver",
+    "3": "L'automatisation descend : de la factory au conteneur",
+    "4": "L'ERD : le moteur, le catalogue, la configuration",
+    "5": "L'ERD : l'instance et ses cas",
+    "6": "Les humains dans l'ERD",
+    "7": "La page d'un moteur",
+    "8": "Changer un mot dans tout le système",
+    "9": "Les mises à jour du cours 6, et le quiz"
   },
-  "audience": "organisation"
+  "audience": "organisation",
+  "format": "magistral"
 }

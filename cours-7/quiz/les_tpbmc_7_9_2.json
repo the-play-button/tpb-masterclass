@@ -1,0 +1,143 @@
+{
+  "step_id": "les_tpbmc_7_9_2",
+  "name": "Quiz — Cours 7 : le conteneur, sa factory miroir et ses humains",
+  "pass_threshold": 80,
+  "questions": [
+    {
+      "question": "Qui prend un cas qu'un conteneur ne sait pas traiter seul ?",
+      "options": [
+        "La factory miroir de son organisation et de son domaine",
+        "Le SUPERVISOR, qui le traite lui-même",
+        "Le rôle superviseur de l'instance"
+      ],
+      "answer": "La factory miroir de son organisation et de son domaine"
+    },
+    {
+      "question": "Pourquoi le rôle supervisor a-t-il quitté les surfaces de rôle ?",
+      "options": [
+        "Personne ne le tenait chez le client : chaque handover allait déjà à la factory",
+        "Il coûtait trop cher en tokens",
+        "Le client a demandé de le renommer"
+      ],
+      "answer": "Personne ne le tenait chez le client : chaque handover allait déjà à la factory"
+    },
+    {
+      "question": "Quel mot remplace « reviewer » dans le contrat des rôles de la boucle ?",
+      "options": [
+        "approver",
+        "architect",
+        "recipient"
+      ],
+      "answer": "approver"
+    },
+    {
+      "question": "Que porte une trace handover, en plus de ce que le conteneur a lu ?",
+      "options": [
+        "Une phrase qui dit pourquoi il passe la main, et une classe parmi six",
+        "Un message envoyé à une personne du client",
+        "La réponse que la factory miroir enverra"
+      ],
+      "answer": "Une phrase qui dit pourquoi il passe la main, et une classe parmi six"
+    },
+    {
+      "question": "Une facture d'un nouveau fournisseur arrive, et la règle de l'organisation interdit d'en créer un sans validation. Quelle est la classe du handover ?",
+      "options": [
+        "out_of_policy",
+        "missing_capability",
+        "human_only"
+      ],
+      "answer": "out_of_policy"
+    },
+    {
+      "question": "Que veut dire l'issue done_alone d'un traitement ?",
+      "options": [
+        "La factory miroir a fait le geste seule : ce cas pourrait descendre dans le conteneur",
+        "Le conteneur a traité le cas sans la factory",
+        "Le cas est fermé sans suite"
+      ],
+      "answer": "La factory miroir a fait le geste seule : ce cas pourrait descendre dans le conteneur"
+    },
+    {
+      "question": "Un message que la factory veut envoyer à l'extérieur…",
+      "options": [
+        "passe toujours par une carte de l'approver",
+        "part seul si la factory est sûre",
+        "part seul si le délai de réponse est court"
+      ],
+      "answer": "passe toujours par une carte de l'approver"
+    },
+    {
+      "question": "Quand un cas répété descend-il dans le conteneur ?",
+      "options": [
+        "Quand sa répétition est comptée dans les traces et qu'une amélioration est décidée",
+        "Dès le premier cas, pour gagner du temps",
+        "Quand le client le demande, quel que soit le volume"
+      ],
+      "answer": "Quand sa répétition est comptée dans les traces et qu'une amélioration est décidée"
+    },
+    {
+      "question": "Une amélioration de niveau engine se décide par…",
+      "options": [
+        "les opérateurs du moteur, puis elle part dans une version neuve adoptée par les instances",
+        "la factory miroir, qui l'écrit sur l'instance",
+        "l'approver de chaque instance"
+      ],
+      "answer": "les opérateurs du moteur, puis elle part dans une version neuve adoptée par les instances"
+    },
+    {
+      "question": "Quel mot désigne, dans un conteneur, un process déjà automatisé sous un modèle non frontière ?",
+      "options": [
+        "Un workflow",
+        "Une playlist",
+        "Un handoff"
+      ],
+      "answer": "Un workflow"
+    },
+    {
+      "question": "Quel est le seul rôle qu'une instance atteint par une surface de rôle ?",
+      "options": [
+        "L'approver",
+        "La factory miroir",
+        "Le grand architecte"
+      ],
+      "answer": "L'approver"
+    },
+    {
+      "question": "Que fait l'architecte d'une entreprise ?",
+      "options": [
+        "Il demande des changements sur son conteneur, sans voir le moteur",
+        "Il publie les versions du moteur",
+        "Il relit chaque brouillon avant qu'il parte"
+      ],
+      "answer": "Il demande des changements sur son conteneur, sans voir le moteur"
+    },
+    {
+      "question": "Qui règle l'accès de l'auteur du moteur (none, read, operate) à une instance ?",
+      "options": [
+        "Le propriétaire de l'instance, seul",
+        "Le grand architecte",
+        "La factory miroir"
+      ],
+      "answer": "Le propriétaire de l'instance, seul"
+    },
+    {
+      "question": "Pourquoi une adoption est-elle refusée sur une instance live quand la version neuve est plafonnée en draft ?",
+      "options": [
+        "Une adoption ne fait jamais baisser le plafond d'une instance",
+        "Une instance live ne peut plus adopter",
+        "La version neuve n'est pas encore publiée"
+      ],
+      "answer": "Une adoption ne fait jamais baisser le plafond d'une instance"
+    },
+    {
+      "question": "Un réglage qu'un script du moteur lit par son nom est renommé. Quand change-t-il ?",
+      "options": [
+        "À l'adoption de la version neuve, qui porte le réglage renommé",
+        "Par une migration de la base, avant la version neuve",
+        "Il ne change jamais"
+      ],
+      "answer": "À l'adoption de la version neuve, qui porte le réglage renommé"
+    }
+  ],
+  "tally_form_id": "4ak90X"
+}
