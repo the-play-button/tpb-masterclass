@@ -1,0 +1,20 @@
+{
+  "id": "course_mc_8",
+  "prefixe": "mc",
+  "numero": 8,
+  "titre": "8 — Cold Calling: from the first ring to the booked meeting, then the close",
+  "description": "For a TPB salesperson: who we call (textile manufacturers of at least 20 M€), the two calls and their two scripts (the SDR call that ends at the booked meeting, the account executive's call that closes), every objection answered by a question, the no-show, and the script tree in the dialer with what it misses going back to the factory.",
+  "programme": "prog_mc_sales_academy",
+  "progression": "free",
+  "sections": {
+    "1": "Who we call, and who we don't",
+    "2": "Two calls, two scripts",
+    "3": "The SDR call, node by node",
+    "4": "Objections: answer with a question",
+    "5": "The account executive's call",
+    "6": "The no-show and the follow-up",
+    "7": "Your script in the dialer",
+    "8": "Practice, and the quiz"
+  },
+  "audience": "organisation"
+}
