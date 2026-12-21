@@ -1,0 +1,17 @@
+# Cours 8 : le texte des étapes
+
+Ce dossier est la source du texte des étapes du cours 8, « Le cold call : du premier appel au rendez-vous, puis au closing ».
+Le cours en ligne (`course_mc_8`) s'écrit depuis ces fichiers.
+
+Chaque fichier est une étape : `etape-NN-<identifiant de l'étape>.md`. La première ligne est le titre de l'étape, après `# `. Le reste est
+le texte que l'apprenant lit. Un schéma s'écrit en Excalidraw dans `../schemas/`, et son image SVG suit la ligne `<!-- schéma : … -->`.
+
+Pour corriger une étape, on corrige son fichier ici, puis on publie. Avant d'écrire, la publication relit l'étape en ligne. Si quelqu'un
+l'a changée ailleurs, elle s'arrête sans rien écrire.
+
+| Partie | Étape | Titre |
+|---|---|---|
+| 1 | [1](etape-01-les_mc_8_1_1.md) | Ce que TPB vend, et à qui |
+| 1 | [2](etape-02-les_mc_8_1_2.md) | Qualifier avant de proposer le rendez-vous |
+| 1 | [3](etape-03-les_mc_8_1_3.md) | « On est trop petits » : un non poli, pas une objection |
+| 1 | [4](etape-04-les_mc_8_1_4.md) | La liste se lit contre la cible avant tout achat |
