@@ -2,19 +2,19 @@
   "id": "course_mc_8",
   "prefixe": "mc",
   "numero": 8,
-  "titre": "8 — Cold Calling: from the first ring to the booked meeting, then the close",
-  "description": "For a TPB salesperson: who we call (textile manufacturers of at least 20 M€), the two calls and their two scripts (the SDR call that ends at the booked meeting, the account executive's call that closes), every objection answered by a question, the no-show, and the script tree in the dialer with what it misses going back to the factory.",
+  "titre": "8 — Le cold call : du premier appel au rendez-vous, puis au closing",
+  "description": "Pour un commercial de TPB : qui on appelle (les fabricants de textile d'au moins 20 M€), les deux appels et leurs deux scripts (l'appel SDR qui s'arrête au rendez-vous réservé, l'appel de l'account executive qui conclut), chaque objection retournée par une question, le rendez-vous manqué, et l'arbre du script dans le dialer, dont les manques remontent à la factory.",
   "programme": "prog_mc_sales_academy",
   "progression": "free",
   "sections": {
-    "1": "Who we call, and who we don't",
-    "2": "Two calls, two scripts",
-    "3": "The SDR call, node by node",
-    "4": "Objections: answer with a question",
-    "5": "The account executive's call",
-    "6": "The no-show and the follow-up",
-    "7": "Your script in the dialer",
-    "8": "Practice, and the quiz"
+    "1": "Qui on appelle, et qui on n'appelle pas",
+    "2": "Deux appels, deux scripts",
+    "3": "L'appel SDR, nœud par nœud",
+    "4": "Les objections : répondre par une question",
+    "5": "L'appel de l'account executive",
+    "6": "Le rendez-vous manqué et la relance",
+    "7": "Ton script dans le dialer",
+    "8": "La pratique, et le quiz"
   },
   "audience": "organisation"
 }
