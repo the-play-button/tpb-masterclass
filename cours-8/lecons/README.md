@@ -15,3 +15,6 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 1 | [2](etape-02-les_mc_8_1_2.md) | Qualifier avant de proposer le rendez-vous |
 | 1 | [3](etape-03-les_mc_8_1_3.md) | « On est trop petits » : un non poli, pas une objection |
 | 1 | [4](etape-04-les_mc_8_1_4.md) | La liste se lit contre la cible avant tout achat |
+| 2 | [5](etape-05-les_mc_8_2_1.md) | Le setter et le closer : deux métiers, deux appels |
+| 2 | [6](etape-06-les_mc_8_2_2.md) | L'appel SDR s'arrête au rendez-vous réservé |
+| 2 | [7](etape-07-les_mc_8_2_3.md) | Aujourd'hui ou demain, jamais « la semaine prochaine » |
