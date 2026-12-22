@@ -26,3 +26,8 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 4 | [13](etape-13-les_mc_8_4_2.md) | « Je suis occupé » et « Envoyez-moi un e-mail » |
 | 4 | [14](etape-14-les_mc_8_4_3.md) | « Ça ne m'intéresse pas », « On a déjà un logiciel », « On a déjà un partenaire » |
 | 4 | [15](etape-15-les_mc_8_4_4.md) | « Ça coûte combien ? » : la question sans bonne réponse |
+| 5 | [16](etape-16-les_mc_8_5_1.md) | Le cadre : vingt minutes, et pourquoi il a réservé |
+| 5 | [17](etape-17-les_mc_8_5_2.md) | L'entreprise et sa contrainte : trouver la seule chose qui bloque |
+| 5 | [18](etape-18-les_mc_8_5_3.md) | L'offre en trois phrases, puis la question de la décision |
+| 5 | [19](etape-19-les_mc_8_5_4.md) | Isoler, puis l'argent, l'associé et « je dois réfléchir » |
+| 5 | [20](etape-20-les_mc_8_5_5.md) | Gagné, la recommandation ; sinon, le rendez-vous suivant avant de partir |
