@@ -31,3 +31,5 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 5 | [18](etape-18-les_mc_8_5_3.md) | L'offre en trois phrases, puis la question de la décision |
 | 5 | [19](etape-19-les_mc_8_5_4.md) | Isoler, puis l'argent, l'associé et « je dois réfléchir » |
 | 5 | [20](etape-20-les_mc_8_5_5.md) | Gagné, la recommandation ; sinon, le rendez-vous suivant avant de partir |
+| 6 | [21](etape-21-les_mc_8_6_1.md) | Le rendez-vous manqué se reprend le jour même |
+| 6 | [22](etape-22-les_mc_8_6_2.md) | Le rythme des relances : assez souvent, jamais sans fin |
