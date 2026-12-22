@@ -49,7 +49,7 @@ L'account executive commence son appel avec ce que tu as noté. Il redit au pros
 4. **sa taille**, au-dessus ou en dessous du seuil, et son effectif ;
 5. **qui vient** au rendez-vous.
 
-Puis tu cliques le résultat de l'appel dans le dialer : « Décroché », avec la note « Rendez-vous pris » et sa date. Le dialer n'a pas de résultat « rendez-vous » : c'est la note qui le dit. La note et le résultat font la passation. L'account executive ne doit jamais avoir à te demander ce qui s'est dit.
+Puis tu cliques le résultat de l'appel dans le dialer : « Rendez-vous pris », avec sa date dans la note. Le tableau de bord le compte comme un rendez-vous. La note et le résultat font la passation. L'account executive ne doit jamais avoir à te demander ce qui s'est dit.
 
 ## Après « réservé », tu t'arrêtes
 
@@ -79,7 +79,7 @@ Puis tu raccroches.
 
 ## Exercice
 
-Prends tes dix derniers appels dont la note dit « Rendez-vous pris ». Pour chacun, vérifie les quatre conditions de « réservé » :
+Prends tes dix derniers appels au résultat « Rendez-vous pris ». Pour chacun, vérifie les quatre conditions de « réservé » :
 1. la date et l'heure ;
 2. l'adresse e-mail ;
 3. l'invitation acceptée pendant l'appel ;

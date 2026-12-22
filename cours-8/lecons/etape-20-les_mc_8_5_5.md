@@ -38,7 +38,7 @@ Toutes les branches sans décision mènent au nœud BAMFAM (« book a meeting fr
 > No problem. Let's put the next call in now, so it doesn't slip: today at [time], or tomorrow at [time]?
 > Who should join it, so you can decide together?
 
-*Book it while you're still on the line.* Puis : *Click the outcome « Answered », with the note « Next meeting booked » and its date.*
+*Book it while you're still on the line.* Puis : *Click the outcome « Meeting booked », with the note « Next meeting » and its date.*
 
 **« So it doesn't slip »** dit la raison, simplement. Tout le monde sait qu'un « on se rappelle » sans date glisse.
 
@@ -56,12 +56,12 @@ Chez TPB, ces messages partent de ta boîte, à ton nom, et chacun garde un obje
 
 ## Le résultat et la note
 
-Les trois fins de l'appel AE ont le même résultat dans le dialer, « Answered » (« Décroché » en français), puisque tu as parlé au prospect. La note dit laquelle :
+Les fins de l'appel AE ont deux résultats dans le dialer. Le rendez-vous suivant est un rendez-vous réservé : « Meeting booked » (« Rendez-vous pris » en français). Les deux autres fins sont « Answered » (« Décroché »), et la note dit laquelle :
 
 | La fin | La note commence par |
 |---|---|
 | Won | « Won », puis les personnes du kick-off et la recommandation, s'il y en a une |
-| Book the next meeting | « Next meeting booked », puis sa date, les personnes qui viennent et l'objectif |
+| Book the next meeting (résultat « Meeting booked ») | « Next meeting », puis sa date, les personnes qui viennent et l'objectif |
 | Not a fit | « Not qualified », puis le chiffre d'affaires ou l'effectif donné |
 
 Les mots du début de la note sont toujours les mêmes. C'est par eux que l'équipe compte ses rendez-vous et ses ventes (partie 3).

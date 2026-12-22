@@ -19,11 +19,12 @@ Les phrases de fin sont courtes. L'appel a obtenu ce qu'il pouvait obtenir ; une
 
 ## Les résultats du dialer
 
-Après chaque appel, l'écran de session du dialer affiche une rangée de boutons : les résultats. Il y en a sept, et la liste est la même pour toutes les campagnes.
+Après chaque appel, l'écran de session du dialer affiche une rangée de boutons : les résultats. Il y en a huit, et la liste est la même pour toutes les campagnes.
 
 | Résultat | Quand le cliquer |
 |---|---|
-| Décroché | tu as parlé au prospect, quelle que soit la suite |
+| Décroché | tu as parlé au prospect, sans rendez-vous à la fin |
+| Rendez-vous pris | tu as parlé au prospect, et le rendez-vous est réservé (partie 2) |
 | Messagerie vocale | tu es tombé sur sa messagerie |
 | Occupé | la ligne était occupée |
 | Pas de réponse | personne n'a décroché |
@@ -31,13 +32,13 @@ Après chaque appel, l'écran de session du dialer affiche une rangée de bouton
 | Rappel demandé | le prospect a donné un autre moment |
 | Pas intéressé (DNC) | le prospect demande à ne plus être appelé |
 
-Le dialer n'a pas de résultat « rendez-vous » ni « hors cible ». Ces deux fins sont des appels où tu as parlé au prospect : leur résultat est « Décroché ». Ce qui les distingue va dans la note.
+« Rendez-vous pris » compte deux fois dans les statistiques : comme une personne jointe, et comme un rendez-vous. C'est le chiffre que l'équipe suit d'abord. Le dialer n'a pas de résultat « hors cible » : un prospect hors cible est un appel où tu as parlé au prospect, son résultat est « Décroché », et la note dit le reste.
 
 Chaque nœud de fin du script le dit en italique, sous la phrase de fin :
 
 | Le nœud de fin | Le résultat à cliquer | La note |
 |---|---|---|
-| Réservé | Décroché | « Rendez-vous pris », sa date, et les mots du prospect (partie 2) |
+| Réservé | Rendez-vous pris | sa date, et les mots du prospect (partie 2) |
 | Hors cible | Décroché | « Hors cible », avec le chiffre d'affaires ou l'effectif qu'il a donné |
 | Rappeler plus tard | Rappel demandé | ce qu'il a dit, et pourquoi pas maintenant |
 | Retirez-moi de votre liste | Pas intéressé (DNC) | rien d'obligatoire |
@@ -68,16 +69,16 @@ La note dit le nœud où l'appel s'est arrêté. Sur vingt appels, ces notes mon
 
 ## Le choix, son alternative et son coût
 
-**Le choix de TPB : sept résultats courts, communs à toutes les campagnes, et une note libre.**
+**Le choix de TPB : huit résultats courts, communs à toutes les campagnes, dont « Rendez-vous pris », et une note libre.**
 
-**L'alternative : un résultat pour chaque fin de chaque script.** « Rendez-vous pris », « Hors cible », « Gagné », « Prochain rendez-vous fixé »… Chaque script aurait ses boutons, et les chiffres se liraient directement.
+**L'alternative : un résultat pour chaque fin de chaque script.** « Hors cible », « Gagné », « Démo réservée », « Prochain rendez-vous fixé »… Chaque script aurait ses boutons, et les chiffres se liraient directement.
 
 **Ce que coûte l'alternative.**
 - **Les campagnes ne se comparent plus.** Une campagne qui compte « Rendez-vous pris » et une autre qui compte « Démo réservée » ne s'additionnent pas.
 - **Les commerciaux cherchent le bouton.** Une rangée de douze boutons qui change d'une campagne à l'autre fait cliquer le mauvais.
 - **Un script ne peut plus changer seul.** Ajouter une fin demanderait de changer le dialer.
 
-**Ce que coûte notre choix.** Compter les rendez-vous demande de lire les notes, pas seulement les résultats. C'est pourquoi la note commence toujours par les mêmes mots (« Rendez-vous pris », « Hors cible ») : ils se cherchent et se comptent.
+**Ce que coûte notre choix.** Seul le rendez-vous, le chiffre qui compte le plus, a son propre bouton. Les autres fins (hors cible, gagné) se lisent dans les notes. C'est pourquoi la note commence toujours par les mêmes mots (« Hors cible », « Won ») : ils se cherchent et se comptent.
 
 ## Exercice
 

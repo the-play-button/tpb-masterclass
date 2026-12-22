@@ -12,7 +12,7 @@ Dans l'écran de détail d'une campagne, l'onglet des réglages montre deux cham
 
 Ensemble, ils font le rythme. Un contact dont le résultat est « Pas de réponse », « Occupé » ou « Messagerie vocale » retourne dans la file, et le dialer le recompose après le délai, jusqu'au nombre maximal. Pendant une session, l'écran le montre : « 3 contacts en attente de relance », avec un compte à rebours.
 
-Les autres résultats sortent le contact de la file : « Décroché », « Mauvais numéro », « Pas intéressé (DNC) ». « Rappel demandé » le remet en file à l'heure que tu as choisie, au lieu du délai (partie 3).
+Les autres résultats sortent le contact de la file : « Décroché », « Rendez-vous pris », « Mauvais numéro », « Pas intéressé (DNC) ». « Rappel demandé » le remet en file à l'heure que tu as choisie, au lieu du délai (partie 3).
 
 ## Choisir le rythme
 
