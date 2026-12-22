@@ -22,3 +22,7 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 3 | [9](etape-09-les_mc_8_3_2.md) | La scène et la question : faire reconnaître un problème |
 | 3 | [10](etape-10-les_mc_8_3_3.md) | Creuser : trois questions, une à la fois |
 | 3 | [11](etape-11-les_mc_8_3_4.md) | Les fins de l'arbre : chaque appel finit sur un résultat |
+| 4 | [12](etape-12-les_mc_8_4_1.md) | La boucle : reconnaître, demander, avancer |
+| 4 | [13](etape-13-les_mc_8_4_2.md) | « Je suis occupé » et « Envoyez-moi un e-mail » |
+| 4 | [14](etape-14-les_mc_8_4_3.md) | « Ça ne m'intéresse pas », « On a déjà un logiciel », « On a déjà un partenaire » |
+| 4 | [15](etape-15-les_mc_8_4_4.md) | « Ça coûte combien ? » : la question sans bonne réponse |

@@ -1,0 +1,23 @@
+{
+ "artifact_sha256": "eccfddd34f1641f1f06415c5fafb4621699c7c1e7857180b11e9911aabb2a18d",
+ "reviewer": "📞 tpb-dialer · agent permanent (1816ddb4)",
+ "reviewed_at": "2026-12-22T07:33:56+00:00",
+ "checks": {
+  "opens_after_reload": {
+   "passed": true,
+   "evidence": "excalidraw.com, dev test Chrome of tpb-dev-node-1 : the editor reloaded and saved 34 of 34 elements"
+  },
+  "bindings_survive_move": {
+   "passed": true,
+   "evidence": "box YET4DQfkiw selected with the pointer then moved 30 times with Shift+ArrowDown : y +150 px in the saved scene ; its 2 arrows ['3LIAs-KBcC', 'TOiPU0k0rr'] keep both bindings"
+  },
+  "labels_attached": {
+   "passed": true,
+   "evidence": "each of the 15 texts of the saved scene has its containerId (a box or an arrow)"
+  },
+  "semantic_palette": {
+   "passed": true,
+   "evidence": "shapes filled with ['transparent'] : one fill for the steps, the decision drawn as a diamond"
+  }
+ }
+}
