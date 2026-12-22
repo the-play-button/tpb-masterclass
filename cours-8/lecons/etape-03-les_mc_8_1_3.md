@@ -41,7 +41,7 @@ Deux cas se présentent.
 > Alors honnêtement, on n'est pas le bon partenaire aujourd'hui : on travaille avec des fabricants au-dessus de vingt millions.
 > Merci pour votre temps, [First name].
 
-Puis tu notes l'issue « Hors cible » dans le dialer. Tu ne proposes pas de rappeler dans six mois : ce serait une promesse vide.
+Puis tu cliques le résultat « Décroché » dans le dialer, avec la note « Hors cible ». Tu ne proposes pas de rappeler dans six mois : ce serait une promesse vide.
 
 **Il est au-dessus de vingt millions.** Alors « on est trop petits » était une impression, pas un fait. Le dirigeant d'une entreprise de
 30 millions peut se sentir petit face à un grand groupe. Tu le rassures en une phrase, sans argumenter, et tu poursuis :

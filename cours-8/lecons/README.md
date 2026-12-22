@@ -18,3 +18,7 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 2 | [5](etape-05-les_mc_8_2_1.md) | Le setter et le closer : deux métiers, deux appels |
 | 2 | [6](etape-06-les_mc_8_2_2.md) | L'appel SDR s'arrête au rendez-vous réservé |
 | 2 | [7](etape-07-les_mc_8_2_3.md) | Aujourd'hui ou demain, jamais « la semaine prochaine » |
+| 3 | [8](etape-08-les_mc_8_3_1.md) | L'ouverture : avouer l'appel, demander trente secondes |
+| 3 | [9](etape-09-les_mc_8_3_2.md) | La scène et la question : faire reconnaître un problème |
+| 3 | [10](etape-10-les_mc_8_3_3.md) | Creuser : trois questions, une à la fois |
+| 3 | [11](etape-11-les_mc_8_3_4.md) | Les fins de l'arbre : chaque appel finit sur un résultat |
