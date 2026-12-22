@@ -36,3 +36,5 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 7 | [23](etape-23-les_mc_8_7_1.md) | Le script à côté de la fiche |
 | 7 | [24](etape-24-les_mc_8_7_2.md) | « Something's missing » : signaler ce qui manque au script |
 | 7 | [25](etape-25-les_mc_8_7_3.md) | Ce que la factory fait de tes signalements, chaque soir |
+| 8 | [26](etape-26-les_mc_8_8_1.md) | La pratique : des jeux de rôle tirés des vrais appels |
+| 8 | [27](etape-27-les_mc_8_8_2.md) | Quiz — Cours 8 : le cold call |

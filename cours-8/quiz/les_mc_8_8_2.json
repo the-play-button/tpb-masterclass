@@ -1,0 +1,143 @@
+{
+  "step_id": "les_mc_8_8_2",
+  "name": "Quiz — Cours 8 : le cold call",
+  "pass_threshold": 80,
+  "questions": [
+    {
+      "question": "Quelle entreprise TPB appelle-t-elle en priorité ?",
+      "options": [
+        "Tout fabricant de textile, quelle que soit sa taille",
+        "Un fabricant de textile d'au moins 20 millions de chiffre d'affaires",
+        "Une marque de mode sans usine"
+      ],
+      "answer": "Un fabricant de textile d'au moins 20 millions de chiffre d'affaires"
+    },
+    {
+      "question": "Quand pose-t-on les questions de qualification dans l'appel SDR ?",
+      "options": [
+        "Dès l'ouverture, avant la scène",
+        "Après que le prospect a reconnu le problème, avant toute proposition",
+        "Après que le rendez-vous est accepté"
+      ],
+      "answer": "Après que le prospect a reconnu le problème, avant toute proposition"
+    },
+    {
+      "question": "Un prospect répond « on est trop petits ». Qu'est-ce que c'est le plus souvent ?",
+      "options": [
+        "Une objection à retourner par une question",
+        "Un non poli : s'il est sous le seuil, on termine poliment",
+        "Une demande de remise"
+      ],
+      "answer": "Un non poli : s'il est sous le seuil, on termine poliment"
+    },
+    {
+      "question": "Quel est le seul but de l'appel SDR ?",
+      "options": [
+        "Vendre la mission",
+        "Un rendez-vous réservé, invitation acceptée en ligne",
+        "Envoyer une présentation de TPB"
+      ],
+      "answer": "Un rendez-vous réservé, invitation acceptée en ligne"
+    },
+    {
+      "question": "Quand proposer le rendez-vous ?",
+      "options": [
+        "Aujourd'hui ou demain, avec deux créneaux précis",
+        "La semaine prochaine, quand le prospect est libre",
+        "Quand le prospect rappellera"
+      ],
+      "answer": "Aujourd'hui ou demain, avec deux créneaux précis"
+    },
+    {
+      "question": "Que fait l'ouverture de l'appel SDR ?",
+      "options": [
+        "Elle fait comme si le prospect attendait l'appel",
+        "Elle avoue que l'appel est imprévu, puis demande trente secondes",
+        "Elle présente l'histoire de TPB"
+      ],
+      "answer": "Elle avoue que l'appel est imprévu, puis demande trente secondes"
+    },
+    {
+      "question": "Que fait-on juste après la question « C'est votre cas, ou c'est réglé ? » ?",
+      "options": [
+        "On donne un exemple de client",
+        "On se tait cinq secondes",
+        "On répète la question"
+      ],
+      "answer": "On se tait cinq secondes"
+    },
+    {
+      "question": "Comment répond-on à une objection ?",
+      "options": [
+        "Par un argument fort",
+        "Par une reconnaissance sans « mais », puis une question, puis on avance",
+        "Par une remise"
+      ],
+      "answer": "Par une reconnaissance sans « mais », puis une question, puis on avance"
+    },
+    {
+      "question": "Le prospect dit « Envoyez-moi un e-mail ». Que fait le script ?",
+      "options": [
+        "Il envoie la plaquette tout de suite",
+        "Il demande à quoi l'e-mail doit répondre",
+        "Il raccroche"
+      ],
+      "answer": "Il demande à quoi l'e-mail doit répondre"
+    },
+    {
+      "question": "Le prospect demande « Ça coûte combien ? » pendant l'appel SDR. Que répond-on ?",
+      "options": [
+        "Une fourchette de prix",
+        "On demande pourquoi il pose la question, on dit les 25 % sur ce qu'on rapporte, puis on revient au rendez-vous",
+        "On refuse de répondre"
+      ],
+      "answer": "On demande pourquoi il pose la question, on dit les 25 % sur ce qu'on rapporte, puis on revient au rendez-vous"
+    },
+    {
+      "question": "Que fait l'account executive avant de présenter l'offre ?",
+      "options": [
+        "Il présente TPB pendant cinq minutes",
+        "Il fait choisir au prospect la seule contrainte qui bloque sa croissance",
+        "Il envoie un devis"
+      ],
+      "answer": "Il fait choisir au prospect la seule contrainte qui bloque sa croissance"
+    },
+    {
+      "question": "Pourquoi isole-t-on une objection au closing ?",
+      "options": [
+        "Pour savoir si c'est la seule, avant d'y répondre",
+        "Pour gagner du temps",
+        "Pour faire baisser le prix"
+      ],
+      "answer": "Pour savoir si c'est la seule, avant d'y répondre"
+    },
+    {
+      "question": "La décision ne se prend pas aujourd'hui. Comment finit l'appel ?",
+      "options": [
+        "Par « je vous laisse réfléchir »",
+        "Par le rendez-vous suivant, fixé avant de raccrocher",
+        "Par l'envoi d'un contrat"
+      ],
+      "answer": "Par le rendez-vous suivant, fixé avant de raccrocher"
+    },
+    {
+      "question": "Un prospect ne vient pas au rendez-vous. Que fait-on ?",
+      "options": [
+        "Rien : s'il était intéressé, il serait venu",
+        "Un message tout de suite, puis deux créneaux pour le lendemain cinq minutes après",
+        "Un reproche poli le lendemain"
+      ],
+      "answer": "Un message tout de suite, puis deux créneaux pour le lendemain cinq minutes après"
+    },
+    {
+      "question": "Que devient un « Something's missing » ?",
+      "options": [
+        "Il est lu le soir par un workflow, passé au miroir lead-sales, qui réécrit le script et publie une nouvelle version",
+        "Le commercial modifie le script lui-même",
+        "Rien, c'est une note pour soi"
+      ],
+      "answer": "Il est lu le soir par un workflow, passé au miroir lead-sales, qui réécrit le script et publie une nouvelle version"
+    }
+  ],
+  "tally_form_id": "5X2ZgQ"
+}
