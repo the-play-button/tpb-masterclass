@@ -30,19 +30,20 @@ l'a changée ailleurs, elle s'arrête sans rien écrire.
 | 5 | [17](etape-17-les_tpbmc_7_5_1.md) | L'instance : son propriétaire, sa version, ses consentements, son identité |
 | 5 | [18](etape-18-les_tpbmc_7_5_2.md) | La trace d'un cas, de bout en bout |
 | 5 | [19](etape-19-les_tpbmc_7_5_3.md) | Le retour et l'amélioration : comment un cas apprend au conteneur |
-| 5 | [20](etape-20-les_tpbmc_7_5_4.md) | Exercice : lire une trace handover et son traitement |
-| 6 | [21](etape-21-les_tpbmc_7_6_1.md) | Les rôles de la boucle et leurs valeurs fermées |
-| 6 | [22](etape-22-les_tpbmc_7_6_2.md) | L'approver dans l'ERD : sa surface, son délai, ses confirmations |
-| 6 | [23](etape-23-les_tpbmc_7_6_3.md) | L'architecte d'une entreprise : ce qu'il change, ce qu'il ne voit pas |
-| 6 | [24](etape-24-les_tpbmc_7_6_4.md) | Le grand architecte et les opérateurs d'un moteur |
-| 6 | [25](etape-25-les_tpbmc_7_6_5.md) | Exercice : installer les humains d'une instance |
-| 7 | [26](etape-26-les_tpbmc_7_7_1.md) | Ce que Gorgias montre, et ce que la page d'un moteur doit montrer |
-| 7 | [27](etape-27-les_tpbmc_7_7_2.md) | Les quatre cartes de la vue d'ensemble, et les onglets du moteur |
-| 7 | [28](etape-28-les_tpbmc_7_7_3.md) | Exercice : lire la page d'un moteur et en tirer le travail de la semaine |
-| 8 | [29](etape-29-les_tpbmc_7_8_1.md) | L'inventaire par un script : classer chaque occurrence avant de changer |
-| 8 | [30](etape-30-les_tpbmc_7_8_2.md) | Le contrat d'abord : fermer une valeur, et tout ce qui monte avec lui |
-| 8 | [31](etape-31-les_tpbmc_7_8_3.md) | La donnée part avec son code : la migration, et les réglages à l'adoption |
-| 8 | [32](etape-32-les_tpbmc_7_8_4.md) | Les sources des moteurs, ce qui ne change pas, et la preuve que rien ne reste |
-| 8 | [33](etape-33-les_tpbmc_7_8_5.md) | Exercice : planifier le retrait d'un mot de bout en bout |
-| 9 | [34](etape-34-les_tpbmc_7_9_1.md) | Ce que le cours 6 doit changer, leçon par leçon |
-| 9 | [35](etape-35-les_tpbmc_7_9_2.md) | Quiz du cours 7 |
+| 5 | [20](etape-20-les_tpbmc_7_5_5.md) | Le Knowledge d'une instance : ses sources, leur ingestion, et ce que l'agent en lit |
+| 5 | [21](etape-21-les_tpbmc_7_5_4.md) | Exercice : lire une trace handover et son traitement |
+| 6 | [22](etape-22-les_tpbmc_7_6_1.md) | Les rôles de la boucle et leurs valeurs fermées |
+| 6 | [23](etape-23-les_tpbmc_7_6_2.md) | L'approver dans l'ERD : sa surface, son délai, ses confirmations |
+| 6 | [24](etape-24-les_tpbmc_7_6_3.md) | L'architecte d'une entreprise : ce qu'il change, ce qu'il ne voit pas |
+| 6 | [25](etape-25-les_tpbmc_7_6_4.md) | Le grand architecte et les opérateurs d'un moteur |
+| 6 | [26](etape-26-les_tpbmc_7_6_5.md) | Exercice : installer les humains d'une instance |
+| 7 | [27](etape-27-les_tpbmc_7_7_1.md) | Ce que Gorgias montre, et ce que la page d'un moteur doit montrer |
+| 7 | [28](etape-28-les_tpbmc_7_7_2.md) | Les quatre cartes de la vue d'ensemble, et les onglets du moteur |
+| 7 | [29](etape-29-les_tpbmc_7_7_3.md) | Exercice : lire la page d'un moteur et en tirer le travail de la semaine |
+| 8 | [30](etape-30-les_tpbmc_7_8_1.md) | L'inventaire par un script : classer chaque occurrence avant de changer |
+| 8 | [31](etape-31-les_tpbmc_7_8_2.md) | Le contrat d'abord : fermer une valeur, et tout ce qui monte avec lui |
+| 8 | [32](etape-32-les_tpbmc_7_8_3.md) | La donnée part avec son code : la migration, et les réglages à l'adoption |
+| 8 | [33](etape-33-les_tpbmc_7_8_4.md) | Les sources des moteurs, ce qui ne change pas, et la preuve que rien ne reste |
+| 8 | [34](etape-34-les_tpbmc_7_8_5.md) | Exercice : planifier le retrait d'un mot de bout en bout |
+| 9 | [35](etape-35-les_tpbmc_7_9_1.md) | Ce que le cours 6 doit changer, leçon par leçon |
+| 9 | [36](etape-36-les_tpbmc_7_9_2.md) | Quiz du cours 7 |
