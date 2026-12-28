@@ -755,6 +755,7 @@
     "posture_effective_single_read_path": 0,
     "powershell_command_with_trailing_arguments": 0,
     "predictable_identifiers": 0,
+    "process_context_weighed_by_hand": 0,
     "process_stderr_write_outside_logger": 0,
     "prod_deploy_only_via_approved_review": 0,
     "prod_deploy_workflow_trigger_must_be_approval_gated": 0,
@@ -975,6 +976,7 @@
     "section_dashboard_coupling": 0,
     "security_override_crosses_its_major": 0,
     "segment_run_bound_single_executor": 0,
+    "send_again_outside_the_table": 0,
     "sendbeacon_blob_non_safelisted_content_type": 0,
     "sender_picker_must_exclude_login_identity_connection": 0,
     "sensitive_logging": 0,
@@ -1230,7 +1232,8 @@
     "zod_coerce_boolean_ban": 0,
     "zod_email_normalized_after_parse": 0,
     "zod_safeparse_silent_fallback": 0,
-    "zod_state_enum_missing_catch_safety_net": 0
+    "zod_state_enum_missing_catch_safety_net": 0,
+    "zod_z_imported_by_name": 0
   },
   "byCheckName": {
     "accounting_projected_columns_single_writer": 0,
@@ -1986,6 +1989,7 @@
     "posture_effective_single_read_path": 0,
     "powershell_command_with_trailing_arguments": 0,
     "predictable_identifiers": 0,
+    "process_context_weighed_by_hand": 0,
     "process_stderr_write_outside_logger": 0,
     "prod_deploy_only_via_approved_review": 0,
     "prod_deploy_workflow_trigger_must_be_approval_gated": 0,
@@ -2206,6 +2210,7 @@
     "section_dashboard_coupling": 0,
     "security_override_crosses_its_major": 0,
     "segment_run_bound_single_executor": 0,
+    "send_again_outside_the_table": 0,
     "sendbeacon_blob_non_safelisted_content_type": 0,
     "sender_picker_must_exclude_login_identity_connection": 0,
     "sensitive_logging": 0,
@@ -2461,6 +2466,7 @@
     "zod_coerce_boolean_ban": 0,
     "zod_email_normalized_after_parse": 0,
     "zod_safeparse_silent_fallback": 0,
-    "zod_state_enum_missing_catch_safety_net": 0
+    "zod_state_enum_missing_catch_safety_net": 0,
+    "zod_z_imported_by_name": 0
   }
 }
